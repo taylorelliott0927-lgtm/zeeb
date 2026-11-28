@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": 0.053,
-    "energy": 0.695,
+    "mood": 0.048,
+    "energy": 0.683,
     "needs": {
       "charge": 0,
-      "oil": 0.208,
+      "oil": 0.216,
       "curiosity": 1,
-      "company": 0.24,
+      "company": 0.251,
       "craft": 1
     },
     "place": "hangar",
     "action": "nap_dock",
-    "doing": "recharging battery reserves",
-    "thought": "Must maintain steady power flow. The star charts will still be waiting once my cells are full.",
+    "doing": "recharging power cells in the bay dock",
+    "thought": "My internal voltage indicator flickers near zero. *Click.* Must maintain connection until core systems stabilize.",
     "feeling": "low power",
     "say": "",
     "recent": [
+      {
+        "id": "nap_dock",
+        "at": "2026-11-28T21:11:26.913Z"
+      },
       {
         "id": "nap_dock",
         "at": "2026-11-28T21:09:11.044Z"
@@ -201,38 +205,26 @@
       {
         "id": "drink_oil",
         "at": "2026-11-28T19:31:29.989Z"
-      },
-      {
-        "id": "hang_out",
-        "at": "2026-11-28T19:21:30.282Z"
       }
     ],
-    "busyUntil": "2026-11-28T21:16:41.044Z",
+    "busyUntil": "2026-11-28T21:18:56.913Z",
     "asleep": false,
-    "lastTick": 1795900151044
+    "lastTick": 1795900286913
   },
   "mem": {
     "memories": [
       {
         "id": "m20",
         "text": "Purchased a cup of fresh lubrication oil at the fuel depot to restore critical fluid levels on day 131.",
-        "strength": 0.48,
+        "strength": 0.465,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T16:56:40.252Z"
       },
       {
-        "id": "m23",
-        "text": "Plugged into the charging dock at the fuel depot to restore critical battery reserves on day 131.",
-        "strength": 0.42,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-28T17:47:04.424Z"
-      },
-      {
         "id": "m25",
         "text": "Plugged into the Hangar Bay 3 wall socket to restore critically low battery reserves on day 131.",
-        "strength": 0.585,
+        "strength": 0.57,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T17:57:05.034Z"
@@ -240,7 +232,7 @@
       {
         "id": "m16",
         "text": "Purchased fresh lubrication oil at the fuel depot to restore critical fluid levels on day 131.",
-        "strength": 0.48,
+        "strength": 0.465,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T18:18:04.873Z"
@@ -248,7 +240,7 @@
       {
         "id": "m18",
         "text": "Purchased a fresh cup of lubrication oil at the fuel depot to restore critical fluid levels on day 131.",
-        "strength": 0.645,
+        "strength": 0.63,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T18:28:05.017Z"
@@ -256,7 +248,7 @@
       {
         "id": "m21",
         "text": "Plugged into the fuel depot charging dock to restore low battery reserves on day 131.",
-        "strength": 0.425,
+        "strength": 0.41,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T18:48:04.459Z"
@@ -264,7 +256,7 @@
       {
         "id": "m26",
         "text": "Zeeb sketched a sharp new ship design aimed at piercing the stratosphere on day 131.",
-        "strength": 0.455,
+        "strength": 0.44,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T19:08:04.989Z"
@@ -272,7 +264,7 @@
       {
         "id": "m15",
         "text": "Agreed with Zeeb that his new ship design holds a precise and clean trajectory for piercing the stratosphere on day 131.",
-        "strength": 0.485,
+        "strength": 0.47,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T19:21:30.282Z"
@@ -280,7 +272,7 @@
       {
         "id": "m19",
         "text": "Purchased a fresh cup of lubrication oil at the fuel depot to restore critical fluid levels on day 132.",
-        "strength": 0.65,
+        "strength": 0.635,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T19:31:29.989Z"
@@ -288,7 +280,7 @@
       {
         "id": "m17",
         "text": "Plugged into the fuel depot charging dock to restore low battery reserves on day 132.",
-        "strength": 0.615,
+        "strength": 0.6,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T19:41:30.039Z"
@@ -296,7 +288,7 @@
       {
         "id": "m29",
         "text": "Observed the clear night sky from the dune ridge and mapped the stellar drift on day 132.",
-        "strength": 0.53,
+        "strength": 0.515,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T19:51:30.259Z"
@@ -304,7 +296,7 @@
       {
         "id": "m22",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock to restore critically low battery reserves on day 132.",
-        "strength": 0.992,
+        "strength": 0.988,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-28T20:01:30.329Z"
@@ -312,7 +304,7 @@
       {
         "id": "m28",
         "text": "Listened to Zeeb analyze laser pulse timing from the Wire at the fuel depot on day 132.",
-        "strength": 0.575,
+        "strength": 0.56,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T20:19:10.879Z"
@@ -320,7 +312,7 @@
       {
         "id": "m24",
         "text": "Plugged into the comms tower auxiliary port to restore critically low battery reserves on day 132.",
-        "strength": 0.74,
+        "strength": 0.725,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T20:29:10.891Z"
@@ -328,10 +320,18 @@
       {
         "id": "m27",
         "text": "Plugged into the Hangar Bay 3 charging dock to restore critically low battery reserves on day 132.",
-        "strength": 0.885,
+        "strength": 0.87,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T20:59:10.553Z"
+      },
+      {
+        "id": "m30",
+        "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 132.",
+        "strength": 0.8,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-28T21:11:26.913Z"
       }
     ],
     "beliefs": []

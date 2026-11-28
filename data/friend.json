@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": 0.089,
-    "energy": 0.672,
+    "mood": 0.127,
+    "energy": 0.621,
     "needs": {
-      "charge": 0.102,
-      "oil": 0.036,
+      "charge": 0.144,
+      "oil": 0.072,
       "curiosity": 1,
-      "company": 0.01,
+      "company": 0,
       "craft": 1
     },
     "place": "tower",
     "action": "hang_out",
-    "doing": "walking over to the comms tower to join Zeeb",
-    "thought": "Signals are coming in crisp tonight with no magnetic interference.",
-    "feeling": "curious and steady",
-    "say": "The scattering parameters look clean from here, Zeeb. Not a single particle out of place.",
+    "doing": "calculating optimal ceramic shielding angles with Zeeb",
+    "thought": "Ceramic underbelly plating... *click*... very wise against dust friction.",
+    "feeling": "focused and steady",
+    "say": "The scattering vectors align with the northern winds... *whir*... we should be clear of debris.",
     "recent": [
+      {
+        "id": "hang_out",
+        "at": "2026-11-28T22:25:44.646Z"
+      },
       {
         "id": "hang_out",
         "at": "2026-11-28T22:15:44.356Z"
@@ -201,22 +205,18 @@
       {
         "id": "nap_dock",
         "at": "2026-11-28T20:49:10.239Z"
-      },
-      {
-        "id": "nap_dock",
-        "at": "2026-11-28T20:39:10.681Z"
       }
     ],
-    "busyUntil": "2026-11-28T22:19:29.356Z",
+    "busyUntil": "2026-11-28T22:29:29.646Z",
     "asleep": false,
-    "lastTick": 1795904144356
+    "lastTick": 1795904744646
   },
   "mem": {
     "memories": [
       {
         "id": "m25",
         "text": "Plugged into the Hangar Bay 3 wall socket to restore critically low battery reserves on day 131.",
-        "strength": 0.465,
+        "strength": 0.45,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T17:57:05.034Z"
@@ -224,7 +224,7 @@
       {
         "id": "m18",
         "text": "Purchased a fresh cup of lubrication oil at the fuel depot to restore critical fluid levels on day 131.",
-        "strength": 0.525,
+        "strength": 0.51,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T18:28:05.017Z"
@@ -232,7 +232,7 @@
       {
         "id": "m19",
         "text": "Purchased a fresh cup of lubrication oil at the fuel depot to restore critical fluid levels on day 132.",
-        "strength": 0.53,
+        "strength": 0.515,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T19:31:29.989Z"
@@ -240,7 +240,7 @@
       {
         "id": "m17",
         "text": "Plugged into the fuel depot charging dock to restore low battery reserves on day 132.",
-        "strength": 0.495,
+        "strength": 0.48,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T19:41:30.039Z"
@@ -248,23 +248,15 @@
       {
         "id": "m22",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock to restore critically low battery reserves on day 132.",
-        "strength": 0.96,
+        "strength": 0.956,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-28T20:01:30.329Z"
       },
       {
-        "id": "m28",
-        "text": "Listened to Zeeb analyze laser pulse timing from the Wire at the fuel depot on day 132.",
-        "strength": 0.455,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-28T20:19:10.879Z"
-      },
-      {
         "id": "m24",
         "text": "Plugged into the comms tower auxiliary port to restore critically low battery reserves on day 132.",
-        "strength": 0.62,
+        "strength": 0.605,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T20:29:10.891Z"
@@ -272,7 +264,7 @@
       {
         "id": "m27",
         "text": "Plugged into the Hangar Bay 3 charging dock to restore critically low battery reserves on day 132.",
-        "strength": 0.765,
+        "strength": 0.75,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T20:59:10.553Z"
@@ -280,7 +272,7 @@
       {
         "id": "m30",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 132.",
-        "strength": 0.695,
+        "strength": 0.68,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T21:11:26.913Z"
@@ -288,7 +280,7 @@
       {
         "id": "m23",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock to restore critically low battery reserves on day 132.",
-        "strength": 0.66,
+        "strength": 0.645,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T21:21:25.857Z"
@@ -296,7 +288,7 @@
       {
         "id": "m21",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock to reach safe operational levels on day 132.",
-        "strength": 0.825,
+        "strength": 0.81,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T21:31:25.841Z"
@@ -304,7 +296,7 @@
       {
         "id": "m26",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 132 to address critically low battery levels.",
-        "strength": 0.705,
+        "strength": 0.69,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T21:51:26.389Z"
@@ -312,7 +304,7 @@
       {
         "id": "m20",
         "text": "Purchased a fresh cup of lubrication oil at the fuel depot to maintain smooth chassis movement on day 132.",
-        "strength": 0.62,
+        "strength": 0.605,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T22:01:27.355Z"
@@ -320,7 +312,7 @@
       {
         "id": "m16",
         "text": "Purchased another cup of lubrication oil at the fuel depot to keep chassis servos moving smoothly on day 132.",
-        "strength": 0.635,
+        "strength": 0.62,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T22:05:45.256Z"
@@ -328,10 +320,18 @@
       {
         "id": "m31",
         "text": "Joined Zeeb at the comms tower to monitor deep space scattering signals on day 132.",
-        "strength": 0.65,
+        "strength": 0.635,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T22:15:44.356Z"
+      },
+      {
+        "id": "m29",
+        "text": "Calculated safe scattering angles with Zeeb for the Little Dart's ceramic underbelly on day 132.",
+        "strength": 0.65,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-28T22:25:44.646Z"
       }
     ],
     "beliefs": []

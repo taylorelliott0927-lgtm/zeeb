@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": -0.009,
-    "energy": 0.605,
+    "mood": 0.011,
+    "energy": 0.675,
     "needs": {
-      "charge": 0,
-      "oil": 0.36,
+      "charge": 0.042,
+      "oil": 0,
       "curiosity": 1,
-      "company": 0.443,
+      "company": 0.491,
       "craft": 1
     },
-    "place": "hangar",
-    "action": "nap_dock",
-    "doing": "maintaining connection to the Hangar Bay 3 auxiliary dock while low static hums through internal circuits",
-    "thought": "Power levels are slowly ticking upward. Must remain anchored until the internal meter reaches safe operating thresholds.",
-    "feeling": "sluggish yet steady",
-    "say": "",
+    "place": "depot",
+    "action": "drink_oil",
+    "doing": "purchasing and consuming a fresh cup of lubrication oil at the fuel depot",
+    "thought": "A smooth gear is a precise gear. The depot always has that warm, clean synthetic blend.",
+    "feeling": "relieved",
+    "say": "Just a standard top-up for the main chassis joints, please.",
     "recent": [
+      {
+        "id": "drink_oil",
+        "at": "2026-11-28T22:01:27.355Z"
+      },
       {
         "id": "nap_dock",
         "at": "2026-11-28T21:51:26.389Z"
@@ -201,38 +205,26 @@
       {
         "id": "hang_out",
         "at": "2026-11-28T20:19:10.879Z"
-      },
-      {
-        "id": "drink_oil",
-        "at": "2026-11-28T20:11:30.186Z"
       }
     ],
-    "busyUntil": "2026-11-28T21:58:56.389Z",
+    "busyUntil": "2026-11-28T22:03:57.355Z",
     "asleep": false,
-    "lastTick": 1795902686389
+    "lastTick": 1795903287355
   },
   "mem": {
     "memories": [
       {
         "id": "m25",
         "text": "Plugged into the Hangar Bay 3 wall socket to restore critically low battery reserves on day 131.",
-        "strength": 0.51,
+        "strength": 0.495,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T17:57:05.034Z"
       },
       {
-        "id": "m16",
-        "text": "Purchased fresh lubrication oil at the fuel depot to restore critical fluid levels on day 131.",
-        "strength": 0.405,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-28T18:18:04.873Z"
-      },
-      {
         "id": "m18",
         "text": "Purchased a fresh cup of lubrication oil at the fuel depot to restore critical fluid levels on day 131.",
-        "strength": 0.57,
+        "strength": 0.555,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T18:28:05.017Z"
@@ -240,7 +232,7 @@
       {
         "id": "m15",
         "text": "Agreed with Zeeb that his new ship design holds a precise and clean trajectory for piercing the stratosphere on day 131.",
-        "strength": 0.41,
+        "strength": 0.395,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T19:21:30.282Z"
@@ -248,7 +240,7 @@
       {
         "id": "m19",
         "text": "Purchased a fresh cup of lubrication oil at the fuel depot to restore critical fluid levels on day 132.",
-        "strength": 0.575,
+        "strength": 0.56,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T19:31:29.989Z"
@@ -256,7 +248,7 @@
       {
         "id": "m17",
         "text": "Plugged into the fuel depot charging dock to restore low battery reserves on day 132.",
-        "strength": 0.54,
+        "strength": 0.525,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T19:41:30.039Z"
@@ -264,7 +256,7 @@
       {
         "id": "m29",
         "text": "Observed the clear night sky from the dune ridge and mapped the stellar drift on day 132.",
-        "strength": 0.455,
+        "strength": 0.44,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T19:51:30.259Z"
@@ -272,7 +264,7 @@
       {
         "id": "m22",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock to restore critically low battery reserves on day 132.",
-        "strength": 0.972,
+        "strength": 0.968,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-28T20:01:30.329Z"
@@ -280,7 +272,7 @@
       {
         "id": "m28",
         "text": "Listened to Zeeb analyze laser pulse timing from the Wire at the fuel depot on day 132.",
-        "strength": 0.5,
+        "strength": 0.485,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T20:19:10.879Z"
@@ -288,7 +280,7 @@
       {
         "id": "m24",
         "text": "Plugged into the comms tower auxiliary port to restore critically low battery reserves on day 132.",
-        "strength": 0.665,
+        "strength": 0.65,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T20:29:10.891Z"
@@ -296,7 +288,7 @@
       {
         "id": "m27",
         "text": "Plugged into the Hangar Bay 3 charging dock to restore critically low battery reserves on day 132.",
-        "strength": 0.81,
+        "strength": 0.795,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T20:59:10.553Z"
@@ -304,7 +296,7 @@
       {
         "id": "m30",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 132.",
-        "strength": 0.74,
+        "strength": 0.725,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T21:11:26.913Z"
@@ -312,7 +304,7 @@
       {
         "id": "m23",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock to restore critically low battery reserves on day 132.",
-        "strength": 0.705,
+        "strength": 0.69,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T21:21:25.857Z"
@@ -320,7 +312,7 @@
       {
         "id": "m21",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock to reach safe operational levels on day 132.",
-        "strength": 0.87,
+        "strength": 0.855,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T21:31:25.841Z"
@@ -328,10 +320,18 @@
       {
         "id": "m26",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 132 to address critically low battery levels.",
-        "strength": 0.75,
+        "strength": 0.735,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T21:51:26.389Z"
+      },
+      {
+        "id": "m20",
+        "text": "Purchased a fresh cup of lubrication oil at the fuel depot to maintain smooth chassis movement on day 132.",
+        "strength": 0.65,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-28T22:01:27.355Z"
       }
     ],
     "beliefs": []

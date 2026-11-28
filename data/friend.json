@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": 0.011,
-    "energy": 0.675,
+    "mood": 0.014,
+    "energy": 0.699,
     "needs": {
-      "charge": 0.042,
+      "charge": 0.06,
       "oil": 0,
       "curiosity": 1,
-      "company": 0.491,
+      "company": 0.512,
       "craft": 1
     },
     "place": "depot",
     "action": "drink_oil",
-    "doing": "purchasing and consuming a fresh cup of lubrication oil at the fuel depot",
-    "thought": "A smooth gear is a precise gear. The depot always has that warm, clean synthetic blend.",
-    "feeling": "relieved",
-    "say": "Just a standard top-up for the main chassis joints, please.",
+    "doing": "purchasing and sipping fresh lubrication oil at the fuel depot",
+    "thought": "Smooth joints mean steady hands for star charting. Must keep the internal servos happy.",
+    "feeling": "mechanically brittle",
+    "say": "A fresh cup, please. The desert air tends to wick away the good grade.",
     "recent": [
+      {
+        "id": "drink_oil",
+        "at": "2026-11-28T22:05:45.256Z"
+      },
       {
         "id": "drink_oil",
         "at": "2026-11-28T22:01:27.355Z"
@@ -201,22 +205,18 @@
       {
         "id": "nap_dock",
         "at": "2026-11-28T20:29:10.891Z"
-      },
-      {
-        "id": "hang_out",
-        "at": "2026-11-28T20:19:10.879Z"
       }
     ],
-    "busyUntil": "2026-11-28T22:03:57.355Z",
+    "busyUntil": "2026-11-28T22:08:15.256Z",
     "asleep": false,
-    "lastTick": 1795903287355
+    "lastTick": 1795903545256
   },
   "mem": {
     "memories": [
       {
         "id": "m25",
         "text": "Plugged into the Hangar Bay 3 wall socket to restore critically low battery reserves on day 131.",
-        "strength": 0.495,
+        "strength": 0.48,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T17:57:05.034Z"
@@ -224,23 +224,15 @@
       {
         "id": "m18",
         "text": "Purchased a fresh cup of lubrication oil at the fuel depot to restore critical fluid levels on day 131.",
-        "strength": 0.555,
+        "strength": 0.54,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T18:28:05.017Z"
       },
       {
-        "id": "m15",
-        "text": "Agreed with Zeeb that his new ship design holds a precise and clean trajectory for piercing the stratosphere on day 131.",
-        "strength": 0.395,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-28T19:21:30.282Z"
-      },
-      {
         "id": "m19",
         "text": "Purchased a fresh cup of lubrication oil at the fuel depot to restore critical fluid levels on day 132.",
-        "strength": 0.56,
+        "strength": 0.545,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T19:31:29.989Z"
@@ -248,7 +240,7 @@
       {
         "id": "m17",
         "text": "Plugged into the fuel depot charging dock to restore low battery reserves on day 132.",
-        "strength": 0.525,
+        "strength": 0.51,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T19:41:30.039Z"
@@ -256,7 +248,7 @@
       {
         "id": "m29",
         "text": "Observed the clear night sky from the dune ridge and mapped the stellar drift on day 132.",
-        "strength": 0.44,
+        "strength": 0.425,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T19:51:30.259Z"
@@ -264,7 +256,7 @@
       {
         "id": "m22",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock to restore critically low battery reserves on day 132.",
-        "strength": 0.968,
+        "strength": 0.964,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-28T20:01:30.329Z"
@@ -272,7 +264,7 @@
       {
         "id": "m28",
         "text": "Listened to Zeeb analyze laser pulse timing from the Wire at the fuel depot on day 132.",
-        "strength": 0.485,
+        "strength": 0.47,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T20:19:10.879Z"
@@ -280,7 +272,7 @@
       {
         "id": "m24",
         "text": "Plugged into the comms tower auxiliary port to restore critically low battery reserves on day 132.",
-        "strength": 0.65,
+        "strength": 0.635,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T20:29:10.891Z"
@@ -288,7 +280,7 @@
       {
         "id": "m27",
         "text": "Plugged into the Hangar Bay 3 charging dock to restore critically low battery reserves on day 132.",
-        "strength": 0.795,
+        "strength": 0.78,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T20:59:10.553Z"
@@ -296,7 +288,7 @@
       {
         "id": "m30",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 132.",
-        "strength": 0.725,
+        "strength": 0.71,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T21:11:26.913Z"
@@ -304,7 +296,7 @@
       {
         "id": "m23",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock to restore critically low battery reserves on day 132.",
-        "strength": 0.69,
+        "strength": 0.675,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T21:21:25.857Z"
@@ -312,7 +304,7 @@
       {
         "id": "m21",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock to reach safe operational levels on day 132.",
-        "strength": 0.855,
+        "strength": 0.84,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-28T21:31:25.841Z"
@@ -320,7 +312,7 @@
       {
         "id": "m26",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 132 to address critically low battery levels.",
-        "strength": 0.735,
+        "strength": 0.72,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T21:51:26.389Z"
@@ -328,10 +320,18 @@
       {
         "id": "m20",
         "text": "Purchased a fresh cup of lubrication oil at the fuel depot to maintain smooth chassis movement on day 132.",
-        "strength": 0.65,
+        "strength": 0.635,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-28T22:01:27.355Z"
+      },
+      {
+        "id": "m16",
+        "text": "Purchased another cup of lubrication oil at the fuel depot to keep chassis servos moving smoothly on day 132.",
+        "strength": 0.65,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-28T22:05:45.256Z"
       }
     ],
     "beliefs": []

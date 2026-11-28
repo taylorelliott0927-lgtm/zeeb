@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "Little Dart Mk 33",
-    "progress": 32,
-    "version": 7,
-    "lastChange": "riveting the final array of lightweight composite plates along the upper port hull curve",
+    "progress": 39,
+    "version": 8,
+    "lastChange": "riveting the final array of lightweight composite plates along the upper port hull curve and smoothing the ceramic joints (used Dibs, a dented fuel cell)",
     "log": [
+      {
+        "version": 8,
+        "change": "riveting the final array of lightweight composite plates along the upper port hull curve and smoothing the ceramic joints (used Dibs, a dented fuel cell)",
+        "progress": 39,
+        "at": "2026-11-28T22:55:45.119Z"
+      },
       {
         "version": 7,
         "change": "riveting the final array of lightweight composite plates along the upper port hull curve",
@@ -238,12 +244,6 @@
         "change": "welding high-temp ceramic tile segments around the inner rim of the secondary booster nozzles",
         "progress": 76,
         "at": "2026-11-27T10:30:34.432Z"
-      },
-      {
-        "version": 11,
-        "change": "welding titanium-grade brackets onto the secondary booster nozzles (used Nim, a little landing strut)",
-        "progress": 73,
-        "at": "2026-11-27T09:40:33.948Z"
       }
     ],
     "launched": [
@@ -4364,7 +4364,7 @@
         ]
       }
     ],
-    "partsUsed": 2,
+    "partsUsed": 4,
     "parts": [
       {
         "name": "Captain",
@@ -4375,6 +4375,12 @@
         "name": "Dibs",
         "what": "a strip of hull plating",
         "version": 2
+      },
+      {
+        "name": "Dibs",
+        "what": "a dented fuel cell",
+        "good": true,
+        "version": 8
       }
     ],
     "design": {
@@ -4899,14 +4905,7 @@
       "at": "2026-11-18T14:52:41.890Z"
     }
   ],
-  "stash": [
-    {
-      "name": "Dibs",
-      "what": "a dented fuel cell",
-      "at": "2026-11-28T21:21:25.857Z",
-      "good": true
-    }
-  ],
+  "stash": [],
   "reads": [
     {
       "title": "Diffuse reflection inside a hexagonal nanocavity | Scientific Reports",

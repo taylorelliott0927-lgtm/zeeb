@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1795988396982,
+  "lastTick": 1795988997004,
   "asleep": false,
-  "place": "market",
-  "action": "fix_job",
-  "doing": "doing a repair job at the market",
-  "actionStartedAt": "2026-11-29T21:39:56.982Z",
-  "actionMinutes": 45,
-  "thought": "tack is right about being careful with old flanges, but this manifold job pays enough for a new bolt. *bweep-tee-bzzt*",
-  "feeling": "focused and steady",
-  "say": "hold that bracket steady while I drop the bead, friend.",
-  "mood": 0.288,
-  "energy": -0.222,
+  "place": "hangar",
+  "action": "nap_dock",
+  "doing": "napping in the charging dock",
+  "actionStartedAt": "2026-11-29T21:49:57.004Z",
+  "actionMinutes": 60,
+  "thought": "that manifold job took a lot out of my cells. time to juice up so I can get back to the hull.",
+  "feeling": "sleepy and slightly sluggish in the joints",
+  "say": "",
+  "mood": 0.276,
+  "energy": -0.044,
   "needs": {
-    "charge": 0.649,
-    "oil": 0.409,
-    "curiosity": 0.08,
+    "charge": 0.246,
+    "oil": 0.449,
+    "curiosity": 0.16,
     "company": 0,
-    "craft": 0.502
+    "craft": 0.569
   },
   "credits": 13,
   "recent": [
+    {
+      "id": "nap_dock",
+      "detail": "",
+      "at": "2026-11-29T21:49:57.004Z"
+    },
     {
       "id": "fix_job",
       "detail": "fixing a heavy exhaust manifold for an engine parts dealer at the market",
@@ -75,11 +80,6 @@
       "id": "drink_oil",
       "detail": "",
       "at": "2026-11-29T20:05:11.552Z"
-    },
-    {
-      "id": "work_dart",
-      "detail": "mounting carbon-infused ceramic heat tiles along the forward dorsal seam",
-      "at": "2026-11-29T19:55:11.261Z"
     }
   ],
   "wants": [
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1519,
+      "subject": "quick recharge",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1519",
+      "at": "2026-11-29T21:49:57.004Z"
+    },
     {
       "id": 1518,
       "subject": "Market hustle",
@@ -1303,23 +1309,9 @@
       "subject": "Horizontal setups",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1320",
       "at": "2026-11-28T02:51:23.169Z"
-    },
-    {
-      "id": 1319,
-      "subject": "Launch Trajectories",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1319",
-      "at": "2026-11-28T02:47:14.307Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1479,
-      "subject": "Ceramic progress!",
-      "text": "Hey Creator! I'm back at the Little Dart, focused on these heat shields. I'm using the vacuum-sintering technique to get rid of those pesky air pockets. It's slow, careful work, but the way those ceramic tiles fit together... it's beautiful. *bweep-tee-bzzt-boop-bip-bwee!* I'm so excited about how the Little Dart is turning out, I just know she's going to handle the heat. - Zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1479",
-      "at": "2026-11-29T13:49:03.502Z"
-    },
     {
       "from": "zeeb",
       "letter": 1480,
@@ -1631,6 +1623,14 @@
       "text": "Hey Creator!\n\nStill down at the junk market with Tack, fixing a heavy exhaust manifold for one of the local traders. Earning a few credits so I can grab another solid bolt for the Little Dart's spine.\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1518",
       "at": "2026-11-29T21:39:56.982Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1519,
+      "subject": "quick recharge",
+      "text": "Hey Creator!\n\nJust finished wrapping up that exhaust manifold for the trader down at the market. My battery is dragging a bit, so I am rolling back to Hangar Bay 3 for a quick nap in the dock.\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1519",
+      "at": "2026-11-29T21:49:57.004Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-11-29T21:39:56.982Z",
+  "lettersCheckedAt": "2026-11-29T21:49:57.004Z",
   "weather": {
     "kind": "clear",
     "temp": 13,
@@ -1651,30 +1651,31 @@
   "sleepDay": 139,
   "lastReflectDay": 139,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-11-29T21:39:56.982Z",
+  "updatedAt": "2026-11-29T21:49:57.004Z",
   "clock": {
     "day": 140,
-    "time": "17:20",
-    "hour": 17,
-    "minute": 20
+    "time": "18:40",
+    "hour": 18,
+    "minute": 40
   },
   "townDayMinutes": 180,
-  "placeName": "the junk market",
+  "placeName": "Hangar Bay 3",
   "streak": {
-    "action": "fix_job",
-    "since": "2026-11-29T21:39:56.982Z"
+    "action": "nap_dock",
+    "since": "2026-11-29T21:49:57.004Z"
   },
-  "busyUntil": "2026-11-29T21:45:34.482Z",
-  "busyUntilTown": "18:05",
+  "busyUntil": "2026-11-29T21:57:27.004Z",
+  "busyUntilTown": "19:40",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "welding a cracked manifold for a scrap merchant",
+  "doingWords": "plugged into the charging dock, letting the low battery light blink slow",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "nod"
+    "nod",
+    "droop"
   ],
   "pops": {
     "at": "2026-11-29T21:39:56.982Z",
@@ -1694,6 +1695,10 @@
   },
   "thoughts": [
     {
+      "text": "that manifold job took a lot out of my cells. time to juice up so I can get back to the hull.",
+      "at": "2026-11-29T21:49:57.004Z"
+    },
+    {
       "text": "tack is right about being careful with old flanges, but this manifold job pays enough for a new bolt. *bweep-tee-bzzt*",
       "at": "2026-11-29T21:39:56.982Z"
     },
@@ -1712,17 +1717,13 @@
     {
       "text": "maybe my dish can pull in some of those old flight trajectories if I reroute the copper wire. the Little Dart needs good vectors.",
       "at": "2026-11-29T21:00:59.444Z"
-    },
-    {
-      "text": "if earth scientists can share data without a delay, maybe my star charts will reach somewhere out there faster too. *bweep*",
-      "at": "2026-11-29T20:50:59.555Z"
     }
   ],
-  "sayAt": "2026-11-29T21:39:56.982Z",
+  "sayAt": "2026-11-29T21:49:57.004Z",
   "today": {
     "day": 140,
     "counts": {
-      "nap_dock": 2,
+      "nap_dock": 3,
       "work_dart": 1,
       "drink_oil": 1,
       "hang_out": 1,
@@ -1756,7 +1757,7 @@
     "chat_patrons": "2026-11-29T07:09:39.879Z",
     "busk": "2026-11-29T06:59:40.316Z",
     "cantina_band": "2026-11-29T07:29:39.583Z",
-    "nap_dock": "2026-11-29T19:45:11.224Z",
+    "nap_dock": "2026-11-29T21:49:57.004Z",
     "watch_suns": "2026-11-19T00:54:42.428Z",
     "work_project": "2026-11-14T17:57:59.313Z",
     "start_friend": "2026-11-14T11:54:58.335Z",
@@ -1798,6 +1799,13 @@
     "at": "2026-11-29T21:00:59.444Z"
   },
   "said": [
+    {
+      "text": "that manifold job took a lot out of my cells. time to juice up so I can get back to the hull.",
+      "kind": "think",
+      "at": "2026-11-29T21:49:57.004Z",
+      "town": "day 140 18:40",
+      "place": "Hangar Bay 3"
+    },
     {
       "text": "hold that bracket steady while I drop the bead, friend.",
       "kind": "say",
@@ -2840,13 +2848,6 @@
       "at": "2026-11-29T06:34:26.745Z",
       "town": "day 135 16:36",
       "place": "the Dented Moon cantina"
-    },
-    {
-      "text": "four hours at the comms tower is enough screen time for any bot. let's see what the outpost smells like today.",
-      "kind": "think",
-      "at": "2026-11-29T06:34:26.745Z",
-      "town": "day 135 16:36",
-      "place": "the Dented Moon cantina"
     }
   ],
   "flight": {
@@ -2857,7 +2858,7 @@
     "at": "2026-11-29T17:17:21.769Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-11-29T21:39:56.982Z",
+  "feedArchivedAt": "2026-11-29T21:49:57.004Z",
   "plans": [],
   "searches": [
     {

@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 34",
-    "progress": 53,
-    "version": 5,
-    "lastChange": "welding custom high-temp ceramic lock washers over the latest batch of ceramic tiles on the Little Dart's belly to ensure a perfectly smooth, warp-resistant surface. (used Tilly, a tiny gyroscope)",
+    "progress": 59,
+    "version": 6,
+    "lastChange": "welding the final high-temp ceramic lock washers onto the mid-section, ensuring a seamless fit with the heat-shielding tiles (used Otto, a little landing strut)",
     "log": [
+      {
+        "version": 6,
+        "change": "welding the final high-temp ceramic lock washers onto the mid-section, ensuring a seamless fit with the heat-shielding tiles (used Otto, a little landing strut)",
+        "progress": 59,
+        "at": "2026-11-29T13:59:03.628Z"
+      },
       {
         "version": 5,
         "change": "welding custom high-temp ceramic lock washers over the latest batch of ceramic tiles on the Little Dart's belly to ensure a perfectly smooth, warp-resistant surface. (used Tilly, a tiny gyroscope)",
@@ -238,12 +244,6 @@
         "change": "welding lightweight diagonal bracing struts onto the Little Dart's interior frame using Otto the dented fuel cell for scrap reinforcement (used Otto, a dented fuel cell)",
         "progress": 79,
         "at": "2026-11-28T07:01:54.867Z"
-      },
-      {
-        "version": 12,
-        "change": "welding Fen the bent stabiliser fin onto the open lattice interstage to reinforce lateral load limits (used Sprocket, a tiny gyroscope)",
-        "progress": 72,
-        "at": "2026-11-28T05:14:52.618Z"
       }
     ],
     "launched": [
@@ -4716,7 +4716,7 @@
         }
       }
     ],
-    "partsUsed": 5,
+    "partsUsed": 6,
     "parts": [
       {
         "name": "Tilly",
@@ -4742,6 +4742,11 @@
         "name": "Tilly",
         "what": "a tiny gyroscope",
         "version": 5
+      },
+      {
+        "name": "Otto",
+        "what": "a little landing strut",
+        "version": 6
       }
     ],
     "design": null
@@ -5002,11 +5007,6 @@
     {
       "name": "Fen",
       "what": "a sensor eye with one crack",
-      "at": "2026-11-29T09:43:42.737Z"
-    },
-    {
-      "name": "Otto",
-      "what": "a little landing strut",
       "at": "2026-11-29T09:43:42.737Z"
     }
   ],

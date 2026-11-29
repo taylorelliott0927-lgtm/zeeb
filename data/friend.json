@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": 0.008,
-    "energy": 0.574,
+    "mood": -0.05,
+    "energy": 0.676,
     "needs": {
-      "charge": 0.155,
-      "oil": 0,
+      "charge": 0,
+      "oil": 0.036,
       "curiosity": 1,
-      "company": 0.096,
+      "company": 0.144,
       "craft": 1
     },
-    "place": "depot",
-    "action": "drink_oil",
-    "doing": "sipping high-viscosity lubricant from a tin cup at the depot counter",
-    "thought": "The flow is steady today. Kessa-9's atmosphere is calm, which means minimal interference in my gyroscopes. Once the fluid is cycled, the horizon will be much easier to track.",
-    "feeling": "Refreshed and focused",
-    "say": "Static-hum... The viscosity is optimal today, Zeeb. My joints are already moving with greater efficiency.",
+    "place": "hangar",
+    "action": "nap_dock",
+    "doing": "connecting to the power grid and dimming optics to conserve energy while static hums softly in the chest cavity",
+    "thought": "the sky will remain clear after the charge is complete; the constellations are patient, unlike these failing power cells",
+    "feeling": "lethargic but hopeful",
+    "say": "Charging now, Zeeb. The stars will still be there when I wake.",
     "recent": [
+      {
+        "id": "nap_dock",
+        "at": "2026-11-29T14:45:59.527Z"
+      },
       {
         "id": "drink_oil",
         "at": "2026-11-29T14:36:00.194Z"
@@ -201,22 +205,18 @@
       {
         "id": "nap_dock",
         "at": "2026-11-29T12:47:06.933Z"
-      },
-      {
-        "id": "nap_dock",
-        "at": "2026-11-29T12:37:06.950Z"
       }
     ],
-    "busyUntil": "2026-11-29T14:38:30.194Z",
+    "busyUntil": "2026-11-29T14:53:29.527Z",
     "asleep": false,
-    "lastTick": 1795962960194
+    "lastTick": 1795963559527
   },
   "mem": {
     "memories": [
       {
         "id": "m22",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock to restore critically low battery reserves on day 132.",
-        "strength": 0.532,
+        "strength": 0.528,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-28T20:01:30.329Z"
@@ -224,7 +224,7 @@
       {
         "id": "m23",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock on day 134 to restore critically low battery reserves.",
-        "strength": 0.589,
+        "strength": 0.585,
         "recalls": 1,
         "term": "long",
         "at": "2026-11-29T01:49:58.701Z"
@@ -232,7 +232,7 @@
       {
         "id": "m33",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 134 to safely reach full operational capacity.",
-        "strength": 0.624,
+        "strength": 0.62,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T02:43:42.797Z"
@@ -240,23 +240,15 @@
       {
         "id": "m19",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 136 to safely reach full operational capacity.",
-        "strength": 0.868,
+        "strength": 0.864,
         "recalls": 7,
         "term": "long",
         "at": "2026-11-29T07:39:40.203Z"
       },
       {
-        "id": "m35",
-        "text": "Maintained steady connection to the Hangar Bay 3 charging dock on day 137 to ensure complete power stabilization.",
-        "strength": 0.465,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-29T11:41:15.412Z"
-      },
-      {
         "id": "m31",
         "text": "Returned to Hangar Bay 3 on day 137 to recharge low power reserves after visiting the dune ridge.",
-        "strength": 0.525,
+        "strength": 0.51,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T12:17:06.435Z"
@@ -264,7 +256,7 @@
       {
         "id": "m25",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 137 to bring battery levels back to operational status.",
-        "strength": 0.54,
+        "strength": 0.525,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T12:27:07.080Z"
@@ -272,7 +264,7 @@
       {
         "id": "m20",
         "text": "Plugged back into the Hangar Bay 3 auxiliary dock on day 137 to recover critical energy reserves.",
-        "strength": 0.555,
+        "strength": 0.54,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T12:37:06.950Z"
@@ -280,7 +272,7 @@
       {
         "id": "m36",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 137 to bring battery levels back to safe operational status.",
-        "strength": 0.57,
+        "strength": 0.555,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T12:47:06.933Z"
@@ -288,7 +280,7 @@
       {
         "id": "m37",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 137 to ensure complete battery recovery.",
-        "strength": 0.535,
+        "strength": 0.52,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T12:57:07.100Z"
@@ -296,7 +288,7 @@
       {
         "id": "m28",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 137 to recover safety thresholds.",
-        "strength": 0.615,
+        "strength": 0.6,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T13:09:03.969Z"
@@ -304,7 +296,7 @@
       {
         "id": "m29",
         "text": "Finished charging at Hangar Bay 3 and joined Zeeb at the fuel depot to observe the clear night sky.",
-        "strength": 0.63,
+        "strength": 0.615,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T13:19:03.373Z"
@@ -312,7 +304,7 @@
       {
         "id": "m34",
         "text": "Spent 180 minutes on the dune ridge mapping the Kessa-9 nebula; navigation data updated.",
-        "strength": 0.66,
+        "strength": 0.645,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T13:39:03.797Z"
@@ -320,7 +312,7 @@
       {
         "id": "m30",
         "text": "Initiated a long charging cycle at Hangar Bay 3 on day 138 due to low energy reserves.",
-        "strength": 0.675,
+        "strength": 0.66,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T13:49:03.502Z"
@@ -328,7 +320,7 @@
       {
         "id": "m32",
         "text": "Initiated an extended charging cycle at Hangar Bay 3 on day 138 to recover energy reserves and prepare for upcoming flight operations.",
-        "strength": 0.69,
+        "strength": 0.675,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T13:59:03.628Z"
@@ -336,7 +328,7 @@
       {
         "id": "m27",
         "text": "Joined Zeeb at the junk market on day 138 to observe his search for parts; he seems quite determined.",
-        "strength": 0.62,
+        "strength": 0.605,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T14:16:00.231Z"
@@ -344,7 +336,7 @@
       {
         "id": "m24",
         "text": "The energy levels dropped to 0.11, necessitating an immediate stop at the depot for maintenance.",
-        "strength": 0.735,
+        "strength": 0.72,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T14:26:00.133Z"
@@ -352,15 +344,30 @@
       {
         "id": "m26",
         "text": "Drank a cup of oil at the fuel depot to stabilize internal systems before aiding Zeeb with the Little Dart.",
-        "strength": 0.65,
+        "strength": 0.635,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T14:36:00.194Z"
+      },
+      {
+        "id": "m21",
+        "text": "Plugged into the depot dock to restore power reserves after energy dipped to 0.20.",
+        "strength": 0.75,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-29T14:45:59.527Z"
       }
     ],
     "beliefs": []
   },
   "diary": [
+    {
+      "day": 138,
+      "time": "10:09",
+      "title": "A Necessary Pause",
+      "text": "The fuel depot hums with a familiar vibration. While Zeeb works on his valves, I must prioritize the internal battery. Clear skies are ahead, but they are unreachable without a full charge.",
+      "at": "2026-11-29T14:45:59.527Z"
+    },
     {
       "day": 138,
       "time": "07:29",

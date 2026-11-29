@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 34",
-    "progress": 4,
-    "version": 0,
-    "lastChange": "",
+    "progress": 13,
+    "version": 1,
+    "lastChange": "bolted a new fin on (used Tilly, a coil of copper wire)",
     "log": [
+      {
+        "version": 1,
+        "change": "bolted a new fin on (used Tilly, a coil of copper wire)",
+        "progress": 13,
+        "at": "2026-11-29T09:53:42.724Z"
+      },
       {
         "version": 18,
         "change": "riveting the final titanium-orange titanium plates around the cockpit frame (used Sprocket, a strip of hull plating)",
@@ -238,12 +244,6 @@
         "change": "mounting optical isolator chips onto the stepper driver board to protect the control logic from power surges",
         "progress": 51,
         "at": "2026-11-27T20:22:37.503Z"
-      },
-      {
-        "version": 7,
-        "change": "installing electromechanical interface relays into the Little Dart winch circuit to keep voltage spikes away from the navigation card (used Mabel, a cockpit switch that still clicks)",
-        "progress": 47,
-        "at": "2026-11-27T20:12:38.093Z"
       }
     ],
     "launched": [
@@ -4716,8 +4716,14 @@
         }
       }
     ],
-    "partsUsed": 0,
-    "parts": [],
+    "partsUsed": 1,
+    "parts": [
+      {
+        "name": "Tilly",
+        "what": "a coil of copper wire",
+        "version": 1
+      }
+    ],
     "design": null
   },
   "tunes": [
@@ -4966,20 +4972,17 @@
     {
       "name": "Sprocket",
       "what": "a bent stabiliser fin",
-      "at": "2026-11-29T09:43:42.737Z",
-      "carrying": true
+      "at": "2026-11-29T09:43:42.737Z"
     },
     {
       "name": "Fen",
       "what": "a sensor eye with one crack",
-      "at": "2026-11-29T09:43:42.737Z",
-      "carrying": true
+      "at": "2026-11-29T09:43:42.737Z"
     },
     {
       "name": "Otto",
       "what": "a little landing strut",
-      "at": "2026-11-29T09:43:42.737Z",
-      "carrying": true
+      "at": "2026-11-29T09:43:42.737Z"
     },
     {
       "name": "Tilly",
@@ -4999,11 +5002,6 @@
     {
       "name": "Nim",
       "what": "a little landing strut",
-      "at": "2026-11-29T03:43:03.099Z"
-    },
-    {
-      "name": "Tilly",
-      "what": "a coil of copper wire",
       "at": "2026-11-29T03:43:03.099Z"
     }
   ],

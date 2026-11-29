@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": -0.111,
-    "energy": 0.472,
+    "mood": -0.121,
+    "energy": 0.457,
     "needs": {
       "charge": 0,
-      "oil": 0.57,
-      "curiosity": 0.879,
-      "company": 0.67,
+      "oil": 0.598,
+      "curiosity": 0.935,
+      "company": 0.707,
       "craft": 1
     },
     "place": "hangar",
     "action": "nap_dock",
-    "doing": "maintaining connection to the Hangar Bay 3 power dock as low energy levels slowly stabilize",
-    "thought": "Power core indicators flickering back from red to amber. The charging conduits are humming a steady, grounding frequency.",
-    "feeling": "cautious relief",
-    "say": "Charging systems... accepting current. Nearly back to operational baseline, Zeeb.",
+    "doing": "restoring power reserves at the charging dock",
+    "thought": "*click* Main bus voltage reads zero point zero three. *soft static hum* Heading aligned to magnetic north while auxiliary power feeds core relays. Optical sensors must not dark out.",
+    "feeling": "low voltage, precise",
+    "say": "",
     "recent": [
+      {
+        "id": "nap_dock",
+        "at": "2026-11-29T11:11:16.647Z"
+      },
       {
         "id": "nap_dock",
         "at": "2026-11-29T11:03:32.819Z"
@@ -201,22 +205,18 @@
       {
         "id": "nap_dock",
         "at": "2026-11-29T09:23:42.765Z"
-      },
-      {
-        "id": "nap_dock",
-        "at": "2026-11-29T09:13:42.874Z"
       }
     ],
-    "busyUntil": "2026-11-29T11:11:02.819Z",
+    "busyUntil": "2026-11-29T11:22:31.647Z",
     "asleep": false,
-    "lastTick": 1795950212819
+    "lastTick": 1795950676647
   },
   "mem": {
     "memories": [
       {
         "id": "m22",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock to restore critically low battery reserves on day 132.",
-        "strength": 0.624,
+        "strength": 0.62,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-28T20:01:30.329Z"
@@ -224,7 +224,7 @@
       {
         "id": "m23",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock on day 134 to restore critically low battery reserves.",
-        "strength": 0.681,
+        "strength": 0.677,
         "recalls": 1,
         "term": "long",
         "at": "2026-11-29T01:49:58.701Z"
@@ -232,7 +232,7 @@
       {
         "id": "m33",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 134 to safely reach full operational capacity.",
-        "strength": 0.716,
+        "strength": 0.712,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T02:43:42.797Z"
@@ -240,23 +240,15 @@
       {
         "id": "m35",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 135 to reach safe operational capacity.",
-        "strength": 0.3,
+        "strength": 0.285,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-29T04:51:08.629Z"
       },
       {
-        "id": "m26",
-        "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 135 to bring energy levels safely out of the critical zone.",
-        "strength": 0.225,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-29T05:41:07.421Z"
-      },
-      {
         "id": "m32",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 135 to build up safe operational energy levels.",
-        "strength": 0.435,
+        "strength": 0.42,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-29T06:14:27.194Z"
@@ -264,7 +256,7 @@
       {
         "id": "m25",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 135 to reach safe operational levels.",
-        "strength": 0.45,
+        "strength": 0.435,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-29T06:24:27.006Z"
@@ -272,7 +264,7 @@
       {
         "id": "m29",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 135 to bring operational energy up to a stable baseline.",
-        "strength": 0.23,
+        "strength": 0.215,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T06:44:27.243Z"
@@ -280,7 +272,7 @@
       {
         "id": "m24",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 135 to bring battery levels up from critical status.",
-        "strength": 0.36,
+        "strength": 0.345,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T06:59:40.316Z"
@@ -288,7 +280,7 @@
       {
         "id": "m30",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 135 to reach operational baseline levels.",
-        "strength": 0.405,
+        "strength": 0.39,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T07:29:39.583Z"
@@ -296,7 +288,7 @@
       {
         "id": "m19",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 136 to safely reach full operational capacity.",
-        "strength": 0.96,
+        "strength": 0.956,
         "recalls": 7,
         "term": "long",
         "at": "2026-11-29T07:39:40.203Z"
@@ -304,7 +296,7 @@
       {
         "id": "m31",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 136 to safely reach operational capacity.",
-        "strength": 0.435,
+        "strength": 0.42,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T07:49:39.981Z"
@@ -312,7 +304,7 @@
       {
         "id": "m20",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 136 to reach operational capacity.",
-        "strength": 0.455,
+        "strength": 0.44,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T08:58:05.606Z"
@@ -320,7 +312,7 @@
       {
         "id": "m36",
         "text": "Checked on Zeeb at the junk market while managing very low battery reserves on day 136.",
-        "strength": 0.53,
+        "strength": 0.515,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T09:43:42.737Z"
@@ -328,7 +320,7 @@
       {
         "id": "m37",
         "text": "Plugged into the Hangar Bay 3 dock to restore low battery reserves alongside Zeeb on day 136.",
-        "strength": 0.56,
+        "strength": 0.545,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T10:03:42.507Z"
@@ -336,7 +328,7 @@
       {
         "id": "m28",
         "text": "Aligned optical lenses with Zeeb's new horizon star cluster before power reserves dropped to eight percent on day 136.",
-        "strength": 0.59,
+        "strength": 0.575,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T10:23:33.142Z"
@@ -344,7 +336,7 @@
       {
         "id": "m34",
         "text": "Plugged into the Hangar Bay 3 charging dock on day 137 to recover from critical four percent power level.",
-        "strength": 0.72,
+        "strength": 0.705,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T10:43:32.620Z"
@@ -352,10 +344,18 @@
       {
         "id": "m21",
         "text": "Completed critical power recharge cycle at Hangar Bay 3 dock on day 137 to bring battery reserves back up from four percent.",
-        "strength": 0.8,
+        "strength": 0.785,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T11:03:32.819Z"
+      },
+      {
+        "id": "m27",
+        "text": "Initiated emergency charge cycle at Hangar Bay 3 on day 137 after reserves dropped to three percent.",
+        "strength": 0.75,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-29T11:11:16.647Z"
       }
     ],
     "beliefs": []

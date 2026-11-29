@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1795958343373,
-  "asleep": false,
-  "place": "depot",
-  "action": "drink_oil",
-  "doing": "sipping oil at the fuel depot",
-  "actionStartedAt": "2026-11-29T13:19:03.373Z",
-  "actionMinutes": 30,
-  "thought": "oil is the lifeblood of a bot like me. maybe i can find a way to distill my own from the desert scrub later.",
-  "feeling": "pressing need satisfied",
-  "say": "ah, that hits the spot. good as new.",
-  "mood": 0.326,
-  "energy": -0.094,
+  "lastTick": 1795958944351,
+  "asleep": true,
+  "place": "hangar",
+  "action": "sleep",
+  "doing": "asleep in the charging dock",
+  "actionStartedAt": "2026-11-29T13:29:04.351Z",
+  "actionMinutes": 60,
+  "thought": "(dreaming) dreamed the Dart flew all the way past the second sun.",
+  "feeling": "pretty good actually",
+  "say": "",
+  "mood": 0.349,
+  "energy": -0.044,
   "needs": {
-    "charge": 0.571,
-    "oil": 0,
-    "curiosity": 0.203,
-    "company": 0,
-    "craft": 0.147
+    "charge": 0.618,
+    "oil": 0.04,
+    "curiosity": 0.283,
+    "company": 0.053,
+    "craft": 0.214
   },
   "credits": 5,
   "recent": [
+    {
+      "id": "go_to_sleep",
+      "detail": "",
+      "at": "2026-11-29T13:29:04.351Z"
+    },
     {
       "id": "drink_oil",
       "detail": "buying a cup of premium synthetic oil from the depot merchant.",
@@ -75,11 +80,6 @@
       "id": "browse_wire",
       "detail": "atmospheric drag coefficients on desert moons",
       "at": "2026-11-29T11:41:15.412Z"
-    },
-    {
-      "id": "browse_wire",
-      "detail": "Dry-Docking Hull Surface Maintenance and Repair Standard Practice",
-      "at": "2026-11-29T11:31:15.385Z"
     }
   ],
   "wants": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-11-29T13:19:03.373Z",
+  "lettersCheckedAt": "2026-11-29T13:29:04.351Z",
   "weather": {
     "kind": "clear",
     "temp": 19,
@@ -1648,35 +1648,32 @@
     "source": "Tozeur, Tunisia",
     "at": "2026-11-29T13:09:04.232Z"
   },
-  "sleepDay": 136,
-  "lastReflectDay": 136,
-  "brain": "gemini-3.1-flash-lite",
-  "updatedAt": "2026-11-29T13:19:03.373Z",
+  "sleepDay": 137,
+  "lastReflectDay": 137,
+  "brain": "rules",
+  "updatedAt": "2026-11-29T13:29:04.351Z",
   "clock": {
     "day": 137,
-    "time": "22:33",
-    "hour": 22,
-    "minute": 33
+    "time": "23:53",
+    "hour": 23,
+    "minute": 53
   },
   "townDayMinutes": 180,
-  "placeName": "the fuel depot",
+  "placeName": "Hangar Bay 3",
   "streak": {
-    "action": "drink_oil",
-    "since": "2026-11-29T13:19:03.373Z"
+    "action": "go_to_sleep",
+    "since": "2026-11-29T13:29:04.351Z"
   },
-  "busyUntil": "2026-11-29T13:22:48.373Z",
-  "busyUntilTown": "23:03",
+  "busyUntil": "2026-11-29T13:36:34.351Z",
+  "busyUntilTown": "00:53",
   "runner": "github",
   "model": "gemini-3.1-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "sipping high-grade lubricant at the depot, feeling the gears start to smooth out",
+  "doingWords": "",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
-  "body": [
-    "nod",
-    "lean_in"
-  ],
+  "body": [],
   "pops": {
     "at": "2026-11-29T13:19:03.373Z",
     "items": [
@@ -1694,6 +1691,10 @@
     "at": "2026-11-29T12:57:07.100Z"
   },
   "thoughts": [
+    {
+      "text": "my charge is bugging me most right now.",
+      "at": "2026-11-29T13:29:04.351Z"
+    },
     {
       "text": "oil is the lifeblood of a bot like me. maybe i can find a way to distill my own from the desert scrub later.",
       "at": "2026-11-29T13:19:03.373Z"
@@ -1713,13 +1714,9 @@
     {
       "text": "battery is topped up nicely from the nap and now it is time to lay down some clean beads on the Little Dart. *bweep-tee-bzzt-boop-bip*",
       "at": "2026-11-29T12:37:06.950Z"
-    },
-    {
-      "text": "battery is getting a bit tired after standing out at the ridge. time to plug in and let the juice flow.",
-      "at": "2026-11-29T12:27:07.080Z"
     }
   ],
-  "sayAt": "2026-11-29T13:19:03.373Z",
+  "sayAt": "2026-11-29T13:29:04.351Z",
   "today": {
     "day": 137,
     "counts": {
@@ -1731,7 +1728,8 @@
       "wander": 1,
       "hang_out": 3,
       "nap_dock": 1,
-      "work_dart": 3
+      "work_dart": 3,
+      "go_to_sleep": 1
     }
   },
   "lastDone": {
@@ -1752,7 +1750,7 @@
     "design_ship": "2026-11-29T02:53:41.801Z",
     "send_signal": "2026-11-29T10:33:32.716Z",
     "stargaze": "2026-11-29T10:23:33.142Z",
-    "go_to_sleep": "2026-11-29T04:23:02.382Z",
+    "go_to_sleep": "2026-11-29T13:29:04.351Z",
     "chat_patrons": "2026-11-29T07:09:39.879Z",
     "busk": "2026-11-29T06:59:40.316Z",
     "cantina_band": "2026-11-29T07:29:39.583Z",
@@ -1798,6 +1796,20 @@
     "at": "2026-11-29T13:09:03.969Z"
   },
   "said": [
+    {
+      "text": "(dreaming) dreamed the Dart flew all the way past the second sun.",
+      "kind": "think",
+      "at": "2026-11-29T13:29:04.351Z",
+      "town": "day 137 23:53",
+      "place": "Hangar Bay 3"
+    },
+    {
+      "text": "my charge is bugging me most right now.",
+      "kind": "think",
+      "at": "2026-11-29T13:29:04.351Z",
+      "town": "day 137 23:53",
+      "place": "Hangar Bay 3"
+    },
     {
       "text": "ah, that hits the spot. good as new.",
       "kind": "say",
@@ -2833,20 +2845,6 @@
       "at": "2026-11-28T22:55:45.119Z",
       "town": "day 133 03:27",
       "place": "Hangar Bay 3"
-    },
-    {
-      "text": "right then tack, let us check that final vector one more time before we roll back to the hangar.",
-      "kind": "say",
-      "at": "2026-11-28T22:45:44.957Z",
-      "town": "day 133 02:07",
-      "place": "Hangar Bay 3"
-    },
-    {
-      "text": "tack's optical lens is recharging right on schedule, and our coordinates are lining up nicely. time to head back soon and finish those plates!",
-      "kind": "think",
-      "at": "2026-11-28T22:45:44.957Z",
-      "town": "day 133 02:07",
-      "place": "Hangar Bay 3"
     }
   ],
   "flight": {
@@ -2857,7 +2855,7 @@
     "at": "2026-11-29T08:28:05.801Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-11-29T13:19:03.373Z",
+  "feedArchivedAt": "2026-11-29T13:29:04.351Z",
   "plans": [],
   "searches": [
     {

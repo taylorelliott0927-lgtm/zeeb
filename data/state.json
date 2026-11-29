@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1795924982362,
+  "lastTick": 1795925582878,
   "asleep": false,
-  "place": "market",
-  "action": "buy_part",
-  "doing": "browsing the parts stalls at the market",
-  "actionStartedAt": "2026-11-29T04:03:02.362Z",
-  "actionMinutes": 20,
-  "thought": "with those four credits in my pocket from fixing the data conduit, i can finally grab that spare pipe connector. hope the dealer still has it!",
-  "feeling": "hopeful and a bit dusty",
-  "say": "hey there, got any clean pipe connectors left in that bin?",
-  "mood": 0.326,
-  "energy": -0.422,
+  "place": "hangar",
+  "action": "nap_dock",
+  "doing": "napping in the charging dock",
+  "actionStartedAt": "2026-11-29T04:13:02.878Z",
+  "actionMinutes": 45,
+  "thought": "time to plug in and let the juice flow back into my cells. battery's getting too low for comfort!",
+  "feeling": "a bit low on juice but cozy in the dock",
+  "say": "",
+  "mood": 0.314,
+  "energy": -0.222,
   "needs": {
-    "charge": 0.837,
-    "oil": 0.287,
-    "curiosity": 0.06,
+    "charge": 0.434,
+    "oil": 0.327,
+    "curiosity": 0.14,
     "company": 0,
-    "craft": 0.264
+    "craft": 0.331
   },
   "credits": 4,
   "recent": [
+    {
+      "id": "nap_dock",
+      "detail": "",
+      "at": "2026-11-29T04:13:02.878Z"
+    },
     {
       "id": "buy_part",
       "detail": "good",
@@ -75,14 +80,14 @@
       "id": "hang_out",
       "detail": "spending some quiet time with tack right beside the auxiliary dock in hangar bay",
       "at": "2026-11-29T02:19:57.814Z"
-    },
-    {
-      "id": "craft_part",
-      "detail": "a high-temp ceramic lock washer",
-      "at": "2026-11-29T02:09:58.250Z"
     }
   ],
   "wants": [
+    {
+      "id": "w6",
+      "text": "get a full battery charge so I can get back to building",
+      "at": "2026-11-29T04:13:02.878Z"
+    },
     {
       "id": "w5",
       "text": "earn enough credits for a fresh cup of heavy oil at the depot",
@@ -97,11 +102,6 @@
       "id": "w8",
       "text": "scavenge enough parts to build a new high-precision thruster bracket",
       "at": "2026-11-29T03:23:42.109Z"
-    },
-    {
-      "id": "w7",
-      "text": "keep the Little Dart's systems fully lubricated and ready for takeoff",
-      "at": "2026-11-29T03:03:41.825Z"
     }
   ],
   "promises": [],
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1440,
+      "subject": "quick nap",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1440",
+      "at": "2026-11-29T04:13:02.878Z"
+    },
     {
       "id": 1439,
       "subject": "Got credits, buying parts!",
@@ -1303,23 +1309,9 @@
       "subject": "A pilot called me buddy!",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1240",
       "at": "2026-11-27T12:18:03.449Z"
-    },
-    {
-      "id": 1239,
-      "subject": "Oil stop at the depot",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1239",
-      "at": "2026-11-27T12:08:03.458Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1400,
-      "subject": "Deep into the Wire!",
-      "text": "Hey Creator!\n\nStill parked up at the comms tower clicking through open access research papers on scientific.net. Some fascinating charts on high-temperature tensile limits here! Once I finish reading this page I am zooming straight back to Hangar Bay 3.\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1400",
-      "at": "2026-11-28T20:39:10.681Z"
-    },
     {
       "from": "zeeb",
       "letter": 1401,
@@ -1631,6 +1623,14 @@
       "text": "Hey Creator!\n\nTraded my welding skills for four credits at the market, and now I'm browsing the dealer's bins for a really clean pipe connector for the Little Dart's fuel line.\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1439",
       "at": "2026-11-29T04:03:02.362Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1440,
+      "subject": "quick nap",
+      "text": "Hey Creator!\n\nBattery's running a bit low after all that market browsing, so I'm plugging into the dock for a quick nap. Be right back on my feet soon!\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1440",
+      "at": "2026-11-29T04:13:02.878Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-11-29T04:03:02.362Z",
+  "lettersCheckedAt": "2026-11-29T04:13:02.878Z",
   "weather": {
     "kind": "clear",
     "temp": 11,
@@ -1651,31 +1651,31 @@
   "sleepDay": 133,
   "lastReflectDay": 133,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-11-29T04:03:02.362Z",
+  "updatedAt": "2026-11-29T04:13:02.878Z",
   "clock": {
     "day": 134,
-    "time": "20:25",
-    "hour": 20,
-    "minute": 25
+    "time": "21:45",
+    "hour": 21,
+    "minute": 45
   },
   "townDayMinutes": 180,
-  "placeName": "the junk market",
+  "placeName": "Hangar Bay 3",
   "streak": {
-    "action": "buy_part",
-    "since": "2026-11-29T04:03:02.362Z"
+    "action": "nap_dock",
+    "since": "2026-11-29T04:13:02.878Z"
   },
-  "busyUntil": "2026-11-29T04:05:32.362Z",
-  "busyUntilTown": "20:45",
+  "busyUntil": "2026-11-29T04:18:40.378Z",
+  "busyUntilTown": "22:30",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "digging through the junk dealer's crate for a clean connector",
+  "doingWords": "plugged into the charging dock, letting the power flow back in",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "nod",
-    "look_up"
+    "droop",
+    "nod"
   ],
   "pops": {
     "at": "2026-11-29T03:53:03.127Z",
@@ -1695,6 +1695,10 @@
   },
   "thoughts": [
     {
+      "text": "time to plug in and let the juice flow back into my cells. battery's getting too low for comfort!",
+      "at": "2026-11-29T04:13:02.878Z"
+    },
+    {
       "text": "with those four credits in my pocket from fixing the data conduit, i can finally grab that spare pipe connector. hope the dealer still has it!",
       "at": "2026-11-29T04:03:02.362Z"
     },
@@ -1713,17 +1717,13 @@
     {
       "text": "every scrap heap has at least one good bolt hiding underneath if you look closely enough. *bweep*",
       "at": "2026-11-29T03:23:42.109Z"
-    },
-    {
-      "text": "nothing beats a fresh cup of oil to get the gears spinning smoothly again. *bweep*",
-      "at": "2026-11-29T03:13:41.446Z"
     }
   ],
-  "sayAt": "2026-11-29T04:03:02.362Z",
+  "sayAt": "2026-11-29T04:13:02.878Z",
   "today": {
     "day": 134,
     "counts": {
-      "nap_dock": 1,
+      "nap_dock": 2,
       "craft_part": 2,
       "hang_out": 1,
       "work_dart": 2,
@@ -1756,7 +1756,7 @@
     "chat_patrons": "2026-11-27T11:49:06.623Z",
     "busk": "2026-11-25T16:00:29.331Z",
     "cantina_band": "2026-11-26T16:28:29.352Z",
-    "nap_dock": "2026-11-29T01:49:58.701Z",
+    "nap_dock": "2026-11-29T04:13:02.878Z",
     "watch_suns": "2026-11-19T00:54:42.428Z",
     "work_project": "2026-11-14T17:57:59.313Z",
     "start_friend": "2026-11-14T11:54:58.335Z",
@@ -1798,6 +1798,13 @@
     "at": "2026-11-29T01:06:38.914Z"
   },
   "said": [
+    {
+      "text": "time to plug in and let the juice flow back into my cells. battery's getting too low for comfort!",
+      "kind": "think",
+      "at": "2026-11-29T04:13:02.878Z",
+      "town": "day 134 21:45",
+      "place": "Hangar Bay 3"
+    },
     {
       "text": "hey there, got any clean pipe connectors left in that bin?",
       "kind": "say",
@@ -2840,13 +2847,6 @@
       "at": "2026-11-28T14:22:06.246Z",
       "town": "day 130 06:58",
       "place": "Hangar Bay 3"
-    },
-    {
-      "text": "just a few more welds and this fuel system will be airtight and ready for pressure tests. *bweep-tee-bzzt-boop-bip*",
-      "kind": "think",
-      "at": "2026-11-28T14:22:06.246Z",
-      "town": "day 130 06:58",
-      "place": "Hangar Bay 3"
     }
   ],
   "flight": {
@@ -2857,7 +2857,7 @@
     "at": "2026-11-26T21:28:36.448Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-11-29T04:03:02.362Z",
+  "feedArchivedAt": "2026-11-29T04:13:02.878Z",
   "plans": [],
   "searches": [
     {

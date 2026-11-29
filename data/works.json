@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 34",
-    "progress": 23,
-    "version": 2,
-    "lastChange": "riveted a high-temp ceramic lock washer onto the Little Dart's tail assembly and fused a new heat shield tile in place (used Nim, a little landing strut)",
+    "progress": 33,
+    "version": 3,
+    "lastChange": "welded three more high-temp ceramic lock washers onto the Little Dart's aft section and fused them with a quick laser burst (used Tok, a mystery box that hums)",
     "log": [
+      {
+        "version": 3,
+        "change": "welded three more high-temp ceramic lock washers onto the Little Dart's aft section and fused them with a quick laser burst (used Tok, a mystery box that hums)",
+        "progress": 33,
+        "at": "2026-11-29T12:47:06.933Z"
+      },
       {
         "version": 2,
         "change": "riveted a high-temp ceramic lock washer onto the Little Dart's tail assembly and fused a new heat shield tile in place (used Nim, a little landing strut)",
@@ -238,12 +244,6 @@
         "change": "riveting and welding lightweight aluminum gussets onto the Little Dart interstage ring for extra structural support",
         "progress": 57,
         "at": "2026-11-27T23:12:20.260Z"
-      },
-      {
-        "version": 9,
-        "change": "routing and securing the thick copper cable harness for the Little Dart tow winch",
-        "progress": 53,
-        "at": "2026-11-27T20:32:37.556Z"
       }
     ],
     "launched": [
@@ -4716,7 +4716,7 @@
         }
       }
     ],
-    "partsUsed": 2,
+    "partsUsed": 3,
     "parts": [
       {
         "name": "Tilly",
@@ -4727,6 +4727,11 @@
         "name": "Nim",
         "what": "a little landing strut",
         "version": 2
+      },
+      {
+        "name": "Tok",
+        "what": "a mystery box that hums",
+        "version": 3
       }
     ],
     "design": null
@@ -5003,11 +5008,6 @@
       "name": "Captain",
       "what": "a cracked navigation chip",
       "at": "2026-11-29T07:09:39.879Z"
-    },
-    {
-      "name": "Tok",
-      "what": "a mystery box that hums",
-      "at": "2026-11-29T06:24:27.006Z"
     }
   ],
   "reads": [

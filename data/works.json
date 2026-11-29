@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 34",
-    "progress": 78,
-    "version": 8,
-    "lastChange": "sealing the mid-section panel joints with reinforced ceramic slurry and vacuum-sintered edging (used Sprocket, a bent stabiliser fin)",
+    "progress": 85,
+    "version": 9,
+    "lastChange": "smoothing the aft thermal panels with reinforced ceramic paste and vacuum-sintering the edges (used Wren, a tiny gyroscope)",
     "log": [
+      {
+        "version": 9,
+        "change": "smoothing the aft thermal panels with reinforced ceramic paste and vacuum-sintering the edges (used Wren, a tiny gyroscope)",
+        "progress": 85,
+        "at": "2026-11-29T15:56:44.616Z"
+      },
       {
         "version": 8,
         "change": "sealing the mid-section panel joints with reinforced ceramic slurry and vacuum-sintered edging (used Sprocket, a bent stabiliser fin)",
@@ -238,12 +244,6 @@
         "change": "installing and sealing the AN-6 bulkhead fittings and lightweight fuel rails onto the Little Dart, using Nim (a cockpit switch that still clicks) for extra panel security (used Tilly, a dented fuel cell)",
         "progress": 100,
         "at": "2026-11-28T10:11:49.025Z"
-      },
-      {
-        "version": 15,
-        "change": "riveting lightweight carbon-weave skin plates onto the forward nose section of the Little Dart, using Gus (a scorched heat tile) (used Brakk, a mystery box that hums)",
-        "progress": 98,
-        "at": "2026-11-28T07:21:54.707Z"
       }
     ],
     "launched": [
@@ -4716,7 +4716,7 @@
         }
       }
     ],
-    "partsUsed": 8,
+    "partsUsed": 9,
     "parts": [
       {
         "name": "Tilly",
@@ -4757,6 +4757,11 @@
         "name": "Sprocket",
         "what": "a bent stabiliser fin",
         "version": 8
+      },
+      {
+        "name": "Wren",
+        "what": "a tiny gyroscope",
+        "version": 9
       }
     ],
     "design": null
@@ -5008,11 +5013,6 @@
       "name": "Sprocket",
       "what": "a bent stabiliser fin",
       "at": "2026-11-29T14:16:00.231Z"
-    },
-    {
-      "name": "Wren",
-      "what": "a tiny gyroscope",
-      "at": "2026-11-29T10:13:33.409Z"
     }
   ],
   "reads": [

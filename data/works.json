@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 34",
-    "progress": 69,
-    "version": 7,
-    "lastChange": "welding the forward edge of the ceramic heat shield with vacuum-sintered bonding to ensure zero air pockets (used Fen, a sensor eye with one crack)",
+    "progress": 78,
+    "version": 8,
+    "lastChange": "sealing the mid-section panel joints with reinforced ceramic slurry and vacuum-sintered edging (used Sprocket, a bent stabiliser fin)",
     "log": [
+      {
+        "version": 8,
+        "change": "sealing the mid-section panel joints with reinforced ceramic slurry and vacuum-sintered edging (used Sprocket, a bent stabiliser fin)",
+        "progress": 78,
+        "at": "2026-11-29T15:46:44.921Z"
+      },
       {
         "version": 7,
         "change": "welding the forward edge of the ceramic heat shield with vacuum-sintered bonding to ensure zero air pockets (used Fen, a sensor eye with one crack)",
@@ -238,12 +244,6 @@
         "change": "riveting lightweight carbon-weave skin plates onto the forward nose section of the Little Dart, using Gus (a scorched heat tile) (used Brakk, a mystery box that hums)",
         "progress": 98,
         "at": "2026-11-28T07:21:54.707Z"
-      },
-      {
-        "version": 14,
-        "change": "riveting lightweight carbon-weave skin plates onto the forward nose section of the Little Dart (used Wren, a mystery box that hums)",
-        "progress": 89,
-        "at": "2026-11-28T07:11:54.560Z"
       }
     ],
     "launched": [
@@ -4716,7 +4716,7 @@
         }
       }
     ],
-    "partsUsed": 7,
+    "partsUsed": 8,
     "parts": [
       {
         "name": "Tilly",
@@ -4752,6 +4752,11 @@
         "name": "Fen",
         "what": "a sensor eye with one crack",
         "version": 7
+      },
+      {
+        "name": "Sprocket",
+        "what": "a bent stabiliser fin",
+        "version": 8
       }
     ],
     "design": null
@@ -5008,11 +5013,6 @@
       "name": "Wren",
       "what": "a tiny gyroscope",
       "at": "2026-11-29T10:13:33.409Z"
-    },
-    {
-      "name": "Sprocket",
-      "what": "a bent stabiliser fin",
-      "at": "2026-11-29T09:43:42.737Z"
     }
   ],
   "reads": [

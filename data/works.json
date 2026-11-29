@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 34",
-    "progress": 43,
-    "version": 4,
-    "lastChange": "welded a custom tapered high-temp ceramic nose cap onto the Little Dart's forward tip and smoothed the joints with a laser pass (used Captain, a cracked navigation chip)",
+    "progress": 53,
+    "version": 5,
+    "lastChange": "welding custom high-temp ceramic lock washers over the latest batch of ceramic tiles on the Little Dart's belly to ensure a perfectly smooth, warp-resistant surface. (used Tilly, a tiny gyroscope)",
     "log": [
+      {
+        "version": 5,
+        "change": "welding custom high-temp ceramic lock washers over the latest batch of ceramic tiles on the Little Dart's belly to ensure a perfectly smooth, warp-resistant surface. (used Tilly, a tiny gyroscope)",
+        "progress": 53,
+        "at": "2026-11-29T13:49:03.502Z"
+      },
       {
         "version": 4,
         "change": "welded a custom tapered high-temp ceramic nose cap onto the Little Dart's forward tip and smoothed the joints with a laser pass (used Captain, a cracked navigation chip)",
@@ -238,12 +244,6 @@
         "change": "welding Fen the bent stabiliser fin onto the open lattice interstage to reinforce lateral load limits (used Sprocket, a tiny gyroscope)",
         "progress": 72,
         "at": "2026-11-28T05:14:52.618Z"
-      },
-      {
-        "version": 11,
-        "change": "welding catenary-braced titanium tension wires onto the Little Dart lower frame section for optimal load distribution (used Brakk, half a thruster nozzle)",
-        "progress": 63,
-        "at": "2026-11-28T03:21:23.139Z"
       }
     ],
     "launched": [
@@ -4716,7 +4716,7 @@
         }
       }
     ],
-    "partsUsed": 4,
+    "partsUsed": 5,
     "parts": [
       {
         "name": "Tilly",
@@ -4737,6 +4737,11 @@
         "name": "Captain",
         "what": "a cracked navigation chip",
         "version": 4
+      },
+      {
+        "name": "Tilly",
+        "what": "a tiny gyroscope",
+        "version": 5
       }
     ],
     "design": null
@@ -5003,11 +5008,6 @@
       "name": "Otto",
       "what": "a little landing strut",
       "at": "2026-11-29T09:43:42.737Z"
-    },
-    {
-      "name": "Tilly",
-      "what": "a tiny gyroscope",
-      "at": "2026-11-29T07:09:39.879Z"
     }
   ],
   "reads": [

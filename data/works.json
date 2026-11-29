@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 34",
-    "progress": 13,
-    "version": 1,
-    "lastChange": "bolted a new fin on (used Tilly, a coil of copper wire)",
+    "progress": 23,
+    "version": 2,
+    "lastChange": "riveted a high-temp ceramic lock washer onto the Little Dart's tail assembly and fused a new heat shield tile in place (used Nim, a little landing strut)",
     "log": [
+      {
+        "version": 2,
+        "change": "riveted a high-temp ceramic lock washer onto the Little Dart's tail assembly and fused a new heat shield tile in place (used Nim, a little landing strut)",
+        "progress": 23,
+        "at": "2026-11-29T12:37:06.950Z"
+      },
       {
         "version": 1,
         "change": "bolted a new fin on (used Tilly, a coil of copper wire)",
@@ -238,12 +244,6 @@
         "change": "routing and securing the thick copper cable harness for the Little Dart tow winch",
         "progress": 53,
         "at": "2026-11-27T20:32:37.556Z"
-      },
-      {
-        "version": 8,
-        "change": "mounting optical isolator chips onto the stepper driver board to protect the control logic from power surges",
-        "progress": 51,
-        "at": "2026-11-27T20:22:37.503Z"
       }
     ],
     "launched": [
@@ -4716,12 +4716,17 @@
         }
       }
     ],
-    "partsUsed": 1,
+    "partsUsed": 2,
     "parts": [
       {
         "name": "Tilly",
         "what": "a coil of copper wire",
         "version": 1
+      },
+      {
+        "name": "Nim",
+        "what": "a little landing strut",
+        "version": 2
       }
     ],
     "design": null
@@ -5003,11 +5008,6 @@
       "name": "Tok",
       "what": "a mystery box that hums",
       "at": "2026-11-29T06:24:27.006Z"
-    },
-    {
-      "name": "Nim",
-      "what": "a little landing strut",
-      "at": "2026-11-29T03:43:03.099Z"
     }
   ],
   "reads": [

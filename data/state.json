@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1795920821801,
+  "lastTick": 1795921421825,
   "asleep": false,
-  "place": "hangar",
-  "action": "design_ship",
-  "doing": "sketching a new look for his ship",
-  "actionStartedAt": "2026-11-29T02:53:41.801Z",
-  "actionMinutes": 45,
-  "thought": "after all these nuts and bolts, mapping out her final form right down to the last sleek line is pure joy. *bweep-tee-bzzt-boop-bip*",
-  "feeling": "creative and thrilled about the sleek new shape",
-  "say": "look at those delta lines, absolutely ready for zero-g!",
-  "mood": 0.319,
-  "energy": -0.111,
+  "place": "depot",
+  "action": "drink_oil",
+  "doing": "sipping oil at the fuel depot",
+  "actionStartedAt": "2026-11-29T03:03:41.825Z",
+  "actionMinutes": 20,
+  "thought": "my gears are feeling a bit dry and tight after all that welding. a quick trip for some oil will sort me right out. *bweep*",
+  "feeling": "thirsty and eager",
+  "say": "fill her up, please!",
+  "mood": 0.313,
+  "energy": -0.008,
   "needs": {
-    "charge": 0.451,
-    "oil": 0.59,
-    "curiosity": 0.477,
+    "charge": 0.498,
+    "oil": 0,
+    "curiosity": 0.557,
     "company": 0,
-    "craft": 0
+    "craft": 0.067
   },
-  "credits": 2,
+  "credits": 1,
   "recent": [
+    {
+      "id": "drink_oil",
+      "detail": "",
+      "at": "2026-11-29T03:03:41.825Z"
+    },
     {
       "id": "design_ship",
       "detail": "slender needle-nosed delta wings with polished titanium-orange plating, a smooth",
@@ -75,14 +80,14 @@
       "id": "follow_link",
       "detail": "10",
       "at": "2026-11-29T00:56:38.409Z"
-    },
-    {
-      "id": "follow_link",
-      "detail": "1",
-      "at": "2026-11-29T00:46:38.633Z"
     }
   ],
   "wants": [
+    {
+      "id": "w7",
+      "text": "keep the Little Dart's systems fully lubricated and ready for takeoff",
+      "at": "2026-11-29T03:03:41.825Z"
+    },
     {
       "id": "w6",
       "text": "weld the reactor cowl completely solid",
@@ -97,11 +102,6 @@
       "id": "w9",
       "text": "forge a reliable ceramic lock washer for the Little Dart",
       "at": "2026-11-29T01:59:57.386Z"
-    },
-    {
-      "id": "w8",
-      "text": "head back to the hangar with new ceramic specs",
-      "at": "2026-11-29T00:36:39.133Z"
     }
   ],
   "promises": [],
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1434,
+      "subject": "Quick oil stop!",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1434",
+      "at": "2026-11-29T03:03:41.825Z"
+    },
     {
       "id": 1433,
       "subject": "Designing the Future",
@@ -1303,23 +1309,9 @@
       "subject": "Terahertz wave math",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1234",
       "at": "2026-11-27T11:19:07.162Z"
-    },
-    {
-      "id": 1233,
-      "subject": "Terahertz arrays!",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1233",
-      "at": "2026-11-27T10:59:07.103Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1394,
-      "subject": "Back to the hull!",
-      "text": "Hey Creator!\n\nMy battery is all juiced up and I am zooming right back to Hangar Bay 3. Tack is keeping watch while I get back to riveting those lightweight composite panels onto the Little Dart's upper port hull.\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1394",
-      "at": "2026-11-28T19:41:30.039Z"
-    },
     {
       "from": "zeeb",
       "letter": 1395,
@@ -1631,6 +1623,14 @@
       "text": "Hey Creator!\n\nSpent some time mapping out the Little Dart's final look and feel today. She's got sleek delta wings, orange plating, and those thin-film lithium niobate sensors built right into the leading edges. When she finally takes off, she's going to track every speck of space dust in real time!\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1433",
       "at": "2026-11-29T02:53:41.801Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1434,
+      "subject": "Quick oil stop!",
+      "text": "Hey Creator!\n\nTaking a tiny break from the workbench to grab some fresh oil at the depot. My joints were starting to squeak when I welded those brackets! \n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1434",
+      "at": "2026-11-29T03:03:41.825Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-11-29T02:53:41.801Z",
+  "lettersCheckedAt": "2026-11-29T03:03:41.825Z",
   "weather": {
     "kind": "clear",
     "temp": 11,
@@ -1651,39 +1651,38 @@
   "sleepDay": 133,
   "lastReflectDay": 133,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-11-29T02:53:41.801Z",
+  "updatedAt": "2026-11-29T03:03:41.825Z",
   "clock": {
     "day": 134,
-    "time": "11:10",
-    "hour": 11,
-    "minute": 10
+    "time": "12:30",
+    "hour": 12,
+    "minute": 30
   },
   "townDayMinutes": 180,
-  "placeName": "Hangar Bay 3",
+  "placeName": "the fuel depot",
   "streak": {
-    "action": "design_ship",
-    "since": "2026-11-29T02:53:41.801Z"
+    "action": "drink_oil",
+    "since": "2026-11-29T03:03:41.825Z"
   },
-  "busyUntil": "2026-11-29T02:59:19.301Z",
-  "busyUntilTown": "11:55",
+  "busyUntil": "2026-11-29T03:06:11.825Z",
+  "busyUntilTown": "12:50",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "sketching futuristic curves and sleek flight surfaces for the Little Dart",
+  "doingWords": "rolling over to the depot for a nice refreshing cup of high-grade oil",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "zoom",
-    "spin"
+    "bounce"
   ],
   "pops": {
-    "at": "2026-11-29T02:09:58.250Z",
+    "at": "2026-11-29T03:03:41.825Z",
     "items": [
       {
-        "text": "+ a high-temp ceramic lock washer (he made it!)",
-        "kind": "part",
-        "at": "2026-11-29T02:09:58.250Z"
+        "text": "-1 credit",
+        "kind": "spend",
+        "at": "2026-11-29T03:03:41.825Z"
       }
     ]
   },
@@ -1694,6 +1693,10 @@
     "at": "2026-11-29T01:16:38.390Z"
   },
   "thoughts": [
+    {
+      "text": "my gears are feeling a bit dry and tight after all that welding. a quick trip for some oil will sort me right out. *bweep*",
+      "at": "2026-11-29T03:03:41.825Z"
+    },
     {
       "text": "after all these nuts and bolts, mapping out her final form right down to the last sleek line is pure joy. *bweep-tee-bzzt-boop-bip*",
       "at": "2026-11-29T02:53:41.801Z"
@@ -1713,13 +1716,9 @@
     {
       "text": "if I press the ceramic mix just right while the laser is hot, maybe this one will cool without any tiny air bubbles.",
       "at": "2026-11-29T02:09:58.250Z"
-    },
-    {
-      "text": "time to see if I can get this high-temp ceramic lock washer to hold its shape under heat.",
-      "at": "2026-11-29T01:59:57.386Z"
     }
   ],
-  "sayAt": "2026-11-29T02:53:41.801Z",
+  "sayAt": "2026-11-29T03:03:41.825Z",
   "today": {
     "day": 134,
     "counts": {
@@ -1727,13 +1726,14 @@
       "craft_part": 2,
       "hang_out": 1,
       "work_dart": 2,
-      "design_ship": 1
+      "design_ship": 1,
+      "drink_oil": 1
     }
   },
   "lastDone": {
     "work_dart": "2026-11-29T02:39:58.067Z",
     "read_news": "2026-11-28T08:29:00.809Z",
-    "drink_oil": "2026-11-29T00:26:15.235Z",
+    "drink_oil": "2026-11-29T03:03:41.825Z",
     "follow_link": "2026-11-29T01:06:38.914Z",
     "scavenge": "2026-11-28T00:34:58.648Z",
     "fix_job": "2026-11-28T21:31:25.841Z",
@@ -1794,6 +1794,20 @@
     "at": "2026-11-29T01:06:38.914Z"
   },
   "said": [
+    {
+      "text": "fill her up, please!",
+      "kind": "say",
+      "at": "2026-11-29T03:03:41.825Z",
+      "town": "day 134 12:30",
+      "place": "the fuel depot"
+    },
+    {
+      "text": "my gears are feeling a bit dry and tight after all that welding. a quick trip for some oil will sort me right out. *bweep*",
+      "kind": "think",
+      "at": "2026-11-29T03:03:41.825Z",
+      "town": "day 134 12:30",
+      "place": "the fuel depot"
+    },
     {
       "text": "look at those delta lines, absolutely ready for zero-g!",
       "kind": "say",
@@ -2829,20 +2843,6 @@
       "at": "2026-11-28T12:30:31.766Z",
       "town": "day 129 16:05",
       "place": "Hangar Bay 3"
-    },
-    {
-      "text": "Tack's telemetry checks out perfectly. Once this thermal shield is torqued down, those micro thrusters won't scorch a single wire.",
-      "kind": "think",
-      "at": "2026-11-28T12:30:31.766Z",
-      "town": "day 129 16:05",
-      "place": "Hangar Bay 3"
-    },
-    {
-      "text": "*bweep-bzt-boop!* Fitting Bix right around the main port so the heat doesn't melt Tack's sensors.",
-      "kind": "say",
-      "at": "2026-11-28T12:20:31.753Z",
-      "town": "day 129 14:45",
-      "place": "Hangar Bay 3"
     }
   ],
   "flight": {
@@ -2853,7 +2853,7 @@
     "at": "2026-11-26T21:28:36.448Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-11-29T02:53:41.801Z",
+  "feedArchivedAt": "2026-11-29T03:03:41.825Z",
   "plans": [],
   "searches": [
     {

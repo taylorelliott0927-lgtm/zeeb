@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": -0.074,
-    "energy": 0.331,
+    "mood": 0.014,
+    "energy": 0.368,
     "needs": {
-      "charge": 0.084,
-      "oil": 0.35,
-      "curiosity": 1,
-      "company": 0.048,
+      "charge": 0.126,
+      "oil": 0.386,
+      "curiosity": 0.7,
+      "company": 0.126,
       "craft": 1
     },
-    "place": "depot",
-    "action": "drink_oil",
-    "doing": "sipping oil at the fuel depot",
-    "thought": "The horizon is clear tonight. Perhaps Zeeb will talk about the trade routes near the Oryn nebula. I should align my chassis with his to keep a balanced stance.",
-    "feeling": "a little flat",
+    "place": "ridge",
+    "action": "stargaze",
+    "doing": "standing on the edge of the dune ridge, tracking stellar shifts and calculating the trajectory of distant nebulae as the sky clears.",
+    "thought": "The light from the Kessa-9 nebula is shifting slightly. If I plot the curve against the current magnetic alignment, the navigation route to the Outer Rim will be much smoother.",
+    "feeling": "content and focused",
     "say": "",
     "recent": [
+      {
+        "id": "stargaze",
+        "at": "2026-11-29T13:39:03.797Z"
+      },
       {
         "id": "drink_oil",
         "at": "2026-11-29T13:29:04.351Z"
@@ -201,22 +205,18 @@
       {
         "id": "hang_out",
         "at": "2026-11-29T11:51:16.299Z"
-      },
-      {
-        "id": "nap_dock",
-        "at": "2026-11-29T11:41:15.412Z"
       }
     ],
-    "busyUntil": "2026-11-29T13:31:34.351Z",
+    "busyUntil": "2026-11-29T14:01:33.797Z",
     "asleep": false,
-    "lastTick": 1795958944351
+    "lastTick": 1795959543797
   },
   "mem": {
     "memories": [
       {
         "id": "m22",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock to restore critically low battery reserves on day 132.",
-        "strength": 0.56,
+        "strength": 0.556,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-28T20:01:30.329Z"
@@ -224,7 +224,7 @@
       {
         "id": "m23",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock on day 134 to restore critically low battery reserves.",
-        "strength": 0.617,
+        "strength": 0.613,
         "recalls": 1,
         "term": "long",
         "at": "2026-11-29T01:49:58.701Z"
@@ -232,7 +232,7 @@
       {
         "id": "m33",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 134 to safely reach full operational capacity.",
-        "strength": 0.652,
+        "strength": 0.648,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T02:43:42.797Z"
@@ -240,7 +240,7 @@
       {
         "id": "m19",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 136 to safely reach full operational capacity.",
-        "strength": 0.896,
+        "strength": 0.892,
         "recalls": 7,
         "term": "long",
         "at": "2026-11-29T07:39:40.203Z"
@@ -248,7 +248,7 @@
       {
         "id": "m21",
         "text": "Completed critical power recharge cycle at Hangar Bay 3 dock on day 137 to bring battery reserves back up from four percent.",
-        "strength": 0.56,
+        "strength": 0.545,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T11:03:32.819Z"
@@ -256,7 +256,7 @@
       {
         "id": "m27",
         "text": "Initiated emergency charge cycle at Hangar Bay 3 on day 137 after reserves dropped to three percent.",
-        "strength": 0.525,
+        "strength": 0.51,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T11:11:16.647Z"
@@ -264,7 +264,7 @@
       {
         "id": "m26",
         "text": "Completed another essential recharge cycle at Hangar Bay 3 to secure stable power levels on day 137.",
-        "strength": 0.54,
+        "strength": 0.525,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T11:21:15.566Z"
@@ -272,7 +272,7 @@
       {
         "id": "m35",
         "text": "Maintained steady connection to the Hangar Bay 3 charging dock on day 137 to ensure complete power stabilization.",
-        "strength": 0.57,
+        "strength": 0.555,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T11:41:15.412Z"
@@ -280,23 +280,15 @@
       {
         "id": "m24",
         "text": "Joined Zeeb at the dune ridge on day 137 to observe the clear sky and discuss potential travel routes.",
-        "strength": 0.535,
+        "strength": 0.52,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T11:51:16.299Z"
       },
       {
-        "id": "m30",
-        "text": "Observed the clear horizon with Zeeb from the dune ridge on day 137, noting the lack of dust interference in the local navigation lanes.",
-        "strength": 0.5,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-29T12:01:15.641Z"
-      },
-      {
         "id": "m32",
         "text": "Observed a clear thermosphere vector with Zeeb from the dune ridge on day 137, noting the lack of dust while battling low battery reserves.",
-        "strength": 0.515,
+        "strength": 0.5,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T12:07:06.906Z"
@@ -304,7 +296,7 @@
       {
         "id": "m31",
         "text": "Returned to Hangar Bay 3 on day 137 to recharge low power reserves after visiting the dune ridge.",
-        "strength": 0.63,
+        "strength": 0.615,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T12:17:06.435Z"
@@ -312,7 +304,7 @@
       {
         "id": "m25",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 137 to bring battery levels back to operational status.",
-        "strength": 0.645,
+        "strength": 0.63,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T12:27:07.080Z"
@@ -320,7 +312,7 @@
       {
         "id": "m20",
         "text": "Plugged back into the Hangar Bay 3 auxiliary dock on day 137 to recover critical energy reserves.",
-        "strength": 0.66,
+        "strength": 0.645,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T12:37:06.950Z"
@@ -328,7 +320,7 @@
       {
         "id": "m36",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 137 to bring battery levels back to safe operational status.",
-        "strength": 0.675,
+        "strength": 0.66,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T12:47:06.933Z"
@@ -336,7 +328,7 @@
       {
         "id": "m37",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 137 to ensure complete battery recovery.",
-        "strength": 0.64,
+        "strength": 0.625,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T12:57:07.100Z"
@@ -344,7 +336,7 @@
       {
         "id": "m28",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 137 to recover safety thresholds.",
-        "strength": 0.72,
+        "strength": 0.705,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T13:09:03.969Z"
@@ -352,15 +344,30 @@
       {
         "id": "m29",
         "text": "Finished charging at Hangar Bay 3 and joined Zeeb at the fuel depot to observe the clear night sky.",
-        "strength": 0.735,
+        "strength": 0.72,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T13:19:03.373Z"
+      },
+      {
+        "id": "m34",
+        "text": "Spent 180 minutes on the dune ridge mapping the Kessa-9 nebula; navigation data updated.",
+        "strength": 0.75,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-29T13:39:03.797Z"
       }
     ],
     "beliefs": []
   },
   "diary": [
+    {
+      "day": 138,
+      "time": "01:13",
+      "title": "Clear Skies",
+      "text": "The atmosphere at the depot is perfectly still tonight. Static levels are low, allowing for a crisp observation of the constellations. My optics twitch with every new coordinate locked into the database. A productive night.",
+      "at": "2026-11-29T13:39:03.797Z"
+    },
     {
       "day": 137,
       "time": "22:33",

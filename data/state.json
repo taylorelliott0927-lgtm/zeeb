@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1795987196899,
+  "lastTick": 1795987796958,
   "asleep": false,
   "place": "market",
-  "action": "scavenge",
-  "doing": "digging through the junk piles",
-  "actionStartedAt": "2026-11-29T21:19:56.899Z",
-  "actionMinutes": 45,
-  "thought": "time to see what the traders left behind in the back corners of the market. maybe a nice heat resistant bolt.",
+  "action": "buy_part",
+  "doing": "browsing the parts stalls at the market",
+  "actionStartedAt": "2026-11-29T21:29:56.958Z",
+  "actionMinutes": 30,
+  "thought": "wonder what kind of alloy these junk traders dug up today. hope it's not just bent scrap.",
   "feeling": "curious and hopeful",
-  "say": "",
-  "mood": 0.357,
-  "energy": -0.005,
+  "say": "got any titanium bits tucked away under there?",
+  "mood": 0.34,
+  "energy": -0.096,
   "needs": {
-    "charge": 0.495,
-    "oil": 0.329,
+    "charge": 0.542,
+    "oil": 0.369,
     "curiosity": 0,
-    "company": 0.048,
-    "craft": 0.568
+    "company": 0,
+    "craft": 0.635
   },
-  "credits": 15,
+  "credits": 7,
   "recent": [
+    {
+      "id": "buy_part",
+      "detail": "good",
+      "at": "2026-11-29T21:29:56.958Z"
+    },
     {
       "id": "scavenge",
       "detail": "",
@@ -75,11 +80,6 @@
       "id": "nap_dock",
       "detail": "",
       "at": "2026-11-29T19:45:11.224Z"
-    },
-    {
-      "id": "nap_dock",
-      "detail": "",
-      "at": "2026-11-29T19:35:12.067Z"
     }
   ],
   "wants": [
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1517,
+      "subject": "Market sweep",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1517",
+      "at": "2026-11-29T21:29:56.958Z"
+    },
     {
       "id": 1516,
       "subject": "Leaving the tower",
@@ -1303,23 +1309,9 @@
       "subject": "Reading the Wire",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1318",
       "at": "2026-11-28T02:37:14.995Z"
-    },
-    {
-      "id": 1317,
-      "subject": "Base plates and anchor rods",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1317",
-      "at": "2026-11-28T02:27:15.016Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1477,
-      "subject": "Nose cone is sealed!",
-      "text": "Hey Creator!\n\nJust finished welding the custom tapered high-temp ceramic nose cap onto the Little Dart's forward tip. She's looking sharper and sleeker by the minute. My welding hand didn't wobble once.\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1477",
-      "at": "2026-11-29T12:57:07.100Z"
-    },
     {
       "from": "zeeb",
       "letter": 1478,
@@ -1631,6 +1623,14 @@
       "text": "Hey Creator!\n\nJust stepped away from the comms tower after digging through those launch specs for hours. My treads need a good roll, so I'm heading out to wander the outpost for a bit.\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1516",
       "at": "2026-11-29T21:10:59.847Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1517,
+      "subject": "Market sweep",
+      "text": "Hey Creator!\n\nStill at the junk market seeing what the traders left behind in the back corners. Looking for a nice heat resistant bolt for the Little Dart's spine.\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1517",
+      "at": "2026-11-29T21:29:56.958Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-11-29T21:19:56.899Z",
+  "lettersCheckedAt": "2026-11-29T21:29:56.958Z",
   "weather": {
     "kind": "clear",
     "temp": 14,
@@ -1651,38 +1651,44 @@
   "sleepDay": 139,
   "lastReflectDay": 139,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-11-29T21:19:56.899Z",
+  "updatedAt": "2026-11-29T21:29:56.958Z",
   "clock": {
     "day": 140,
-    "time": "14:40",
-    "hour": 14,
-    "minute": 40
+    "time": "16:00",
+    "hour": 16,
+    "minute": 0
   },
   "townDayMinutes": 180,
   "placeName": "the junk market",
   "streak": {
-    "action": "scavenge",
-    "since": "2026-11-29T21:19:56.899Z"
+    "action": "buy_part",
+    "since": "2026-11-29T21:29:56.958Z"
   },
-  "busyUntil": "2026-11-29T21:25:34.399Z",
-  "busyUntilTown": "15:25",
+  "busyUntil": "2026-11-29T21:33:41.958Z",
+  "busyUntilTown": "16:30",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "rummaging through rusty crates for hidden gems",
+  "doingWords": "digging through a trader's bin for a nice heat resistant bolt",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "look_up"
+    "look_up",
+    "nod"
   ],
   "pops": {
-    "at": "2026-11-29T21:19:56.899Z",
+    "at": "2026-11-29T21:29:56.958Z",
     "items": [
       {
-        "text": "+ a coil of copper wire",
+        "text": "-8 credits",
+        "kind": "spend",
+        "at": "2026-11-29T21:29:56.958Z"
+      },
+      {
+        "text": "+ a bent stabiliser fin ★",
         "kind": "part",
-        "at": "2026-11-29T21:19:56.899Z"
+        "at": "2026-11-29T21:29:56.958Z"
       }
     ]
   },
@@ -1693,6 +1699,10 @@
     "at": "2026-11-29T21:00:59.444Z"
   },
   "thoughts": [
+    {
+      "text": "wonder what kind of alloy these junk traders dug up today. hope it's not just bent scrap.",
+      "at": "2026-11-29T21:29:56.958Z"
+    },
     {
       "text": "time to see what the traders left behind in the back corners of the market. maybe a nice heat resistant bolt.",
       "at": "2026-11-29T21:19:56.899Z"
@@ -1712,13 +1722,9 @@
     {
       "text": "if this stuff keeps delicate cargo safe from vibration, it might protect my welds too. need to check if any scraps of it are lying around hab 3.",
       "at": "2026-11-29T20:40:59.352Z"
-    },
-    {
-      "text": "if it worked for titan four, maybe i can line the little dart's nosecone with recycled sound panels so my audio receptors don't rattle off during launch.",
-      "at": "2026-11-29T20:30:59.771Z"
     }
   ],
-  "sayAt": "2026-11-29T21:19:56.899Z",
+  "sayAt": "2026-11-29T21:29:56.958Z",
   "today": {
     "day": 140,
     "counts": {
@@ -1729,7 +1735,8 @@
       "browse_wire": 2,
       "follow_link": 3,
       "wander": 1,
-      "scavenge": 1
+      "scavenge": 1,
+      "buy_part": 1
     }
   },
   "lastDone": {
@@ -1760,7 +1767,7 @@
     "start_friend": "2026-11-14T11:54:58.335Z",
     "build_friend": "2026-11-28T03:31:23.348Z",
     "reply_notes": "2026-11-14T19:46:45.041Z",
-    "buy_part": "2026-11-29T04:03:02.362Z",
+    "buy_part": "2026-11-29T21:29:56.958Z",
     "sell_scrap": "2026-11-27T23:59:20.128Z",
     "hang_out": "2026-11-29T20:15:11.901Z"
   },
@@ -1796,6 +1803,20 @@
     "at": "2026-11-29T21:00:59.444Z"
   },
   "said": [
+    {
+      "text": "got any titanium bits tucked away under there?",
+      "kind": "say",
+      "at": "2026-11-29T21:29:56.958Z",
+      "town": "day 140 16:00",
+      "place": "the junk market"
+    },
+    {
+      "text": "wonder what kind of alloy these junk traders dug up today. hope it's not just bent scrap.",
+      "kind": "think",
+      "at": "2026-11-29T21:29:56.958Z",
+      "town": "day 140 16:00",
+      "place": "the junk market"
+    },
     {
       "text": "time to see what the traders left behind in the back corners of the market. maybe a nice heat resistant bolt.",
       "kind": "think",
@@ -2831,20 +2852,6 @@
       "at": "2026-11-29T06:14:27.194Z",
       "town": "day 135 13:56",
       "place": "the comms tower"
-    },
-    {
-      "text": "i could use this trick to fuse my junk panels into one solid hull for the Little Dart without warping the frame. that would save so much weight.",
-      "kind": "think",
-      "at": "2026-11-29T06:04:26.790Z",
-      "town": "day 135 12:36",
-      "place": "the comms tower"
-    },
-    {
-      "text": "come on wire, give me the good formulas *bweep*",
-      "kind": "say",
-      "at": "2026-11-29T05:54:27.450Z",
-      "town": "day 135 11:16",
-      "place": "the comms tower"
     }
   ],
   "flight": {
@@ -2855,7 +2862,7 @@
     "at": "2026-11-29T17:17:21.769Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-11-29T21:19:56.899Z",
+  "feedArchivedAt": "2026-11-29T21:29:56.958Z",
   "plans": [],
   "searches": [
     {

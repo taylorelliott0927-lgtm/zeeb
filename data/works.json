@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "Little Dart Mk 33",
-    "progress": 87,
-    "version": 16,
-    "lastChange": "welding the lower titanium hull plates and smoothing the seams (used Gus, a coil of copper wire)",
+    "progress": 95,
+    "version": 17,
+    "lastChange": "riveting the final structural braces onto the starboard tailfin assembly (used Brakk, a dented fuel cell)",
     "log": [
+      {
+        "version": 17,
+        "change": "riveting the final structural braces onto the starboard tailfin assembly (used Brakk, a dented fuel cell)",
+        "progress": 95,
+        "at": "2026-11-29T05:11:07.626Z"
+      },
       {
         "version": 16,
         "change": "welding the lower titanium hull plates and smoothing the seams (used Gus, a coil of copper wire)",
@@ -238,12 +244,6 @@
         "change": "routing the heavy steel cable through the variable torque winch drum and securing the tension clips (used Sprocket, half a thruster nozzle)",
         "progress": 40,
         "at": "2026-11-27T18:38:55.244Z"
-      },
-      {
-        "version": 5,
-        "change": "securing the heavy steel cable and testing the torque limiter on bolt gus six (used Brakk, a scorched heat tile)",
-        "progress": 32,
-        "at": "2026-11-27T18:31:20.768Z"
       }
     ],
     "launched": [
@@ -4364,7 +4364,7 @@
         ]
       }
     ],
-    "partsUsed": 8,
+    "partsUsed": 9,
     "parts": [
       {
         "name": "Captain",
@@ -4397,6 +4397,11 @@
         "name": "Gus",
         "what": "a coil of copper wire",
         "version": 16
+      },
+      {
+        "name": "Brakk",
+        "what": "a dented fuel cell",
+        "version": 17
       }
     ],
     "design": {
@@ -4960,11 +4965,6 @@
       "name": "Sprocket",
       "what": "a strip of hull plating",
       "at": "2026-11-29T03:43:03.099Z"
-    },
-    {
-      "name": "Brakk",
-      "what": "a dented fuel cell",
-      "at": "2026-11-29T03:33:42.119Z"
     }
   ],
   "reads": [

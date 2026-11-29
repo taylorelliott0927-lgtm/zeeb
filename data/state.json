@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1795975060004,
+  "lastTick": 1795975659925,
   "asleep": false,
-  "place": "depot",
-  "action": "drink_oil",
-  "doing": "still sipping oil at the fuel depot",
-  "actionStartedAt": "2026-11-29T17:47:40.152Z",
-  "actionMinutes": 45,
-  "thought": "The heavy synth-oil here at the depot is just the ticket for clearing out grit from the morning welds. Tack is talking about star dust, but I'm thinking about those cold gas nozzles.",
-  "feeling": "refreshed and clicking happily",
-  "say": "Nothing wrong with a little heavy grade to keep the pistons singing, Tack!",
-  "mood": 0.308,
-  "energy": 0.037,
+  "place": "hangar",
+  "action": "nap_dock",
+  "doing": "napping in the charging dock",
+  "actionStartedAt": "2026-11-29T18:07:39.925Z",
+  "actionMinutes": 60,
+  "thought": "That heavy synth-oil gave me a great start, but my energy gauge is practically tapping out. Time for a quick recharge in the dock. *bweep*",
+  "feeling": "sleepy and low on power",
+  "say": "Catch you in a bit, Tack. Just going to top off my cells.",
+  "mood": 0.33,
+  "energy": 0.29,
   "needs": {
-    "charge": 0.562,
-    "oil": 0,
-    "curiosity": 0.477,
-    "company": 0.108,
-    "craft": 0.134
+    "charge": 0.159,
+    "oil": 0.04,
+    "curiosity": 0.557,
+    "company": 0.041,
+    "craft": 0.201
   },
   "credits": 14,
   "recent": [
+    {
+      "id": "nap_dock",
+      "detail": "",
+      "at": "2026-11-29T18:07:39.925Z"
+    },
     {
       "id": "drink_oil",
       "detail": "",
@@ -75,14 +80,14 @@
       "id": "browse_wire",
       "detail": "where to find stray carbon nanotubes in the Rustwell scrap yard",
       "at": "2026-11-29T16:07:06.184Z"
-    },
-    {
-      "id": "work_dart",
-      "detail": "smoothing the aft thermal panels with reinforced ceramic paste and vacuum-sinter",
-      "at": "2026-11-29T15:56:44.616Z"
     }
   ],
   "wants": [
+    {
+      "id": "w8",
+      "text": "find a spare copper wire for the thruster relays",
+      "at": "2026-11-29T18:07:39.925Z"
+    },
     {
       "id": "w7",
       "text": "find some extra thruster fuel for longer hops",
@@ -97,11 +102,6 @@
       "id": "w5",
       "text": "find some old star map projector for the cantina ceiling",
       "at": "2026-11-29T15:56:44.616Z"
-    },
-    {
-      "id": "w9",
-      "text": "find an old star map projector",
-      "at": "2026-11-29T13:19:03.373Z"
     }
   ],
   "promises": [],
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1499,
+      "subject": "Quick Power Nap",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1499",
+      "at": "2026-11-29T18:07:39.925Z"
+    },
     {
       "id": 1498,
       "subject": "Dawn Arc XXXVII",
@@ -1303,23 +1309,9 @@
       "subject": "gussets and rings",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1300",
       "at": "2026-11-27T23:12:20.260Z"
-    },
-    {
-      "id": 1299,
-      "subject": "quick recharge",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1299",
-      "at": "2026-11-27T23:02:20.508Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1459,
-      "subject": "She flies!",
-      "text": "Hey Creator!\n\nI finally did it. Little Dart Mk 33 is fully built and I took her out for a test flight over the salt flats this morning. The titanium-orange plates held together, the ceramic lock washers didn't rattle at all, and she hovered right off the floor before zooming into the blue.\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1459",
-      "at": "2026-11-29T08:28:05.801Z"
-    },
     {
       "from": "zeeb",
       "letter": 1460,
@@ -1631,6 +1623,14 @@
       "text": "Hey Creator!\n\nStill buzzing from the Little Dart's flight this morning, so I'm sitting right here at the workbench composing Dawn Arc XXXVII. Every bolt and wire feels like it's humming in harmony today. *bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1498",
       "at": "2026-11-29T17:37:22.043Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1499,
+      "subject": "Quick Power Nap",
+      "text": "Hey Creator!\n\nMy battery meter just dipped into the yellow zone after all that depot chatter, so I'm plugging into the dock for a quick nap. Going to dream about carbon nanotubes and cold gas thrusters while I juice up. *bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1499",
+      "at": "2026-11-29T18:07:39.925Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-11-29T17:57:40.004Z",
+  "lettersCheckedAt": "2026-11-29T18:07:39.925Z",
   "weather": {
     "kind": "hazy",
     "temp": 16,
@@ -1651,31 +1651,31 @@
   "sleepDay": 138,
   "lastReflectDay": 138,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-11-29T17:57:40.004Z",
+  "updatedAt": "2026-11-29T18:07:39.925Z",
   "clock": {
     "day": 139,
-    "time": "11:42",
-    "hour": 11,
-    "minute": 42
+    "time": "13:02",
+    "hour": 13,
+    "minute": 2
   },
   "townDayMinutes": 180,
-  "placeName": "the fuel depot",
+  "placeName": "Hangar Bay 3",
   "streak": {
-    "action": "drink_oil",
-    "since": "2026-11-29T17:47:40.152Z"
+    "action": "nap_dock",
+    "since": "2026-11-29T18:07:39.925Z"
   },
-  "busyUntil": "2026-11-29T18:03:17.504Z",
-  "busyUntilTown": "12:27",
+  "busyUntil": "2026-11-29T18:15:09.925Z",
+  "busyUntilTown": "14:02",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "sipping a cold glass of heavy synth-oil with Tack",
-  "newsForCreator": "You've become totally obsessed with oil and gears.",
-  "newsPendingTicks": 1,
+  "doingWords": "plugging into the charging dock for a quick battery sip",
+  "newsForCreator": "",
+  "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "nod",
-    "shake"
+    "droop",
+    "nod"
   ],
   "pops": {
     "at": "2026-11-29T17:57:40.004Z",
@@ -1695,6 +1695,10 @@
   },
   "thoughts": [
     {
+      "text": "That heavy synth-oil gave me a great start, but my energy gauge is practically tapping out. Time for a quick recharge in the dock. *bweep*",
+      "at": "2026-11-29T18:07:39.925Z"
+    },
+    {
       "text": "The heavy synth-oil here at the depot is just the ticket for clearing out grit from the morning welds. Tack is talking about star dust, but I'm thinking about those cold gas nozzles.",
       "at": "2026-11-29T17:57:40.004Z"
     },
@@ -1713,20 +1717,17 @@
     {
       "text": "The Little Dart Mk 34 is sitting right there outside the hangar, fueled up and itching for liftoff. Time to see if all those ceramic tiles hold up against the upper atmosphere.",
       "at": "2026-11-29T17:17:21.769Z"
-    },
-    {
-      "text": "The Little Dart is looking sharper than a fresh-cut scrap blade. Just a couple more taps with the welder and she'll be itching for the sky.",
-      "at": "2026-11-29T17:07:21.641Z"
     }
   ],
-  "sayAt": "2026-11-29T17:57:40.004Z",
+  "sayAt": "2026-11-29T18:07:39.925Z",
   "today": {
     "day": 139,
     "counts": {
       "work_dart": 3,
       "test_flight": 1,
       "compose_tune": 2,
-      "drink_oil": 2
+      "drink_oil": 2,
+      "nap_dock": 1
     }
   },
   "lastDone": {
@@ -1751,7 +1752,7 @@
     "chat_patrons": "2026-11-29T07:09:39.879Z",
     "busk": "2026-11-29T06:59:40.316Z",
     "cantina_band": "2026-11-29T07:29:39.583Z",
-    "nap_dock": "2026-11-29T15:05:59.817Z",
+    "nap_dock": "2026-11-29T18:07:39.925Z",
     "watch_suns": "2026-11-19T00:54:42.428Z",
     "work_project": "2026-11-14T17:57:59.313Z",
     "start_friend": "2026-11-14T11:54:58.335Z",
@@ -1793,6 +1794,20 @@
     "at": "2026-11-29T16:07:06.184Z"
   },
   "said": [
+    {
+      "text": "Catch you in a bit, Tack. Just going to top off my cells.",
+      "kind": "say",
+      "at": "2026-11-29T18:07:39.925Z",
+      "town": "day 139 13:02",
+      "place": "Hangar Bay 3"
+    },
+    {
+      "text": "That heavy synth-oil gave me a great start, but my energy gauge is practically tapping out. Time for a quick recharge in the dock. *bweep*",
+      "kind": "think",
+      "at": "2026-11-29T18:07:39.925Z",
+      "town": "day 139 13:02",
+      "place": "Hangar Bay 3"
+    },
     {
       "text": "Nothing wrong with a little heavy grade to keep the pistons singing, Tack!",
       "kind": "say",
@@ -2828,20 +2843,6 @@
       "at": "2026-11-29T02:39:58.067Z",
       "town": "day 134 09:20",
       "place": "Hangar Bay 3"
-    },
-    {
-      "text": "every weld gets us one step closer to the stars. *bweep-tee-bzzt-boop-bip*",
-      "kind": "think",
-      "at": "2026-11-29T02:39:58.067Z",
-      "town": "day 134 09:20",
-      "place": "Hangar Bay 3"
-    },
-    {
-      "text": "hold steady right there, little bracket.",
-      "kind": "say",
-      "at": "2026-11-29T02:29:57.862Z",
-      "town": "day 134 08:00",
-      "place": "Hangar Bay 3"
     }
   ],
   "flight": {
@@ -2852,7 +2853,7 @@
     "at": "2026-11-29T17:17:21.769Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-11-29T17:57:40.004Z",
+  "feedArchivedAt": "2026-11-29T18:07:39.925Z",
   "plans": [],
   "searches": [
     {

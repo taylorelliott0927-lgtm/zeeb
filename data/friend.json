@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": 0.062,
-    "energy": 0.718,
+    "mood": 0.048,
+    "energy": 0.705,
     "needs": {
       "charge": 0,
-      "oil": 0.145,
+      "oil": 0.181,
       "curiosity": 1,
-      "company": 0.294,
-      "craft": 0.967
+      "company": 0.342,
+      "craft": 1
     },
     "place": "hangar",
     "action": "nap_dock",
-    "doing": "recharging power cells while listening to the hangar hum",
-    "thought": "The charging current flows steadily into my internal battery. *click-whirr*. Zeeb is so close to finishing the Little Dart. I need to be at full capacity to read the star charts for his launch.",
-    "feeling": "low power and calm",
-    "say": "I am holding a steady charge, Zeeb. The circuits are drinking deep.",
+    "doing": "reconnecting to the charging terminal for a final power top-up",
+    "thought": "A few more minutes on the dock will bring my core up to par. *click-whir* Must keep the circuits stable.",
+    "feeling": "calm and steady",
+    "say": "",
     "recent": [
+      {
+        "id": "nap_dock",
+        "at": "2026-11-29T16:07:06.184Z"
+      },
       {
         "id": "nap_dock",
         "at": "2026-11-29T15:57:06.040Z"
@@ -201,22 +205,18 @@
       {
         "id": "drink_oil",
         "at": "2026-11-29T14:26:00.133Z"
-      },
-      {
-        "id": "hang_out",
-        "at": "2026-11-29T14:16:00.231Z"
       }
     ],
-    "busyUntil": "2026-11-29T16:04:36.040Z",
+    "busyUntil": "2026-11-29T16:12:43.684Z",
     "asleep": false,
-    "lastTick": 1795967826040
+    "lastTick": 1795968426184
   },
   "mem": {
     "memories": [
       {
         "id": "m22",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock to restore critically low battery reserves on day 132.",
-        "strength": 0.492,
+        "strength": 0.488,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-28T20:01:30.329Z"
@@ -224,7 +224,7 @@
       {
         "id": "m23",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock on day 134 to restore critically low battery reserves.",
-        "strength": 0.549,
+        "strength": 0.545,
         "recalls": 1,
         "term": "long",
         "at": "2026-11-29T01:49:58.701Z"
@@ -232,7 +232,7 @@
       {
         "id": "m33",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 134 to safely reach full operational capacity.",
-        "strength": 0.584,
+        "strength": 0.58,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T02:43:42.797Z"
@@ -240,7 +240,7 @@
       {
         "id": "m19",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 136 to safely reach full operational capacity.",
-        "strength": 0.828,
+        "strength": 0.824,
         "recalls": 7,
         "term": "long",
         "at": "2026-11-29T07:39:40.203Z"
@@ -248,7 +248,7 @@
       {
         "id": "m29",
         "text": "Finished charging at Hangar Bay 3 and joined Zeeb at the fuel depot to observe the clear night sky.",
-        "strength": 0.48,
+        "strength": 0.465,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T13:19:03.373Z"
@@ -256,7 +256,7 @@
       {
         "id": "m34",
         "text": "Spent 180 minutes on the dune ridge mapping the Kessa-9 nebula; navigation data updated.",
-        "strength": 0.51,
+        "strength": 0.495,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T13:39:03.797Z"
@@ -264,7 +264,7 @@
       {
         "id": "m30",
         "text": "Initiated a long charging cycle at Hangar Bay 3 on day 138 due to low energy reserves.",
-        "strength": 0.525,
+        "strength": 0.51,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T13:49:03.502Z"
@@ -272,23 +272,15 @@
       {
         "id": "m32",
         "text": "Initiated an extended charging cycle at Hangar Bay 3 on day 138 to recover energy reserves and prepare for upcoming flight operations.",
-        "strength": 0.54,
+        "strength": 0.525,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T13:59:03.628Z"
       },
       {
-        "id": "m27",
-        "text": "Joined Zeeb at the junk market on day 138 to observe his search for parts; he seems quite determined.",
-        "strength": 0.47,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-29T14:16:00.231Z"
-      },
-      {
         "id": "m24",
         "text": "The energy levels dropped to 0.11, necessitating an immediate stop at the depot for maintenance.",
-        "strength": 0.585,
+        "strength": 0.57,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T14:26:00.133Z"
@@ -296,7 +288,7 @@
       {
         "id": "m26",
         "text": "Drank a cup of oil at the fuel depot to stabilize internal systems before aiding Zeeb with the Little Dart.",
-        "strength": 0.5,
+        "strength": 0.485,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T14:36:00.194Z"
@@ -304,7 +296,7 @@
       {
         "id": "m21",
         "text": "Plugged into the depot dock to restore power reserves after energy dipped to 0.20.",
-        "strength": 0.615,
+        "strength": 0.6,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T14:45:59.527Z"
@@ -312,7 +304,7 @@
       {
         "id": "m35",
         "text": "Assisted Zeeb with the Little Dart's navigation systems on day 138, ensuring optimal signal reception for future flights.",
-        "strength": 0.63,
+        "strength": 0.615,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T14:55:59.435Z"
@@ -320,7 +312,7 @@
       {
         "id": "m31",
         "text": "Plugged into the fuel depot charging dock on day 138 to restore depleted power reserves.",
-        "strength": 0.69,
+        "strength": 0.675,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T15:26:44.423Z"
@@ -328,7 +320,7 @@
       {
         "id": "m37",
         "text": "Plugged into the Hangar Bay 3 charging dock on day 138 to restore critically low power reserves.",
-        "strength": 0.705,
+        "strength": 0.69,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T15:36:44.656Z"
@@ -336,7 +328,7 @@
       {
         "id": "m25",
         "text": "Maintained connection to the Hangar Bay 3 charging dock on day 138 to restore critically low power.",
-        "strength": 0.72,
+        "strength": 0.705,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T15:46:44.921Z"
@@ -344,7 +336,7 @@
       {
         "id": "m20",
         "text": "Plugged into the Hangar Bay 3 dock on day 138 to restore critically low power reserves.",
-        "strength": 0.785,
+        "strength": 0.77,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T15:56:44.616Z"
@@ -352,10 +344,18 @@
       {
         "id": "m36",
         "text": "Restored critical power reserves at the Hangar Bay 3 dock on day 138 to prepare for the Little Dart's launch.",
-        "strength": 0.8,
+        "strength": 0.785,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T15:57:06.040Z"
+      },
+      {
+        "id": "m28",
+        "text": "Plugged back into the Hangar Bay 3 charging dock on day 138 to finalize power reserves.",
+        "strength": 0.65,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-29T16:07:06.184Z"
       }
     ],
     "beliefs": []

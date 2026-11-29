@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "Little Dart Mk 33",
-    "progress": 57,
-    "version": 12,
-    "lastChange": "welding the primary reinforcement brackets and sealing the seams on the upper port hull plates",
+    "progress": 66,
+    "version": 13,
+    "lastChange": "riveting the high-temp ceramic lock washers onto the Little Dart's tail assembly and tightening the heat shield mounts (used Bix, a high-temp ceramic lock washer)",
     "log": [
+      {
+        "version": 13,
+        "change": "riveting the high-temp ceramic lock washers onto the Little Dart's tail assembly and tightening the heat shield mounts (used Bix, a high-temp ceramic lock washer)",
+        "progress": 66,
+        "at": "2026-11-29T02:29:57.862Z"
+      },
       {
         "version": 12,
         "change": "welding the primary reinforcement brackets and sealing the seams on the upper port hull plates",
@@ -238,12 +244,6 @@
         "change": "rigging a variable torque winch drum onto gus six for the cargo cable (used Fen, a bent stabiliser fin)",
         "progress": 13,
         "at": "2026-11-27T17:23:46.660Z"
-      },
-      {
-        "version": 1,
-        "change": "welding high-temp ceramic heat tiles onto the Little Dart's secondary booster nozzles (used Rusty Jr, a sensor eye with one crack)",
-        "progress": 7,
-        "at": "2026-11-27T15:52:14.748Z"
       }
     ],
     "launched": [
@@ -4364,7 +4364,7 @@
         ]
       }
     ],
-    "partsUsed": 4,
+    "partsUsed": 6,
     "parts": [
       {
         "name": "Captain",
@@ -4381,6 +4381,12 @@
         "what": "a dented fuel cell",
         "good": true,
         "version": 8
+      },
+      {
+        "name": "Bix",
+        "what": "a high-temp ceramic lock washer",
+        "custom": "rmx16yuve",
+        "version": 13
       }
     ],
     "design": {
@@ -4905,14 +4911,7 @@
       "at": "2026-11-18T14:52:41.890Z"
     }
   ],
-  "stash": [
-    {
-      "name": "Bix",
-      "what": "a high-temp ceramic lock washer",
-      "at": "2026-11-29T02:09:58.250Z",
-      "custom": "rmx16yuve"
-    }
-  ],
+  "stash": [],
   "reads": [
     {
       "title": "Uncooled low-noise optomechanical sensors on thin-film lithium niobate | Light: Science & Applications",

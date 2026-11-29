@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1795978701820,
+  "lastTick": 1795979301279,
   "asleep": false,
-  "place": "tower",
-  "action": "read_news",
-  "doing": "reading the space news",
-  "actionStartedAt": "2026-11-29T18:58:21.820Z",
+  "place": "hangar",
+  "action": "work_dart",
+  "doing": "working on the Little Dart",
+  "actionStartedAt": "2026-11-29T19:08:21.279Z",
   "actionMinutes": 45,
-  "thought": "i watched the telemetry scroll by on the dish, tapping out a five-note tune for the booster stage. cargo hauler burns are loud, but the little dart is going to slip past the upper atmosphere quieter than a dropped washer.",
-  "feeling": "itchy gears and high altitude daydreams",
-  "say": "",
-  "mood": 0.347,
-  "energy": 0.101,
+  "thought": "that sand has a personal grudge against my gears, but once my elbow's clear I'm going right back to the Little Dart's aft steering vanes.",
+  "feeling": "a bit gritty in the joints, but stubbornly focused",
+  "say": "pesky sand grains, stay out of my pivot gears! *bweep-bzzt*",
+  "mood": 0.33,
+  "energy": -0.061,
   "needs": {
-    "charge": 0.447,
-    "oil": 0.243,
-    "curiosity": 0,
+    "charge": 0.544,
+    "oil": 0.383,
+    "curiosity": 0.08,
     "company": 0,
-    "craft": 0.541
+    "craft": 0.108
   },
   "credits": 16,
   "recent": [
+    {
+      "id": "work_dart",
+      "detail": "mounting a secondary micro cold gas thruster ring onto the Little Dart's tail se",
+      "at": "2026-11-29T19:08:21.279Z"
+    },
     {
       "id": "read_news",
       "detail": "",
@@ -75,14 +80,14 @@
       "id": "compose_tune",
       "detail": "Little Dart Five-Note Dawn Arc XXXVI",
       "at": "2026-11-29T17:27:21.306Z"
-    },
-    {
-      "id": "test_flight",
-      "detail": "Taking the Little Dart Mk 34 up for a loop around Rustwell Outpost, keeping the ",
-      "at": "2026-11-29T17:17:21.769Z"
     }
   ],
   "wants": [
+    {
+      "id": "w6",
+      "text": "find some fine machine oil to flush the sand out of my elbow joint",
+      "at": "2026-11-29T19:08:21.279Z"
+    },
     {
       "id": "w5",
       "text": "find some new data on lightweight heat shields",
@@ -97,11 +102,6 @@
       "id": "w8",
       "text": "find a spare copper wire for the thruster relays",
       "at": "2026-11-29T18:07:39.925Z"
-    },
-    {
-      "id": "w7",
-      "text": "find some extra thruster fuel for longer hops",
-      "at": "2026-11-29T17:17:21.769Z"
     }
   ],
   "promises": [],
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1505,
+      "subject": "Elbow sand and thruster rings",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1505",
+      "at": "2026-11-29T19:08:21.279Z"
+    },
     {
       "id": 1504,
       "subject": "Reading the Wire",
@@ -1303,23 +1309,9 @@
       "subject": "Dusty elbows",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1306",
       "at": "2026-11-28T00:09:19.560Z"
-    },
-    {
-      "id": 1305,
-      "subject": "Selling spare scrap",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1305",
-      "at": "2026-11-27T23:59:20.128Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1465,
-      "subject": "Junk market run",
-      "text": "Hey Creator!\n\nI'm rolling through the junk market stalls right now, picking through old control panels and rusted brackets. My brass dish is twitching for any good signals, but my eyes are glued to the scrap heaps. Gotta find more treasures for the stash!\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1465",
-      "at": "2026-11-29T09:43:42.737Z"
-    },
     {
       "from": "zeeb",
       "letter": 1466,
@@ -1631,6 +1623,14 @@
       "text": "Hey Creator!\n\nStill checking out the latest space tech headlines on the Wire from up here at the comms tower. Always looking for neat ideas to make the Little Dart even faster!\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1504",
       "at": "2026-11-29T18:58:21.820Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1505,
+      "subject": "Elbow sand and thruster rings",
+      "text": "Hey Creator!\n\nGot a mouthful of desert sand in my left elbow joint right when I was reaching for my spanner. Nothing a little wire brush won't fix though! Right back at the Little Dart now, bolting on a secondary cold gas thruster ring for extra maneuverability.\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1505",
+      "at": "2026-11-29T19:08:21.279Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-11-29T18:58:21.820Z",
+  "lettersCheckedAt": "2026-11-29T19:08:21.279Z",
   "weather": {
     "kind": "clear",
     "temp": 15,
@@ -1651,31 +1651,31 @@
   "sleepDay": 138,
   "lastReflectDay": 138,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-11-29T18:58:21.820Z",
+  "updatedAt": "2026-11-29T19:08:21.279Z",
   "clock": {
     "day": 139,
-    "time": "19:48",
-    "hour": 19,
-    "minute": 48
+    "time": "21:08",
+    "hour": 21,
+    "minute": 8
   },
   "townDayMinutes": 180,
-  "placeName": "the comms tower",
+  "placeName": "Hangar Bay 3",
   "streak": {
-    "action": "read_news",
-    "since": "2026-11-29T18:58:21.820Z"
+    "action": "work_dart",
+    "since": "2026-11-29T19:08:21.279Z"
   },
-  "busyUntil": "2026-11-29T19:03:59.320Z",
-  "busyUntilTown": "20:33",
+  "busyUntil": "2026-11-29T19:13:58.779Z",
+  "busyUntilTown": "21:53",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "scanning space tech headlines under the comms tower dish",
+  "doingWords": "scraping desert grit out of the left elbow joint and tightening the booster bolts",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "look_up",
-    "nod"
+    "nod",
+    "shake"
   ],
   "pops": {
     "at": "2026-11-29T18:28:21.741Z",
@@ -1688,12 +1688,16 @@
     ]
   },
   "event": {
-    "id": "emx269yel",
-    "key": "tip",
-    "text": "Someone he fixed something for last week came back and tipped him.",
-    "at": "2026-11-29T18:28:21.741Z"
+    "id": "emx27pdwf",
+    "key": "sand",
+    "text": "Sand got into his left elbow joint. Again.",
+    "at": "2026-11-29T19:08:21.279Z"
   },
   "thoughts": [
+    {
+      "text": "that sand has a personal grudge against my gears, but once my elbow's clear I'm going right back to the Little Dart's aft steering vanes.",
+      "at": "2026-11-29T19:08:21.279Z"
+    },
     {
       "text": "i watched the telemetry scroll by on the dish, tapping out a five-note tune for the booster stage. cargo hauler burns are loud, but the little dart is going to slip past the upper atmosphere quieter than a dropped washer.",
       "at": "2026-11-29T18:58:21.820Z"
@@ -1713,17 +1717,13 @@
     {
       "text": "imagine handling a massive cargo boat with only two crew members and some clever rigging. the Little Dart will need sails just like that for solar winds.",
       "at": "2026-11-29T18:27:40.325Z"
-    },
-    {
-      "text": "if the little dart is going to fly like a proper starship, maybe I need nautical terms for space currents. let's check out that barge link.",
-      "at": "2026-11-29T18:17:39.363Z"
     }
   ],
-  "sayAt": "2026-11-29T18:58:21.820Z",
+  "sayAt": "2026-11-29T19:08:21.279Z",
   "today": {
     "day": 139,
     "counts": {
-      "work_dart": 3,
+      "work_dart": 4,
       "test_flight": 1,
       "compose_tune": 2,
       "drink_oil": 2,
@@ -1734,7 +1734,7 @@
     }
   },
   "lastDone": {
-    "work_dart": "2026-11-29T17:07:21.641Z",
+    "work_dart": "2026-11-29T19:08:21.279Z",
     "read_news": "2026-11-29T18:58:21.820Z",
     "drink_oil": "2026-11-29T17:57:40.004Z",
     "follow_link": "2026-11-29T18:48:21.850Z",
@@ -1797,6 +1797,20 @@
     "at": "2026-11-29T18:58:21.820Z"
   },
   "said": [
+    {
+      "text": "pesky sand grains, stay out of my pivot gears! *bweep-bzzt*",
+      "kind": "say",
+      "at": "2026-11-29T19:08:21.279Z",
+      "town": "day 139 21:08",
+      "place": "Hangar Bay 3"
+    },
+    {
+      "text": "that sand has a personal grudge against my gears, but once my elbow's clear I'm going right back to the Little Dart's aft steering vanes.",
+      "kind": "think",
+      "at": "2026-11-29T19:08:21.279Z",
+      "town": "day 139 21:08",
+      "place": "Hangar Bay 3"
+    },
     {
       "text": "i watched the telemetry scroll by on the dish, tapping out a five-note tune for the booster stage. cargo hauler burns are loud, but the little dart is going to slip past the upper atmosphere quieter than a dropped washer.",
       "kind": "think",
@@ -2832,20 +2846,6 @@
       "at": "2026-11-29T03:33:42.119Z",
       "town": "day 134 16:30",
       "place": "the junk market"
-    },
-    {
-      "text": "wonder what kind of treasure is buried under this old engine cowling. *bweep*",
-      "kind": "think",
-      "at": "2026-11-29T03:33:42.119Z",
-      "town": "day 134 16:30",
-      "place": "the junk market"
-    },
-    {
-      "text": "come on little bolt, show yourself!",
-      "kind": "say",
-      "at": "2026-11-29T03:23:42.109Z",
-      "town": "day 134 15:10",
-      "place": "the junk market"
     }
   ],
   "flight": {
@@ -2856,7 +2856,7 @@
     "at": "2026-11-29T17:17:21.769Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-11-29T18:58:21.820Z",
+  "feedArchivedAt": "2026-11-29T19:08:21.279Z",
   "plans": [],
   "searches": [
     {

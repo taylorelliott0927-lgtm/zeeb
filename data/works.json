@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "Little Dart Mk 33",
-    "progress": 70,
-    "version": 14,
-    "lastChange": "welding the primary reactor cowl brackets and sealing the high-temp insulation joints",
+    "progress": 79,
+    "version": 15,
+    "lastChange": "riveting the main starboard intake cowl using high-temp ceramic lock washers (used Tok, a scorched heat tile)",
     "log": [
+      {
+        "version": 15,
+        "change": "riveting the main starboard intake cowl using high-temp ceramic lock washers (used Tok, a scorched heat tile)",
+        "progress": 79,
+        "at": "2026-11-29T04:51:08.629Z"
+      },
       {
         "version": 14,
         "change": "welding the primary reactor cowl brackets and sealing the high-temp insulation joints",
@@ -238,12 +244,6 @@
         "change": "routing heavy steel cable through the variable torque winch drum on bolt gus six",
         "progress": 26,
         "at": "2026-11-27T17:41:20.842Z"
-      },
-      {
-        "version": 3,
-        "change": "welding the primary winch mount to bolt gus six with extra copper wire for reinforcement (used Sprocket, a coil of copper wire)",
-        "progress": 23,
-        "at": "2026-11-27T17:33:47.272Z"
       }
     ],
     "launched": [
@@ -4364,7 +4364,7 @@
         ]
       }
     ],
-    "partsUsed": 6,
+    "partsUsed": 7,
     "parts": [
       {
         "name": "Captain",
@@ -4387,6 +4387,11 @@
         "what": "a high-temp ceramic lock washer",
         "custom": "rmx16yuve",
         "version": 13
+      },
+      {
+        "name": "Tok",
+        "what": "a scorched heat tile",
+        "version": 15
       }
     ],
     "design": {
@@ -4960,11 +4965,6 @@
       "name": "Gus",
       "what": "a coil of copper wire",
       "at": "2026-11-29T03:33:42.119Z"
-    },
-    {
-      "name": "Tok",
-      "what": "a scorched heat tile",
-      "at": "2026-11-29T03:23:42.109Z"
     }
   ],
   "reads": [

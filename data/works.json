@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 35",
-    "progress": 16,
-    "version": 3,
-    "lastChange": "mounting carbon-infused ceramic heat tiles along the forward dorsal seam",
+    "progress": 23,
+    "version": 4,
+    "lastChange": "riveting Captain, the scorched heat tile, onto the forward dorsal seam using custom ceramic lock washers (used Captain, a scorched heat tile)",
     "log": [
+      {
+        "version": 4,
+        "change": "riveting Captain, the scorched heat tile, onto the forward dorsal seam using custom ceramic lock washers (used Captain, a scorched heat tile)",
+        "progress": 23,
+        "at": "2026-11-29T22:09:56.915Z"
+      },
       {
         "version": 3,
         "change": "mounting carbon-infused ceramic heat tiles along the forward dorsal seam",
@@ -238,12 +244,6 @@
         "change": "mounting and securing the main fuel distribution manifold and high-pressure check valves along the spine of the Little Dart (used Gus, a scorched heat tile) (used Gus, a scorched heat tile)",
         "progress": 56,
         "at": "2026-11-28T14:22:06.246Z"
-      },
-      {
-        "version": 6,
-        "change": "routing and securing AN-6 bulkhead fittings and lightweight fuel lines along the lower spine of the Little Dart (used Pim, a sensor eye with one crack)",
-        "progress": 50,
-        "at": "2026-11-28T14:12:05.656Z"
       }
     ],
     "launched": [
@@ -4773,8 +4773,14 @@
         ]
       }
     ],
-    "partsUsed": 0,
-    "parts": [],
+    "partsUsed": 1,
+    "parts": [
+      {
+        "name": "Captain",
+        "what": "a scorched heat tile",
+        "version": 4
+      }
+    ],
     "design": null
   },
   "tunes": [
@@ -5030,11 +5036,6 @@
       "name": "Brakk",
       "what": "a coil of copper wire",
       "at": "2026-11-29T21:19:56.899Z"
-    },
-    {
-      "name": "Captain",
-      "what": "a scorched heat tile",
-      "at": "2026-11-29T21:10:59.847Z"
     }
   ],
   "reads": [

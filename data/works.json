@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 34",
-    "progress": 33,
-    "version": 3,
-    "lastChange": "welded three more high-temp ceramic lock washers onto the Little Dart's aft section and fused them with a quick laser burst (used Tok, a mystery box that hums)",
+    "progress": 43,
+    "version": 4,
+    "lastChange": "welded a custom tapered high-temp ceramic nose cap onto the Little Dart's forward tip and smoothed the joints with a laser pass (used Captain, a cracked navigation chip)",
     "log": [
+      {
+        "version": 4,
+        "change": "welded a custom tapered high-temp ceramic nose cap onto the Little Dart's forward tip and smoothed the joints with a laser pass (used Captain, a cracked navigation chip)",
+        "progress": 43,
+        "at": "2026-11-29T12:57:07.100Z"
+      },
       {
         "version": 3,
         "change": "welded three more high-temp ceramic lock washers onto the Little Dart's aft section and fused them with a quick laser burst (used Tok, a mystery box that hums)",
@@ -238,12 +244,6 @@
         "change": "welding catenary-braced titanium tension wires onto the Little Dart lower frame section for optimal load distribution (used Brakk, half a thruster nozzle)",
         "progress": 63,
         "at": "2026-11-28T03:21:23.139Z"
-      },
-      {
-        "version": 10,
-        "change": "riveting and welding lightweight aluminum gussets onto the Little Dart interstage ring for extra structural support",
-        "progress": 57,
-        "at": "2026-11-27T23:12:20.260Z"
       }
     ],
     "launched": [
@@ -4716,7 +4716,7 @@
         }
       }
     ],
-    "partsUsed": 3,
+    "partsUsed": 4,
     "parts": [
       {
         "name": "Tilly",
@@ -4732,6 +4732,11 @@
         "name": "Tok",
         "what": "a mystery box that hums",
         "version": 3
+      },
+      {
+        "name": "Captain",
+        "what": "a cracked navigation chip",
+        "version": 4
       }
     ],
     "design": null
@@ -5002,11 +5007,6 @@
     {
       "name": "Tilly",
       "what": "a tiny gyroscope",
-      "at": "2026-11-29T07:09:39.879Z"
-    },
-    {
-      "name": "Captain",
-      "what": "a cracked navigation chip",
       "at": "2026-11-29T07:09:39.879Z"
     }
   ],

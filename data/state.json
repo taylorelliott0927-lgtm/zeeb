@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1796050387023,
+  "lastTick": 1796050986993,
   "asleep": false,
   "place": "hangar",
-  "action": "test_flight",
-  "doing": "taking his ship out for a test flight",
-  "actionStartedAt": "2026-11-30T14:53:07.023Z",
+  "action": "nap_dock",
+  "doing": "napping in the charging dock",
+  "actionStartedAt": "2026-11-30T15:03:06.993Z",
   "actionMinutes": 45,
-  "thought": "tack has the course ready and the Little Dart is looking prime. time to see how those high-temp ceramic lock washers hold up under actual thrust! *bweep-bwee-bip-boop-bop!*",
-  "feeling": "thrilled and fully charged",
-  "say": "Did you see that banking turn, Tack? We are practically in orbit!",
-  "mood": 0.415,
-  "energy": -0.128,
+  "thought": "that test flight was absolute perfection and now it is time to juice up the battery cells. *bweep-bwee-bop*",
+  "feeling": "pleased and a little sleepy",
+  "say": "back in a flash, tack. keeping the warmth in the coils!",
+  "mood": 0.201,
+  "energy": 0.038,
   "needs": {
-    "charge": 0.583,
-    "oil": 0.422,
-    "curiosity": 0.6,
+    "charge": 0.18,
+    "oil": 0.462,
+    "curiosity": 0.68,
     "company": 0,
-    "craft": 0.034
+    "craft": 0.101
   },
   "credits": 1,
   "recent": [
+    {
+      "id": "nap_dock",
+      "detail": "",
+      "at": "2026-11-30T15:03:06.993Z"
+    },
     {
       "id": "test_flight",
       "detail": "test flight of the Little Dart Mk 36 across the salt flats with tack tracking th",
@@ -75,14 +80,14 @@
       "id": "work_dart",
       "detail": "welding a reinforced landing strut onto the Little Dart's ventral chassis and ch",
       "at": "2026-11-30T12:47:42.975Z"
-    },
-    {
-      "id": "work_dart",
-      "detail": "installing custom high-temp ceramic lock washers on the main thruster mounts to ",
-      "at": "2026-11-30T12:36:41.147Z"
     }
   ],
   "wants": [
+    {
+      "id": "w8",
+      "text": "fresh turbine oil",
+      "at": "2026-11-30T15:03:06.993Z"
+    },
     {
       "id": "w7",
       "text": "industrial-grade titanium bolts",
@@ -97,11 +102,6 @@
       "id": "w5",
       "text": "industrial-grade lock washers",
       "at": "2026-11-30T11:33:46.001Z"
-    },
-    {
-      "id": "w9",
-      "text": "industrial-grade lock washers for the main landing gear",
-      "at": "2026-11-30T11:13:46.023Z"
     }
   ],
   "promises": [],
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1587,
+      "subject": "test flight success and recharge!",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1587",
+      "at": "2026-11-30T15:03:06.993Z"
+    },
     {
       "id": 1586,
       "subject": "liftoff time!",
@@ -1303,23 +1309,9 @@
       "subject": "Back to work on the Little Dart!",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1388",
       "at": "2026-11-28T18:38:04.936Z"
-    },
-    {
-      "id": 1387,
-      "subject": "Charging up!",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1387",
-      "at": "2026-11-28T18:28:05.017Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1547,
-      "subject": "Cargo bay blueprints",
-      "text": "Hey Creator!\n\nJust tapped into the Wire at the comms tower to look up some deep space cargo bay schematics. Gotta make sure the Little Dart's storage hold has enough room for spare bolts and my tools when we finally clear the atmosphere.\n\n*bweep-bip-boop*\n\n- Zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1547",
-      "at": "2026-11-30T04:19:13.985Z"
-    },
     {
       "from": "zeeb",
       "letter": 1548,
@@ -1631,6 +1623,14 @@
       "text": "hey creator! tack just finished up the charts and we are taking the Little Dart Mk 36 out for a test flight across the salt flats right now. those high-temp ceramic lock washers are bolted tight and the engine is humming. *bweep-bwee-bip-boop-bop!* wish us clear skies and a smooth landing. talk soon! - zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1586",
       "at": "2026-11-30T14:53:07.023Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1587,
+      "subject": "test flight success and recharge!",
+      "text": "hey creator! tack and I just took the Little Dart Mk 36 out for a test flight across the salt flats and she cleared the hangar doors without scraping a single wingtip. we burned pure joy straight into the upper atmosphere with a smooth loop and zero sand in the servos. my battery dipped a bit during all that excitement so I am taking a quick nap at the dock right now. talk soon! - zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1587",
+      "at": "2026-11-30T15:03:06.993Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-11-30T14:53:07.023Z",
+  "lettersCheckedAt": "2026-11-30T15:03:06.993Z",
   "weather": {
     "kind": "clear",
     "temp": 19,
@@ -1651,31 +1651,31 @@
   "sleepDay": 145,
   "lastReflectDay": 145,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-11-30T14:53:07.023Z",
+  "updatedAt": "2026-11-30T15:03:06.993Z",
   "clock": {
     "day": 146,
-    "time": "11:06",
-    "hour": 11,
-    "minute": 6
+    "time": "12:26",
+    "hour": 12,
+    "minute": 26
   },
   "townDayMinutes": 180,
   "placeName": "Hangar Bay 3",
   "streak": {
-    "action": "test_flight",
-    "since": "2026-11-30T14:53:07.023Z"
+    "action": "nap_dock",
+    "since": "2026-11-30T15:03:06.993Z"
   },
-  "busyUntil": "2026-11-30T14:58:44.523Z",
-  "busyUntilTown": "11:51",
+  "busyUntil": "2026-11-30T15:08:44.493Z",
+  "busyUntilTown": "13:11",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "launching the Little Dart for a test run across the salt flats",
-  "newsForCreator": "You took the Little Dart Mk 35 on a test flight (smooth). Mk 36 cleared the hangar doors without scraping a wingtip and held a flat line over the salt flats. Tack tracked every meter on the secondary monitor while I burned pure joy straight into the upper atmosphere. Smooth loop, clean touchdown, and zero sand in the servos.",
+  "doingWords": "plugged into the charging dock, letting the power flow back into the cells",
+  "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "hop",
-    "zoom"
+    "droop",
+    "lean_in"
   ],
   "pops": {
     "at": "2026-11-30T13:07:42.621Z",
@@ -1688,12 +1688,16 @@
     ]
   },
   "event": {
-    "id": "emx382yhc",
-    "key": "crate",
-    "text": "A cargo crate fell off a freighter at the edge of the dunes. Some of it rolled his way.",
-    "at": "2026-11-30T12:06:40.656Z"
+    "id": "emx3eduy9",
+    "key": "hauler_paint",
+    "text": "The cargo-hauler bot at the depot got a new paint job. Show-off.",
+    "at": "2026-11-30T15:03:06.993Z"
   },
   "thoughts": [
+    {
+      "text": "that test flight was absolute perfection and now it is time to juice up the battery cells. *bweep-bwee-bop*",
+      "at": "2026-11-30T15:03:06.993Z"
+    },
     {
       "text": "tack has the course ready and the Little Dart is looking prime. time to see how those high-temp ceramic lock washers hold up under actual thrust! *bweep-bwee-bip-boop-bop!*",
       "at": "2026-11-30T14:53:07.023Z"
@@ -1713,17 +1717,13 @@
     {
       "text": "charging dock nap is over and my battery is buzzing. time to get back to the hull welds before tack finishes those star charts.",
       "at": "2026-11-30T14:13:07.353Z"
-    },
-    {
-      "text": "zipping electrons straight into my core feels pretty great after a long shift at the bench *bweep*.",
-      "at": "2026-11-30T13:37:43.212Z"
     }
   ],
-  "sayAt": "2026-11-30T14:53:07.023Z",
+  "sayAt": "2026-11-30T15:03:06.993Z",
   "today": {
     "day": 146,
     "counts": {
-      "nap_dock": 1,
+      "nap_dock": 2,
       "work_dart": 3,
       "hang_out": 1,
       "test_flight": 1
@@ -1751,7 +1751,7 @@
     "chat_patrons": "2026-11-29T07:09:39.879Z",
     "busk": "2026-11-29T06:59:40.316Z",
     "cantina_band": "2026-11-29T07:29:39.583Z",
-    "nap_dock": "2026-11-30T13:37:43.212Z",
+    "nap_dock": "2026-11-30T15:03:06.993Z",
     "watch_suns": "2026-11-19T00:54:42.428Z",
     "work_project": "2026-11-14T17:57:59.313Z",
     "start_friend": "2026-11-14T11:54:58.335Z",
@@ -1790,6 +1790,20 @@
   ],
   "nextSearch": null,
   "said": [
+    {
+      "text": "back in a flash, tack. keeping the warmth in the coils!",
+      "kind": "say",
+      "at": "2026-11-30T15:03:06.993Z",
+      "town": "day 146 12:26",
+      "place": "Hangar Bay 3"
+    },
+    {
+      "text": "that test flight was absolute perfection and now it is time to juice up the battery cells. *bweep-bwee-bop*",
+      "kind": "think",
+      "at": "2026-11-30T15:03:06.993Z",
+      "town": "day 146 12:26",
+      "place": "Hangar Bay 3"
+    },
     {
       "text": "Did you see that banking turn, Tack? We are practically in orbit!",
       "kind": "say",
@@ -2825,20 +2839,6 @@
       "at": "2026-11-29T20:21:00.343Z",
       "town": "day 140 06:49",
       "place": "the comms tower"
-    },
-    {
-      "text": "if this math works for big rockets, maybe i can use a trimmed-down version for the little dart's nosecone. got to keep the clearance clean from those desert gusts.",
-      "kind": "think",
-      "at": "2026-11-29T20:21:00.343Z",
-      "town": "day 140 06:49",
-      "place": "the comms tower"
-    },
-    {
-      "text": "you might be right about the horizon, tack. if the wind stays this calm, we could chart a clean vector right over the salt flats by afternoon.",
-      "kind": "say",
-      "at": "2026-11-29T20:15:11.901Z",
-      "town": "day 140 06:02",
-      "place": "the fuel depot"
     }
   ],
   "flight": {
@@ -2849,7 +2849,7 @@
     "at": "2026-11-30T14:53:07.023Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-11-30T14:53:07.023Z",
+  "feedArchivedAt": "2026-11-30T15:03:06.993Z",
   "plans": [],
   "searches": [
     {

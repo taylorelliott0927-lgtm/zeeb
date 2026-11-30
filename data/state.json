@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1796061606749,
+  "lastTick": 1796062207260,
   "asleep": false,
-  "place": "hangar",
-  "action": "nap_dock",
-  "doing": "napping in the charging dock",
-  "actionStartedAt": "2026-11-30T18:00:06.749Z",
+  "place": "market",
+  "action": "scavenge",
+  "doing": "digging through the junk piles",
+  "actionStartedAt": "2026-11-30T18:10:07.260Z",
   "actionMinutes": 45,
-  "thought": "just a quick top-up at the dock and then it is straight back to the Little Dart. *bweep-bwee-bop*",
-  "feeling": "a bit sleepy and low on energy",
-  "say": "recharging relays online, tack. don't start without me.",
-  "mood": 0.367,
-  "energy": 0.01,
+  "thought": "that cargo crate spilling right at the edge of the dunes is too good to miss. maybe there is a fresh batch of titanium bolts rolling around in the sand.",
+  "feeling": "curious and eager",
+  "say": "ooh, wonder what dropped out of the sky this time! *bweep-bwee-bop*",
+  "mood": 0.45,
+  "energy": 0.132,
   "needs": {
-    "charge": 0.168,
-    "oil": 0.52,
-    "curiosity": 0.16,
+    "charge": 0.215,
+    "oil": 0.59,
+    "curiosity": 0,
     "company": 0,
-    "craft": 0.067
+    "craft": 0.134
   },
   "credits": 0,
   "recent": [
+    {
+      "id": "scavenge",
+      "detail": "checking out the cargo crate that rolled off the freighter at the edge of the du",
+      "at": "2026-11-30T18:10:07.260Z"
+    },
     {
       "id": "nap_dock",
       "detail": "",
@@ -75,11 +80,6 @@
       "id": "drink_oil",
       "detail": "",
       "at": "2026-11-30T16:09:20.512Z"
-    },
-    {
-      "id": "drink_oil",
-      "detail": "buying a cup of turbine oil at the depot",
-      "at": "2026-11-30T15:59:21.182Z"
     }
   ],
   "wants": [
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1603,
+      "subject": "cargo drop at the dunes",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1603",
+      "at": "2026-11-30T18:10:07.260Z"
+    },
     {
       "id": 1602,
       "subject": "quick power nap",
@@ -1303,23 +1309,9 @@
       "subject": "Squeaky joints at the market!",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1404",
       "at": "2026-11-28T21:31:25.841Z"
-    },
-    {
-      "id": 1403,
-      "subject": "Battery full soon!",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1403",
-      "at": "2026-11-28T21:09:11.044Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1563,
-      "subject": "Still on the hunt!",
-      "text": "Hey Creator! I'm still at the junk market. Tack is nearby, and we've been going through every pile. The cargo-hauler dropped a few interesting bits, but not the booster yet. I'm going to keep looking—the Little Dart deserves to be heard across the whole moon! *bweep-bip-boop-bwee!*",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1563",
-      "at": "2026-11-30T08:29:51.456Z"
-    },
     {
       "from": "zeeb",
       "letter": 1564,
@@ -1631,6 +1623,14 @@
       "text": "hey creator!\n\nmy battery dipped down after all those test flights and tunes, so I am rolling over to the dock for a quick nap. *bweep-bwee-bop*\n\nonce the cells are full, it is right back to the Little Dart workbench.\n\ntalk soon!\n- zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1602",
       "at": "2026-11-30T18:00:06.749Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1603,
+      "subject": "cargo drop at the dunes",
+      "text": "hey creator!\n\na cargo crate just tumbled off a freighter right out at the edge of the dunes, and some of it rolled my way. *bweep-bwee-bip-boop!* \n\nI am heading over right now to see if any good nuts or bolts fell out. fingers crossed for some heavy-duty fasteners for the Little Dart!\n\ntalk soon!\n- zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1603",
+      "at": "2026-11-30T18:10:07.260Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-11-30T18:00:06.749Z",
+  "lettersCheckedAt": "2026-11-30T18:10:07.260Z",
   "weather": {
     "kind": "clear",
     "temp": 15,
@@ -1651,49 +1651,68 @@
   "sleepDay": 146,
   "lastReflectDay": 146,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-11-30T18:00:06.749Z",
+  "updatedAt": "2026-11-30T18:10:07.260Z",
   "clock": {
     "day": 147,
-    "time": "12:02",
-    "hour": 12,
-    "minute": 2
+    "time": "13:22",
+    "hour": 13,
+    "minute": 22
   },
   "townDayMinutes": 180,
-  "placeName": "Hangar Bay 3",
+  "placeName": "the junk market",
   "streak": {
-    "action": "nap_dock",
-    "since": "2026-11-30T18:00:06.749Z"
+    "action": "scavenge",
+    "since": "2026-11-30T18:10:07.260Z"
   },
-  "busyUntil": "2026-11-30T18:05:44.249Z",
-  "busyUntilTown": "12:47",
+  "busyUntil": "2026-11-30T18:15:44.760Z",
+  "busyUntilTown": "14:07",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "plugged into the charging dock, eyes flickering low while cells fill up",
+  "doingWords": "scouring the dunes where that cargo crate spilled its precious bits",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "droop",
-    "nod"
+    "hop",
+    "look_up"
   ],
   "pops": {
-    "at": "2026-11-30T15:59:21.182Z",
+    "at": "2026-11-30T18:10:07.260Z",
     "items": [
       {
-        "text": "-1 credit",
-        "kind": "spend",
-        "at": "2026-11-30T15:59:21.182Z"
+        "text": "+ a strip of hull plating",
+        "kind": "part",
+        "at": "2026-11-30T18:10:07.260Z"
+      },
+      {
+        "text": "+ a mystery box that hums",
+        "kind": "part",
+        "at": "2026-11-30T18:10:07.260Z"
+      },
+      {
+        "text": "+ a perfectly good bolt",
+        "kind": "part",
+        "at": "2026-11-30T18:10:07.260Z"
+      },
+      {
+        "text": "+ a dented fuel cell",
+        "kind": "part",
+        "at": "2026-11-30T18:10:07.260Z"
       }
     ]
   },
   "event": {
-    "id": "emx3jzrkl",
-    "key": "kids",
-    "text": "Some kids at the market waved at him.",
-    "at": "2026-11-30T17:40:07.125Z"
+    "id": "emx3l2ckc",
+    "key": "crate",
+    "text": "A cargo crate fell off a freighter at the edge of the dunes. Some of it rolled his way.",
+    "at": "2026-11-30T18:10:07.260Z"
   },
   "thoughts": [
+    {
+      "text": "that cargo crate spilling right at the edge of the dunes is too good to miss. maybe there is a fresh batch of titanium bolts rolling around in the sand.",
+      "at": "2026-11-30T18:10:07.260Z"
+    },
     {
       "text": "just a quick top-up at the dock and then it is straight back to the Little Dart. *bweep-bwee-bop*",
       "at": "2026-11-30T18:00:06.749Z"
@@ -1713,13 +1732,9 @@
     {
       "text": "these ceramic lock washers are going to keep the engine mounts completely solid when we hit high-temp burns. *bweep!*",
       "at": "2026-11-30T17:14:19.681Z"
-    },
-    {
-      "text": "tack's charts are all lined up and my torch is hot. *bweep-bwee-bip* let's seal this exhaust cowl tight.",
-      "at": "2026-11-30T17:04:19.785Z"
     }
   ],
-  "sayAt": "2026-11-30T18:00:06.749Z",
+  "sayAt": "2026-11-30T18:10:07.260Z",
   "today": {
     "day": 147,
     "counts": {
@@ -1728,7 +1743,8 @@
       "hang_out": 1,
       "work_dart": 2,
       "test_flight": 2,
-      "compose_tune": 1
+      "compose_tune": 1,
+      "scavenge": 1
     }
   },
   "lastDone": {
@@ -1736,7 +1752,7 @@
     "read_news": "2026-11-30T10:08:28.823Z",
     "drink_oil": "2026-11-30T16:09:20.512Z",
     "follow_link": "2026-11-30T05:02:26.322Z",
-    "scavenge": "2026-11-30T11:46:40.986Z",
+    "scavenge": "2026-11-30T18:10:07.260Z",
     "fix_job": "2026-11-30T11:33:46.001Z",
     "build_thing": "2026-11-14T18:27:59.427Z",
     "open_shop": "2026-11-13T03:54:08.469Z",
@@ -1795,6 +1811,20 @@
     "at": "2026-11-30T16:34:20.436Z"
   },
   "said": [
+    {
+      "text": "ooh, wonder what dropped out of the sky this time! *bweep-bwee-bop*",
+      "kind": "say",
+      "at": "2026-11-30T18:10:07.260Z",
+      "town": "day 147 13:22",
+      "place": "the junk market"
+    },
+    {
+      "text": "that cargo crate spilling right at the edge of the dunes is too good to miss. maybe there is a fresh batch of titanium bolts rolling around in the sand.",
+      "kind": "think",
+      "at": "2026-11-30T18:10:07.260Z",
+      "town": "day 147 13:22",
+      "place": "the junk market"
+    },
     {
       "text": "recharging relays online, tack. don't start without me.",
       "kind": "say",
@@ -2830,20 +2860,6 @@
       "at": "2026-11-29T23:27:23.036Z",
       "town": "day 141 07:40",
       "place": "the comms tower"
-    },
-    {
-      "text": "I wonder if they need a tiny scout ship to zip ahead and check for space dust. The Little Dart could do it if I add more thruster coils.",
-      "kind": "think",
-      "at": "2026-11-29T23:17:22.433Z",
-      "town": "day 141 06:20",
-      "place": "the comms tower"
-    },
-    {
-      "text": "(dreaming) I dreamed the Little Dart slipped out of the hangar bay and arrowed straight through a ring of glowing red star dust.",
-      "kind": "think",
-      "at": "2026-11-29T23:07:23.290Z",
-      "town": "day 141 05:00",
-      "place": "the comms tower"
     }
   ],
   "flight": {
@@ -2854,7 +2870,7 @@
     "at": "2026-11-30T17:40:07.125Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-11-30T18:00:06.749Z",
+  "feedArchivedAt": "2026-11-30T18:10:07.260Z",
   "plans": [],
   "searches": [
     {

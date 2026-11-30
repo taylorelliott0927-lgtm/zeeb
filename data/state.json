@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1796045262310,
+  "lastTick": 1796045863212,
   "asleep": false,
   "place": "hangar",
   "action": "nap_dock",
-  "doing": "napping in the charging dock",
+  "doing": "still napping in the charging dock",
   "actionStartedAt": "2026-11-30T13:27:42.310Z",
   "actionMinutes": 45,
-  "thought": "my charge indicator is dipping into the yellow zone, better plug in before I stall out right in the middle of the comms tower path *bweep*.",
-  "feeling": "a bit tired in the joints, ready for a recharge",
-  "say": "",
-  "mood": 0.204,
-  "energy": 0.238,
+  "thought": "zipping electrons straight into my core feels pretty great after a long shift at the bench *bweep*.",
+  "feeling": "recharged and steady",
+  "say": "just topping off the cells, tack, be right back to it",
+  "mood": 0.258,
+  "energy": 0.529,
   "needs": {
-    "charge": 0.19,
-    "oil": 0.08,
-    "curiosity": 0.58,
-    "company": 0.039,
-    "craft": 0.201
+    "charge": 0,
+    "oil": 0.12,
+    "curiosity": 0.66,
+    "company": 0.092,
+    "craft": 0.268
   },
   "credits": 1,
   "recent": [
+    {
+      "id": "nap_dock",
+      "detail": "",
+      "at": "2026-11-30T13:37:43.212Z"
+    },
     {
       "id": "nap_dock",
       "detail": "",
@@ -75,11 +80,6 @@
       "id": "scavenge",
       "detail": "",
       "at": "2026-11-30T11:46:40.986Z"
-    },
-    {
-      "id": "fix_job",
-      "detail": "repairing a cargo-loader's logic board at the junk market",
-      "at": "2026-11-30T11:33:46.001Z"
     }
   ],
   "wants": [
@@ -1639,24 +1639,24 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-11-30T13:27:42.310Z",
+  "lettersCheckedAt": "2026-11-30T13:37:43.212Z",
   "weather": {
     "kind": "clear",
     "temp": 19,
-    "wind": 7,
+    "wind": 6,
     "mood": 0.01,
     "source": "Tozeur, Tunisia",
-    "at": "2026-11-30T13:07:42.737Z"
+    "at": "2026-11-30T13:37:43.330Z"
   },
   "sleepDay": 144,
   "lastReflectDay": 144,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-11-30T13:27:42.310Z",
+  "updatedAt": "2026-11-30T13:37:43.212Z",
   "clock": {
-    "day": 145,
-    "time": "23:42",
-    "hour": 23,
-    "minute": 42
+    "day": 146,
+    "time": "01:03",
+    "hour": 1,
+    "minute": 3
   },
   "townDayMinutes": 180,
   "placeName": "Hangar Bay 3",
@@ -1664,18 +1664,17 @@
     "action": "nap_dock",
     "since": "2026-11-30T13:27:42.310Z"
   },
-  "busyUntil": "2026-11-30T13:33:19.810Z",
-  "busyUntilTown": "00:27",
+  "busyUntil": "2026-11-30T13:43:20.712Z",
+  "busyUntilTown": "01:48",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "plugged into the charging port, resting my gears before the next build",
+  "doingWords": "plugged into the charging dock, letting the juice fill up my batteries",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "droop",
-    "shake"
+    "nod"
   ],
   "pops": {
     "at": "2026-11-30T13:07:42.621Z",
@@ -1695,6 +1694,10 @@
   },
   "thoughts": [
     {
+      "text": "zipping electrons straight into my core feels pretty great after a long shift at the bench *bweep*.",
+      "at": "2026-11-30T13:37:43.212Z"
+    },
+    {
       "text": "my charge indicator is dipping into the yellow zone, better plug in before I stall out right in the middle of the comms tower path *bweep*.",
       "at": "2026-11-30T13:27:42.310Z"
     },
@@ -1713,25 +1716,13 @@
     {
       "text": "those ceramic washers are holding steady, and once I weld this last strut in place, she'll stick every landing without losing another bolt.",
       "at": "2026-11-30T12:47:42.975Z"
-    },
-    {
-      "text": "the Little Dart is a beauty in the rough. once these ceramic washers cure, she'll handle atmospheric re-entry without a single squeak.",
-      "at": "2026-11-30T12:36:41.147Z"
     }
   ],
-  "sayAt": "2026-11-30T13:27:42.310Z",
+  "sayAt": "2026-11-30T13:37:43.212Z",
   "today": {
-    "day": 145,
+    "day": 146,
     "counts": {
-      "nap_dock": 3,
-      "go_to_sleep": 1,
-      "test_flight": 1,
-      "work_dart": 4,
-      "fix_job": 1,
-      "scavenge": 1,
-      "sell_scrap": 1,
-      "drink_oil": 3,
-      "browse_wire": 1
+      "nap_dock": 1
     }
   },
   "lastDone": {
@@ -1756,7 +1747,7 @@
     "chat_patrons": "2026-11-29T07:09:39.879Z",
     "busk": "2026-11-29T06:59:40.316Z",
     "cantina_band": "2026-11-29T07:29:39.583Z",
-    "nap_dock": "2026-11-30T13:27:42.310Z",
+    "nap_dock": "2026-11-30T13:37:43.212Z",
     "watch_suns": "2026-11-19T00:54:42.428Z",
     "work_project": "2026-11-14T17:57:59.313Z",
     "start_friend": "2026-11-14T11:54:58.335Z",
@@ -1795,6 +1786,20 @@
   ],
   "nextSearch": null,
   "said": [
+    {
+      "text": "just topping off the cells, tack, be right back to it",
+      "kind": "say",
+      "at": "2026-11-30T13:37:43.212Z",
+      "town": "day 146 01:03",
+      "place": "Hangar Bay 3"
+    },
+    {
+      "text": "zipping electrons straight into my core feels pretty great after a long shift at the bench *bweep*.",
+      "kind": "think",
+      "at": "2026-11-30T13:37:43.212Z",
+      "town": "day 146 01:03",
+      "place": "Hangar Bay 3"
+    },
     {
       "text": "my charge indicator is dipping into the yellow zone, better plug in before I stall out right in the middle of the comms tower path *bweep*.",
       "kind": "think",
@@ -2830,20 +2835,6 @@
       "at": "2026-11-29T19:08:21.279Z",
       "town": "day 139 21:08",
       "place": "Hangar Bay 3"
-    },
-    {
-      "text": "that sand has a personal grudge against my gears, but once my elbow's clear I'm going right back to the Little Dart's aft steering vanes.",
-      "kind": "think",
-      "at": "2026-11-29T19:08:21.279Z",
-      "town": "day 139 21:08",
-      "place": "Hangar Bay 3"
-    },
-    {
-      "text": "i watched the telemetry scroll by on the dish, tapping out a five-note tune for the booster stage. cargo hauler burns are loud, but the little dart is going to slip past the upper atmosphere quieter than a dropped washer.",
-      "kind": "think",
-      "at": "2026-11-29T18:58:21.820Z",
-      "town": "day 139 19:48",
-      "place": "the comms tower"
     }
   ],
   "flight": {
@@ -2854,7 +2845,7 @@
     "at": "2026-11-30T11:03:45.617Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-11-30T13:27:42.310Z",
+  "feedArchivedAt": "2026-11-30T13:37:43.212Z",
   "plans": [],
   "searches": [
     {

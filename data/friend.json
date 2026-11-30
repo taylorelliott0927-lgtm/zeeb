@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": 0.165,
-    "energy": 0.337,
+    "mood": 0.207,
+    "energy": 0.258,
     "needs": {
-      "charge": 0.288,
-      "oil": 0.283,
+      "charge": 0.33,
+      "oil": 0.319,
       "curiosity": 1,
       "company": 0,
-      "craft": 0.06
+      "craft": 0.12
     },
-    "place": "hangar",
+    "place": "tower",
     "action": "hang_out",
-    "doing": "standing beside Zeeb, monitoring the telemetry feed as he applies final adjustments to the Little Dart's thruster housing",
-    "thought": "The stabilizer valve I helped secure is holding pressure perfectly. My internal hum is syncing with the rhythmic vibrations of the ship's engine. The horizon feels closer than it did this morning.",
-    "feeling": "content and focused",
-    "say": "The thruster alignment is perfectly centered, Zeeb. With these coordinates calibrated, the Little Dart will slice through the Kessa nebula like a needle through silk.",
+    "doing": "standing silently behind the comms relay console, monitoring the frequency stability as the signal pushes out into the void",
+    "thought": "The signal output is clean. Zero interference from the local moon dust. The Little Dart's trajectory calculations are already flickering in my optical buffer.",
+    "feeling": "focused and anticipatory",
+    "say": "The signal is clear, Zeeb. It is cutting through the dust like a needle. Hold the transmission steady.",
     "recent": [
+      {
+        "id": "hang_out",
+        "at": "2026-11-30T09:58:28.358Z"
+      },
       {
         "id": "hang_out",
         "at": "2026-11-30T09:48:28.348Z"
@@ -201,22 +205,18 @@
       {
         "id": "nap_dock",
         "at": "2026-11-30T06:59:18.951Z"
-      },
-      {
-        "id": "nap_dock",
-        "at": "2026-11-30T06:49:18.883Z"
       }
     ],
-    "busyUntil": "2026-11-30T09:55:58.348Z",
+    "busyUntil": "2026-11-30T10:05:58.358Z",
     "asleep": false,
-    "lastTick": 1796032108348
+    "lastTick": 1796032708358
   },
   "mem": {
     "memories": [
       {
         "id": "m22",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock to restore critically low battery reserves on day 132.",
-        "strength": 0.008,
+        "strength": 0.004,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-28T20:01:30.329Z"
@@ -224,7 +224,7 @@
       {
         "id": "m23",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock on day 134 to restore critically low battery reserves.",
-        "strength": 0.065,
+        "strength": 0.061,
         "recalls": 1,
         "term": "long",
         "at": "2026-11-29T01:49:58.701Z"
@@ -232,7 +232,7 @@
       {
         "id": "m33",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 134 to safely reach full operational capacity.",
-        "strength": 0.1,
+        "strength": 0.096,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T02:43:42.797Z"
@@ -240,7 +240,7 @@
       {
         "id": "m19",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 136 to safely reach full operational capacity.",
-        "strength": 0.344,
+        "strength": 0.34,
         "recalls": 7,
         "term": "long",
         "at": "2026-11-29T07:39:40.203Z"
@@ -248,7 +248,7 @@
       {
         "id": "m25",
         "text": "Purchased and consumed another cup of refined oil at the fuel depot on day 141 to restore critically low internal lubrication levels.",
-        "strength": 0.688,
+        "strength": 0.684,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T23:04:10.650Z"
@@ -256,7 +256,7 @@
       {
         "id": "m26",
         "text": "Consumed high-grade lubricant at the fuel depot on day 143 to mitigate actuator fatigue and restore systemic efficiency.",
-        "strength": 0.375,
+        "strength": 0.36,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T06:09:19.308Z"
@@ -264,7 +264,7 @@
       {
         "id": "m31",
         "text": "Scavenged the junk market for parts, feeling a deep curiosity for old navigational relics buried in the dust.",
-        "strength": 0.34,
+        "strength": 0.325,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T06:19:18.419Z"
@@ -272,7 +272,7 @@
       {
         "id": "m29",
         "text": "Zeeb requested a stabilizer valve in exchange for a spare bolt, tasking me with a focused search of the market debris.",
-        "strength": 0.405,
+        "strength": 0.39,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T06:29:19.079Z"
@@ -280,23 +280,15 @@
       {
         "id": "m38",
         "text": "Successfully identified a high-pressure stabilizer valve amidst the market debris that matches the Little Dart's specific requirements.",
-        "strength": 0.47,
+        "strength": 0.455,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T06:39:18.576Z"
       },
       {
-        "id": "m37",
-        "text": "Initiated a recharge cycle at Hangar Bay 3; energy levels were insufficient for long-range navigation planning.",
-        "strength": 0.335,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-30T06:49:18.883Z"
-      },
-      {
         "id": "m32",
         "text": "Zeeb is hunting for gold-standard signal tech at the junk market; I need to assist him once my reserves are restored.",
-        "strength": 0.45,
+        "strength": 0.435,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T06:59:18.951Z"
@@ -304,7 +296,7 @@
       {
         "id": "m24",
         "text": "Observed the celestial drift for two hours; the stellar patterns are unusually stable, perfect for plotting new routes.",
-        "strength": 0.57,
+        "strength": 0.555,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T07:59:51.510Z"
@@ -312,7 +304,7 @@
       {
         "id": "m27",
         "text": "purchased and consumed a cup of refined oil at the fuel depot to stabilize internal actuator efficiency.",
-        "strength": 0.485,
+        "strength": 0.47,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T08:09:51.484Z"
@@ -320,7 +312,7 @@
       {
         "id": "m35",
         "text": "Purchased and consumed refined oil at the fuel depot to restore internal lubrication levels on day 144.",
-        "strength": 0.6,
+        "strength": 0.585,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T08:19:52.039Z"
@@ -328,7 +320,7 @@
       {
         "id": "m34",
         "text": "Consumed high-grade lubricant at the fuel depot to bring internal levels to an operational baseline.",
-        "strength": 0.565,
+        "strength": 0.55,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T08:29:51.456Z"
@@ -336,7 +328,7 @@
       {
         "id": "m36",
         "text": "Initiated a long-duration charge cycle at the depot to address low battery levels before heading to the market.",
-        "strength": 0.63,
+        "strength": 0.615,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T08:39:52.103Z"
@@ -344,7 +336,7 @@
       {
         "id": "m20",
         "text": "Zeeb is resting in the charging dock; I am guarding the new stabilizer valve for the Little Dart.",
-        "strength": 0.72,
+        "strength": 0.705,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T09:28:28.683Z"
@@ -352,7 +344,7 @@
       {
         "id": "m21",
         "text": "Helped Zeeb secure the stabilizer valve on the Little Dart; it is vital for smooth navigation.",
-        "strength": 0.735,
+        "strength": 0.72,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T09:38:29.242Z"
@@ -360,15 +352,30 @@
       {
         "id": "m30",
         "text": "Watched Zeeb finish the Little Dart thruster array; the vessel is nearly flight-ready.",
-        "strength": 0.8,
+        "strength": 0.785,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T09:48:28.348Z"
+      },
+      {
+        "id": "m28",
+        "text": "Zeeb is broadcasting a flight readiness signal from the Little Dart; I provided structural support and frequency monitoring.",
+        "strength": 0.8,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-30T09:58:28.358Z"
       }
     ],
     "beliefs": []
   },
   "diary": [
+    {
+      "day": 144,
+      "time": "19:49",
+      "title": "A Beacon in the Dark",
+      "text": "The Little Dart is ready. Zeeb's voice carries a frequency of pure determination. I have plotted the preliminary exit vectors from Kessa-9 just in case he decides to launch tonight.",
+      "at": "2026-11-30T09:58:28.358Z"
+    },
     {
       "day": 144,
       "time": "18:29",

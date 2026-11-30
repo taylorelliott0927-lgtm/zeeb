@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 36",
-    "progress": 0,
-    "version": 0,
-    "lastChange": "",
+    "progress": 10,
+    "version": 1,
+    "lastChange": "Replacing the missing Gus-12 bolt with a reinforced industrial screw and tightening the primary landing strut assembly to dampen the vibration that caused the bounce. (used Pim, a perfectly good bolt)",
     "log": [
+      {
+        "version": 1,
+        "change": "Replacing the missing Gus-12 bolt with a reinforced industrial screw and tightening the primary landing strut assembly to dampen the vibration that caused the bounce. (used Pim, a perfectly good bolt)",
+        "progress": 10,
+        "at": "2026-11-30T11:13:46.023Z"
+      },
       {
         "version": 12,
         "change": "Installing the high-temp ceramic lock washers I invented earlier to seal the vacuum degassing chamber housing for the heat tiles and reinforcing the primary thruster mount. (used Rusty Jr, a perfectly good bolt)",
@@ -238,12 +244,6 @@
         "change": "riveting lightweight composite panels along the upper port hull of the Little Dart Mk 33",
         "progress": 25,
         "at": "2026-11-28T19:41:30.039Z"
-      },
-      {
-        "version": 3,
-        "change": "riveting lightweight composite panels along the upper port hull of the Little Dart Mk 32",
-        "progress": 23,
-        "at": "2026-11-28T18:58:05.099Z"
       }
     ],
     "launched": [
@@ -4827,8 +4827,15 @@
         ]
       }
     ],
-    "partsUsed": 0,
-    "parts": [],
+    "partsUsed": 2,
+    "parts": [
+      {
+        "name": "Pim",
+        "what": "a perfectly good bolt",
+        "good": true,
+        "version": 1
+      }
+    ],
     "design": null
   },
   "tunes": [
@@ -5154,12 +5161,6 @@
       "name": "Brakk",
       "what": "a perfectly good bolt",
       "at": "2026-11-30T06:19:18.419Z"
-    },
-    {
-      "name": "Pim",
-      "what": "a perfectly good bolt",
-      "at": "2026-11-30T02:56:05.351Z",
-      "good": true
     }
   ],
   "reads": [

@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 36",
-    "progress": 26,
-    "version": 3,
-    "lastChange": "welding a reinforced landing strut onto the Little Dart's ventral chassis and checking the hydraulic spring tension (used Dibs, half a thruster nozzle)",
+    "progress": 32,
+    "version": 4,
+    "lastChange": "welding the upper dorsal seam with custom flux-core wire and sealing the cockpit frame joints (used Tilly, a cracked navigation chip)",
     "log": [
+      {
+        "version": 4,
+        "change": "welding the upper dorsal seam with custom flux-core wire and sealing the cockpit frame joints (used Tilly, a cracked navigation chip)",
+        "progress": 32,
+        "at": "2026-11-30T12:57:42.610Z"
+      },
       {
         "version": 3,
         "change": "welding a reinforced landing strut onto the Little Dart's ventral chassis and checking the hydraulic spring tension (used Dibs, half a thruster nozzle)",
@@ -238,12 +244,6 @@
         "change": "riveting the final array of lightweight composite plates along the upper port hull curve",
         "progress": 32,
         "at": "2026-11-28T20:49:10.239Z"
-      },
-      {
-        "version": 6,
-        "change": "securing the final set of lightweight composite rivets along the upper port hull curve of the Little Dart Mk 33",
-        "progress": 30,
-        "at": "2026-11-28T20:01:30.329Z"
       }
     ],
     "launched": [
@@ -4827,7 +4827,7 @@
         ]
       }
     ],
-    "partsUsed": 4,
+    "partsUsed": 5,
     "parts": [
       {
         "name": "Pim",
@@ -4844,6 +4844,11 @@
         "name": "Dibs",
         "what": "half a thruster nozzle",
         "version": 3
+      },
+      {
+        "name": "Tilly",
+        "what": "a cracked navigation chip",
+        "version": 4
       }
     ],
     "design": null
@@ -5177,11 +5182,6 @@
       "name": "Gus",
       "what": "half a thruster nozzle",
       "at": "2026-11-30T06:29:19.079Z"
-    },
-    {
-      "name": "Tilly",
-      "what": "a cracked navigation chip",
-      "at": "2026-11-30T06:19:18.419Z"
     }
   ],
   "reads": [

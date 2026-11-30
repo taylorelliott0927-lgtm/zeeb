@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": 0.071,
-    "energy": 0.694,
+    "mood": 0.084,
+    "energy": 0.665,
     "needs": {
-      "charge": 0.084,
+      "charge": 0.126,
       "oil": 0,
-      "curiosity": 0.772,
-      "company": 0.336,
-      "craft": 0.793
+      "curiosity": 0.844,
+      "company": 0.384,
+      "craft": 0.853
     },
     "place": "depot",
     "action": "drink_oil",
-    "doing": "heading down from the dune ridge to the fuel depot for lubrication",
-    "thought": "*clack-whir* The horizon is vast and clear, but my actuators require fluid to track the stars smoothly.",
-    "feeling": "cautious and dry",
-    "say": "One cup of refined oil, please. *click*",
+    "doing": "consuming a warm cup of refined oil to lubricate internal joints",
+    "thought": "Smooth joints make for clean calculations. *click-whir*",
+    "feeling": "dry and sluggish",
+    "say": "Depot master, another cup of refined oil, if you please.",
     "recent": [
+      {
+        "id": "drink_oil",
+        "at": "2026-11-30T01:42:04.145Z"
+      },
       {
         "id": "drink_oil",
         "at": "2026-11-30T01:32:03.326Z"
@@ -201,22 +205,18 @@
       {
         "id": "drink_oil",
         "at": "2026-11-29T23:57:23.101Z"
-      },
-      {
-        "id": "wander",
-        "at": "2026-11-29T23:47:23.179Z"
       }
     ],
-    "busyUntil": "2026-11-30T01:34:33.326Z",
+    "busyUntil": "2026-11-30T01:43:56.645Z",
     "asleep": false,
-    "lastTick": 1796002323326
+    "lastTick": 1796002924145
   },
   "mem": {
     "memories": [
       {
         "id": "m22",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock to restore critically low battery reserves on day 132.",
-        "strength": 0.236,
+        "strength": 0.232,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-28T20:01:30.329Z"
@@ -224,7 +224,7 @@
       {
         "id": "m23",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock on day 134 to restore critically low battery reserves.",
-        "strength": 0.293,
+        "strength": 0.289,
         "recalls": 1,
         "term": "long",
         "at": "2026-11-29T01:49:58.701Z"
@@ -232,7 +232,7 @@
       {
         "id": "m33",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 134 to safely reach full operational capacity.",
-        "strength": 0.328,
+        "strength": 0.324,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T02:43:42.797Z"
@@ -240,7 +240,7 @@
       {
         "id": "m19",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 136 to safely reach full operational capacity.",
-        "strength": 0.572,
+        "strength": 0.568,
         "recalls": 7,
         "term": "long",
         "at": "2026-11-29T07:39:40.203Z"
@@ -248,7 +248,7 @@
       {
         "id": "m26",
         "text": "Purchased and consumed a cup of refined oil at the fuel depot on day 140 to restore low fluid levels.",
-        "strength": 0.465,
+        "strength": 0.45,
         "recalls": 2,
         "term": "short",
         "at": "2026-11-29T19:35:12.067Z"
@@ -256,23 +256,15 @@
       {
         "id": "m34",
         "text": "Plugged into the Hangar Bay 3 dock on day 141 to restore critically low power levels.",
-        "strength": 0.465,
+        "strength": 0.45,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T22:44:11.026Z"
       },
       {
-        "id": "m27",
-        "text": "Purchased and consumed a cup of refined oil at the fuel depot on day 141 to restore low internal lubrication levels.",
-        "strength": 0.43,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-29T22:54:10.827Z"
-      },
-      {
         "id": "m25",
         "text": "Purchased and consumed another cup of refined oil at the fuel depot on day 141 to restore critically low internal lubrication levels.",
-        "strength": 0.916,
+        "strength": 0.912,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T23:04:10.650Z"
@@ -280,7 +272,7 @@
       {
         "id": "m36",
         "text": "Plugged into the Hangar Bay dock on day 141 to restore critically low power reserves.",
-        "strength": 0.69,
+        "strength": 0.675,
         "recalls": 1,
         "term": "short",
         "at": "2026-11-29T23:27:23.036Z"
@@ -288,7 +280,7 @@
       {
         "id": "m30",
         "text": "Joined Zeeb at the comms tower on day 141 to observe data streams crossing the Wire and satisfy high curiosity levels.",
-        "strength": 0.455,
+        "strength": 0.44,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T23:37:22.649Z"
@@ -296,7 +288,7 @@
       {
         "id": "m35",
         "text": "Purchased and consumed a cup of refined oil at the fuel depot on day 141 to restore critically low internal fluid levels.",
-        "strength": 0.6,
+        "strength": 0.585,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-29T23:58:18.973Z"
@@ -304,7 +296,7 @@
       {
         "id": "m38",
         "text": "Joined Zeeb at the comms tower on day 141 to watch the hazy horizon and review telemetry streams.",
-        "strength": 0.53,
+        "strength": 0.515,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T00:18:18.484Z"
@@ -312,7 +304,7 @@
       {
         "id": "m32",
         "text": "Assisted Zeeb with navigational arrays on the Little Dart on day 141.",
-        "strength": 0.545,
+        "strength": 0.53,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T00:28:18.540Z"
@@ -320,7 +312,7 @@
       {
         "id": "m37",
         "text": "Purchased and consumed another cup of refined oil at the fuel depot on day 141 to restore critically low internal fluid levels.",
-        "strength": 0.66,
+        "strength": 0.645,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T00:38:18.877Z"
@@ -328,7 +320,7 @@
       {
         "id": "m24",
         "text": "Purchased and consumed another cup of refined oil at the fuel depot on day 141 to maintain essential internal fluid levels.",
-        "strength": 0.675,
+        "strength": 0.66,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T00:48:19.016Z"
@@ -336,7 +328,7 @@
       {
         "id": "m31",
         "text": "Plugged into the fuel depot charging dock on day 141 to restore declining power reserves.",
-        "strength": 0.605,
+        "strength": 0.59,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T01:02:04.098Z"
@@ -344,7 +336,7 @@
       {
         "id": "m20",
         "text": "Plugged into the Hangar Bay 3 docking port on day 141 to replenish critically low energy reserves.",
-        "strength": 0.72,
+        "strength": 0.705,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T01:12:04.110Z"
@@ -352,7 +344,7 @@
       {
         "id": "m29",
         "text": "Stargazed from the dune ridge on day 141, mapping the clear night sky and tracking distant star clusters.",
-        "strength": 0.635,
+        "strength": 0.62,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T01:22:03.562Z"
@@ -360,10 +352,18 @@
       {
         "id": "m21",
         "text": "Purchased and consumed a cup of refined oil at the fuel depot on day 142 to restore critically low internal fluid levels.",
-        "strength": 0.75,
+        "strength": 0.735,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T01:32:03.326Z"
+      },
+      {
+        "id": "m28",
+        "text": "Purchased and consumed another cup of refined oil at the fuel depot on day 142 to replenish critically low internal lubrication.",
+        "strength": 0.75,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-30T01:42:04.145Z"
       }
     ],
     "beliefs": []

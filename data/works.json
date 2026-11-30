@@ -1,10 +1,16 @@
 {
   "dart": {
-    "name": "the Little Dart Mk 36",
-    "progress": 94,
-    "version": 12,
-    "lastChange": "welding lightweight structural cross-section braces onto the Little Dart's aft cargo bay using Otto (a coil of copper wire) and Pim (a strip of hull plating) (used Rusty Jr, a sensor eye with one crack)",
+    "name": "the Little Dart Mk 37",
+    "progress": 0,
+    "version": 0,
+    "lastChange": "",
     "log": [
+      {
+        "version": 13,
+        "change": "welding heavy-duty structural cross-section braces onto the Little Dart's aft cargo bay using Otto and Pim (used Fen, a dented fuel cell)",
+        "progress": 100,
+        "at": "2026-11-30T19:33:21.506Z"
+      },
       {
         "version": 12,
         "change": "welding lightweight structural cross-section braces onto the Little Dart's aft cargo bay using Otto (a coil of copper wire) and Pim (a strip of hull plating) (used Rusty Jr, a sensor eye with one crack)",
@@ -238,12 +244,6 @@
         "change": "welding the lower titanium hull plates and smoothing the seams (used Gus, a coil of copper wire)",
         "progress": 87,
         "at": "2026-11-29T05:01:08.135Z"
-      },
-      {
-        "version": 15,
-        "change": "riveting the main starboard intake cowl using high-temp ceramic lock washers (used Tok, a scorched heat tile)",
-        "progress": 79,
-        "at": "2026-11-29T04:51:08.629Z"
       }
     ],
     "launched": [
@@ -4825,73 +4825,84 @@
             "version": 12
           }
         ]
+      },
+      {
+        "name": "the Little Dart Mk 36",
+        "day": 148,
+        "partsUsed": 15,
+        "parts": [
+          {
+            "name": "Pim",
+            "what": "a perfectly good bolt",
+            "good": true,
+            "version": 1
+          },
+          {
+            "name": "Brakk",
+            "what": "a cracked navigation chip",
+            "version": 2
+          },
+          {
+            "name": "Dibs",
+            "what": "half a thruster nozzle",
+            "version": 3
+          },
+          {
+            "name": "Tilly",
+            "what": "a cracked navigation chip",
+            "version": 4
+          },
+          {
+            "name": "Gus",
+            "what": "half a thruster nozzle",
+            "version": 5
+          },
+          {
+            "name": "Sprocket",
+            "what": "a little landing strut",
+            "version": 6
+          },
+          {
+            "name": "Rusty Jr",
+            "what": "a dented fuel cell",
+            "version": 7
+          },
+          {
+            "name": "Fen",
+            "what": "a cockpit switch that still clicks",
+            "version": 8
+          },
+          {
+            "name": "Brakk",
+            "what": "a strip of hull plating",
+            "good": true,
+            "version": 9
+          },
+          {
+            "name": "Lorna",
+            "what": "a cockpit switch that still clicks",
+            "version": 10
+          },
+          {
+            "name": "Nim",
+            "what": "a cockpit switch that still clicks",
+            "version": 11
+          },
+          {
+            "name": "Rusty Jr",
+            "what": "a sensor eye with one crack",
+            "version": 12
+          },
+          {
+            "name": "Fen",
+            "what": "a dented fuel cell",
+            "version": 13
+          }
+        ]
       }
     ],
-    "partsUsed": 14,
-    "parts": [
-      {
-        "name": "Pim",
-        "what": "a perfectly good bolt",
-        "good": true,
-        "version": 1
-      },
-      {
-        "name": "Brakk",
-        "what": "a cracked navigation chip",
-        "version": 2
-      },
-      {
-        "name": "Dibs",
-        "what": "half a thruster nozzle",
-        "version": 3
-      },
-      {
-        "name": "Tilly",
-        "what": "a cracked navigation chip",
-        "version": 4
-      },
-      {
-        "name": "Gus",
-        "what": "half a thruster nozzle",
-        "version": 5
-      },
-      {
-        "name": "Sprocket",
-        "what": "a little landing strut",
-        "version": 6
-      },
-      {
-        "name": "Rusty Jr",
-        "what": "a dented fuel cell",
-        "version": 7
-      },
-      {
-        "name": "Fen",
-        "what": "a cockpit switch that still clicks",
-        "version": 8
-      },
-      {
-        "name": "Brakk",
-        "what": "a strip of hull plating",
-        "good": true,
-        "version": 9
-      },
-      {
-        "name": "Lorna",
-        "what": "a cockpit switch that still clicks",
-        "version": 10
-      },
-      {
-        "name": "Nim",
-        "what": "a cockpit switch that still clicks",
-        "version": 11
-      },
-      {
-        "name": "Rusty Jr",
-        "what": "a sensor eye with one crack",
-        "version": 12
-      }
-    ],
+    "partsUsed": 0,
+    "parts": [],
     "design": null
   },
   "tunes": [
@@ -5206,11 +5217,6 @@
     {
       "name": "Fen",
       "what": "a strip of hull plating",
-      "at": "2026-11-30T08:29:51.456Z"
-    },
-    {
-      "name": "Fen",
-      "what": "a dented fuel cell",
       "at": "2026-11-30T08:29:51.456Z"
     }
   ],

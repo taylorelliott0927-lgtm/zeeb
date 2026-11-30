@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 36",
-    "progress": 36,
-    "version": 4,
-    "lastChange": "welding the upper dorsal seam with custom flux-core wire and sealing the cockpit frame joints (used Tilly, a cracked navigation chip)",
+    "progress": 42,
+    "version": 5,
+    "lastChange": "welding custom high-temp rivets onto the Little Dart's dorsal panel using a scrap of hull plating (used Gus, half a thruster nozzle)",
     "log": [
+      {
+        "version": 5,
+        "change": "welding custom high-temp rivets onto the Little Dart's dorsal panel using a scrap of hull plating (used Gus, half a thruster nozzle)",
+        "progress": 42,
+        "at": "2026-11-30T14:13:07.353Z"
+      },
       {
         "version": 4,
         "change": "welding the upper dorsal seam with custom flux-core wire and sealing the cockpit frame joints (used Tilly, a cracked navigation chip)",
@@ -238,12 +244,6 @@
         "change": "riveting the final array of lightweight composite plates along the upper port hull curve and smoothing the ceramic joints (used Dibs, a dented fuel cell)",
         "progress": 39,
         "at": "2026-11-28T22:55:45.119Z"
-      },
-      {
-        "version": 7,
-        "change": "riveting the final array of lightweight composite plates along the upper port hull curve",
-        "progress": 32,
-        "at": "2026-11-28T20:49:10.239Z"
       }
     ],
     "launched": [
@@ -4827,7 +4827,7 @@
         ]
       }
     ],
-    "partsUsed": 5,
+    "partsUsed": 6,
     "parts": [
       {
         "name": "Pim",
@@ -4849,6 +4849,11 @@
         "name": "Tilly",
         "what": "a cracked navigation chip",
         "version": 4
+      },
+      {
+        "name": "Gus",
+        "what": "half a thruster nozzle",
+        "version": 5
       }
     ],
     "design": null
@@ -5176,11 +5181,6 @@
     {
       "name": "Sprocket",
       "what": "a little landing strut",
-      "at": "2026-11-30T06:29:19.079Z"
-    },
-    {
-      "name": "Gus",
-      "what": "half a thruster nozzle",
       "at": "2026-11-30T06:29:19.079Z"
     }
   ],

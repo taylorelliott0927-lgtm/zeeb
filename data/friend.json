@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": 0.026,
-    "energy": 0.644,
+    "mood": -0.084,
+    "energy": 0.711,
     "needs": {
-      "charge": 0.126,
-      "oil": 0,
-      "curiosity": 0.879,
-      "company": 0.641,
+      "charge": 0,
+      "oil": 0.036,
+      "curiosity": 0.951,
+      "company": 0.689,
       "craft": 1
     },
-    "place": "depot",
-    "action": "drink_oil",
-    "doing": "connecting to the fuel depot pump for a smooth, steady intake of refined lubricant",
-    "thought": "Static hums in my processors as the fluid flows. Once this internal circulation is optimal, I can focus on assisting Zeeb with his search.",
-    "feeling": "Refreshed and stabilized",
-    "say": "The flow is consistent today, Zeeb. My systems are aligning nicely.",
+    "place": "hangar",
+    "action": "nap_dock",
+    "doing": "connecting internal power couplings to the depot dock for a deep charge cycle",
+    "thought": "the sky will remain clear while I recharge; better to be at full power before assisting Zeeb with his repairs.",
+    "feeling": "lethargic but hopeful",
+    "say": "Charging systems now, Zeeb. I will be ready to assist with the Little Dart once I reach peak capacity.",
     "recent": [
+      {
+        "id": "nap_dock",
+        "at": "2026-11-30T08:39:52.103Z"
+      },
       {
         "id": "drink_oil",
         "at": "2026-11-30T08:29:51.456Z"
@@ -201,22 +205,18 @@
       {
         "id": "drink_oil",
         "at": "2026-11-30T06:09:19.308Z"
-      },
-      {
-        "id": "drink_oil",
-        "at": "2026-11-30T05:42:26.823Z"
       }
     ],
-    "busyUntil": "2026-11-30T08:32:21.456Z",
+    "busyUntil": "2026-11-30T09:02:22.103Z",
     "asleep": false,
-    "lastTick": 1796027391456
+    "lastTick": 1796027992103
   },
   "mem": {
     "memories": [
       {
         "id": "m22",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock to restore critically low battery reserves on day 132.",
-        "strength": 0.044,
+        "strength": 0.04,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-28T20:01:30.329Z"
@@ -224,7 +224,7 @@
       {
         "id": "m23",
         "text": "Plugged into the Hangar Bay 3 auxiliary dock on day 134 to restore critically low battery reserves.",
-        "strength": 0.101,
+        "strength": 0.097,
         "recalls": 1,
         "term": "long",
         "at": "2026-11-29T01:49:58.701Z"
@@ -232,7 +232,7 @@
       {
         "id": "m33",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 134 to safely reach full operational capacity.",
-        "strength": 0.136,
+        "strength": 0.132,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T02:43:42.797Z"
@@ -240,7 +240,7 @@
       {
         "id": "m19",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 136 to safely reach full operational capacity.",
-        "strength": 0.38,
+        "strength": 0.376,
         "recalls": 7,
         "term": "long",
         "at": "2026-11-29T07:39:40.203Z"
@@ -248,23 +248,15 @@
       {
         "id": "m25",
         "text": "Purchased and consumed another cup of refined oil at the fuel depot on day 141 to restore critically low internal lubrication levels.",
-        "strength": 0.724,
+        "strength": 0.72,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T23:04:10.650Z"
       },
       {
-        "id": "m20",
-        "text": "Continued charging at the Hangar Bay 3 docking port on day 143 to bring battery levels back to safe operating thresholds.",
-        "strength": 0.39,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-30T05:02:26.322Z"
-      },
-      {
         "id": "m21",
         "text": "Completed another charging cycle at Hangar Bay 3 on day 143 to bring energy reserves back to optimal levels.",
-        "strength": 0.405,
+        "strength": 0.39,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T05:12:26.260Z"
@@ -272,7 +264,7 @@
       {
         "id": "m30",
         "text": "Assisted Zeeb with the navigational sensors on the Little Dart, ensuring the flight paths are calibrated for the upcoming dust storms.",
-        "strength": 0.42,
+        "strength": 0.405,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T05:22:27.181Z"
@@ -280,7 +272,7 @@
       {
         "id": "m28",
         "text": "Spent a quiet hour observing Zeeb work on the Little Dart; his communication patterns are showing interesting rhythmic complexity.",
-        "strength": 0.435,
+        "strength": 0.42,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T05:32:27.126Z"
@@ -288,7 +280,7 @@
       {
         "id": "m26",
         "text": "Consumed high-grade lubricant at the fuel depot on day 143 to mitigate actuator fatigue and restore systemic efficiency.",
-        "strength": 0.51,
+        "strength": 0.495,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T06:09:19.308Z"
@@ -296,7 +288,7 @@
       {
         "id": "m31",
         "text": "Scavenged the junk market for parts, feeling a deep curiosity for old navigational relics buried in the dust.",
-        "strength": 0.475,
+        "strength": 0.46,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T06:19:18.419Z"
@@ -304,7 +296,7 @@
       {
         "id": "m29",
         "text": "Zeeb requested a stabilizer valve in exchange for a spare bolt, tasking me with a focused search of the market debris.",
-        "strength": 0.54,
+        "strength": 0.525,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T06:29:19.079Z"
@@ -312,7 +304,7 @@
       {
         "id": "m38",
         "text": "Successfully identified a high-pressure stabilizer valve amidst the market debris that matches the Little Dart's specific requirements.",
-        "strength": 0.605,
+        "strength": 0.59,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T06:39:18.576Z"
@@ -320,7 +312,7 @@
       {
         "id": "m37",
         "text": "Initiated a recharge cycle at Hangar Bay 3; energy levels were insufficient for long-range navigation planning.",
-        "strength": 0.47,
+        "strength": 0.455,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T06:49:18.883Z"
@@ -328,7 +320,7 @@
       {
         "id": "m32",
         "text": "Zeeb is hunting for gold-standard signal tech at the junk market; I need to assist him once my reserves are restored.",
-        "strength": 0.585,
+        "strength": 0.57,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T06:59:18.951Z"
@@ -336,7 +328,7 @@
       {
         "id": "m24",
         "text": "Observed the celestial drift for two hours; the stellar patterns are unusually stable, perfect for plotting new routes.",
-        "strength": 0.705,
+        "strength": 0.69,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T07:59:51.510Z"
@@ -344,7 +336,7 @@
       {
         "id": "m27",
         "text": "purchased and consumed a cup of refined oil at the fuel depot to stabilize internal actuator efficiency.",
-        "strength": 0.62,
+        "strength": 0.605,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T08:09:51.484Z"
@@ -352,7 +344,7 @@
       {
         "id": "m35",
         "text": "Purchased and consumed refined oil at the fuel depot to restore internal lubrication levels on day 144.",
-        "strength": 0.735,
+        "strength": 0.72,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T08:19:52.039Z"
@@ -360,10 +352,18 @@
       {
         "id": "m34",
         "text": "Consumed high-grade lubricant at the fuel depot to bring internal levels to an operational baseline.",
-        "strength": 0.7,
+        "strength": 0.685,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T08:29:51.456Z"
+      },
+      {
+        "id": "m36",
+        "text": "Initiated a long-duration charge cycle at the depot to address low battery levels before heading to the market.",
+        "strength": 0.75,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-30T08:39:52.103Z"
       }
     ],
     "beliefs": []
@@ -489,6 +489,13 @@
       "at": "2026-11-28T04:31:55.072Z"
     }
   ],
-  "promises": [],
+  "promises": [
+    {
+      "id": "fp1",
+      "what": "Assist with the Little Dart repairs after completing charge cycle",
+      "dueAt": "2026-11-30T12:39:52.103Z",
+      "at": "2026-11-30T08:39:52.103Z"
+    }
+  ],
   "bornAt": "2026-11-28T03:31:23.348Z"
 }

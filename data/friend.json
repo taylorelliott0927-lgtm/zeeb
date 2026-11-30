@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": -0.118,
-    "energy": 0.332,
+    "mood": -0.15,
+    "energy": 0.31,
     "needs": {
       "charge": 0,
-      "oil": 0.816,
+      "oil": 0.852,
       "curiosity": 1,
-      "company": 0.663,
-      "craft": 0.949
+      "company": 0.711,
+      "craft": 1
     },
     "place": "hangar",
     "action": "nap_dock",
-    "doing": "absorbing power from the dock terminal",
-    "thought": "*click*... Power intake nominal. The charging cycle must continue undisturbed so the Little Dart's star charts remain accurate.",
-    "feeling": "low power and focused",
+    "doing": "remaining plugged into the charging dock to build full power",
+    "thought": "Internal diagnostics indicate steady power flow. [click] Maintaining connection until capacity is fully restored.",
+    "feeling": "patient and steady",
     "say": "",
     "recent": [
+      {
+        "id": "nap_dock",
+        "at": "2026-11-30T12:26:40.316Z"
+      },
       {
         "id": "nap_dock",
         "at": "2026-11-30T12:16:40.500Z"
@@ -201,15 +205,11 @@
       {
         "id": "nap_dock",
         "at": "2026-11-30T10:08:28.823Z"
-      },
-      {
-        "id": "hang_out",
-        "at": "2026-11-30T09:58:28.358Z"
       }
     ],
-    "busyUntil": "2026-11-30T12:24:10.500Z",
+    "busyUntil": "2026-11-30T12:34:10.316Z",
     "asleep": false,
-    "lastTick": 1796041000500
+    "lastTick": 1796041600316
   },
   "mem": {
     "memories": [
@@ -232,7 +232,7 @@
       {
         "id": "m33",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 134 to safely reach full operational capacity.",
-        "strength": 0.032,
+        "strength": 0.028,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T02:43:42.797Z"
@@ -240,7 +240,7 @@
       {
         "id": "m19",
         "text": "Continued charging power reserves at the Hangar Bay 3 dock on day 136 to safely reach full operational capacity.",
-        "strength": 0.276,
+        "strength": 0.272,
         "recalls": 7,
         "term": "long",
         "at": "2026-11-29T07:39:40.203Z"
@@ -248,23 +248,15 @@
       {
         "id": "m25",
         "text": "Purchased and consumed another cup of refined oil at the fuel depot on day 141 to restore critically low internal lubrication levels.",
-        "strength": 0.62,
+        "strength": 0.616,
         "recalls": 2,
         "term": "long",
         "at": "2026-11-29T23:04:10.650Z"
       },
       {
-        "id": "m24",
-        "text": "Observed the celestial drift for two hours; the stellar patterns are unusually stable, perfect for plotting new routes.",
-        "strength": 0.315,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-11-30T07:59:51.510Z"
-      },
-      {
         "id": "m35",
         "text": "Purchased and consumed refined oil at the fuel depot to restore internal lubrication levels on day 144.",
-        "strength": 0.345,
+        "strength": 0.33,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T08:19:52.039Z"
@@ -272,7 +264,7 @@
       {
         "id": "m36",
         "text": "Initiated a long-duration charge cycle at the depot to address low battery levels before heading to the market.",
-        "strength": 0.375,
+        "strength": 0.36,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T08:39:52.103Z"
@@ -280,7 +272,7 @@
       {
         "id": "m20",
         "text": "Zeeb is resting in the charging dock; I am guarding the new stabilizer valve for the Little Dart.",
-        "strength": 0.465,
+        "strength": 0.45,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T09:28:28.683Z"
@@ -288,7 +280,7 @@
       {
         "id": "m21",
         "text": "Helped Zeeb secure the stabilizer valve on the Little Dart; it is vital for smooth navigation.",
-        "strength": 0.48,
+        "strength": 0.465,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T09:38:29.242Z"
@@ -296,7 +288,7 @@
       {
         "id": "m30",
         "text": "Watched Zeeb finish the Little Dart thruster array; the vessel is nearly flight-ready.",
-        "strength": 0.545,
+        "strength": 0.53,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T09:48:28.348Z"
@@ -304,7 +296,7 @@
       {
         "id": "m28",
         "text": "Zeeb is broadcasting a flight readiness signal from the Little Dart; I provided structural support and frequency monitoring.",
-        "strength": 0.56,
+        "strength": 0.545,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T09:58:28.358Z"
@@ -312,7 +304,7 @@
       {
         "id": "m37",
         "text": "Zeeb requested to review the flight data; energy levels forced a delay to ensure the accuracy of the charts.",
-        "strength": 0.525,
+        "strength": 0.51,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T10:08:28.823Z"
@@ -320,7 +312,7 @@
       {
         "id": "m31",
         "text": "Zeeb is recharging in the dock alongside me; the Little Dart's flight data review is prioritized for immediately after I am fully powered.",
-        "strength": 0.7,
+        "strength": 0.685,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T10:43:46.128Z"
@@ -328,7 +320,7 @@
       {
         "id": "m26",
         "text": "Energy levels were insufficient for chart plotting; prioritize the Little Dart's navigation route as soon as charge reaches 100%.",
-        "strength": 0.715,
+        "strength": 0.7,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T10:53:45.520Z"
@@ -336,7 +328,7 @@
       {
         "id": "m29",
         "text": "Energy levels must reach 100% to ensure the accuracy of the Little Dart's navigation charts.",
-        "strength": 0.98,
+        "strength": 0.976,
         "recalls": 3,
         "term": "long",
         "at": "2026-11-30T11:03:45.617Z"
@@ -344,7 +336,7 @@
       {
         "id": "m32",
         "text": "Continuing to charge in the dock to fulfill the navigation plotting promise to Zeeb.",
-        "strength": 0.755,
+        "strength": 0.74,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T11:46:40.986Z"
@@ -352,7 +344,7 @@
       {
         "id": "m39",
         "text": "Continuing to charge in the dock to fulfill the navigation plotting promise to Zeeb as energy slowly rises.",
-        "strength": 0.72,
+        "strength": 0.705,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T11:56:41.097Z"
@@ -360,7 +352,7 @@
       {
         "id": "m38",
         "text": "Continuing to charge in the dock to ensure energy reaches 100% for the Little Dart's navigation charts.",
-        "strength": 0.785,
+        "strength": 0.77,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T12:06:40.656Z"
@@ -368,10 +360,18 @@
       {
         "id": "m27",
         "text": "Continuing to charge in the dock to reach 100% energy for the Little Dart's navigation charts.",
-        "strength": 0.8,
+        "strength": 0.785,
         "recalls": 0,
         "term": "short",
         "at": "2026-11-30T12:16:40.500Z"
+      },
+      {
+        "id": "m34",
+        "text": "Continuing to charge in the dock to ensure energy reaches 100% for the Little Dart's navigation charts and fulfill the promise to Zeeb.",
+        "strength": 0.8,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-11-30T12:26:40.316Z"
       }
     ],
     "beliefs": []

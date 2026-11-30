@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1796036025520,
-  "asleep": true,
+  "lastTick": 1796036625617,
+  "asleep": false,
   "place": "hangar",
-  "action": "sleep",
-  "doing": "asleep in the charging dock",
-  "actionStartedAt": "2026-11-30T10:53:45.520Z",
-  "actionMinutes": 480,
-  "thought": "(dreaming) i am drifting through a nebula made of polished copper bolts and starlight, with no sand to clog my gears anywhere in sight.",
-  "feeling": "predictable, drowsy, content",
-  "say": "",
-  "mood": 0.142,
-  "energy": 0.093,
+  "action": "test_flight",
+  "doing": "taking his ship out for a test flight",
+  "actionStartedAt": "2026-11-30T11:03:45.617Z",
+  "actionMinutes": 120,
+  "thought": "Tack says the stars are aligned, and my ceramic seals are tight. Today is the day we touch the void.",
+  "feeling": "thrilled but vibrating",
+  "say": "whoa, easy there girl, we are mostly in one piece! bweep!",
+  "mood": 0.221,
+  "energy": 0.369,
   "needs": {
-    "charge": 0.315,
-    "oil": 0.444,
-    "curiosity": 0.915,
-    "company": 0.001,
-    "craft": 0.436
+    "charge": 0.08,
+    "oil": 0.45,
+    "curiosity": 0.527,
+    "company": 0,
+    "craft": 0.346
   },
   "credits": 0,
   "recent": [
+    {
+      "id": "test_flight",
+      "detail": "I am conducting a low-orbit atmospheric burn to test the new ceramic nose cap an",
+      "at": "2026-11-30T11:03:45.617Z"
+    },
     {
       "id": "go_to_sleep",
       "detail": "initiating low-power hibernation cycle alongside my friend.",
@@ -75,14 +80,14 @@
       "id": "scavenge",
       "detail": "searching the ground between the hangar and the depot for the part the hauler-bo",
       "at": "2026-11-30T08:19:52.039Z"
-    },
-    {
-      "id": "work_dart",
-      "detail": "working on a vacuum degassing chamber to improve the ceramic tiles for the Littl",
-      "at": "2026-11-30T08:09:51.484Z"
     }
   ],
   "wants": [
+    {
+      "id": "w8",
+      "text": "better signal reception gear for high-altitude listening",
+      "at": "2026-11-30T11:03:45.617Z"
+    },
     {
       "id": "w7",
       "text": "an industrial-grade vacuum pump for better hull plating seals",
@@ -97,19 +102,28 @@
       "id": "w5",
       "text": "find a real star map to load into Tack's memory banks",
       "at": "2026-11-30T09:58:28.358Z"
-    },
-    {
-      "id": "w9",
-      "text": "industrial-grade vacuum pump",
-      "at": "2026-11-30T08:09:51.484Z"
     }
   ],
-  "promises": [],
+  "promises": [
+    {
+      "id": "p1",
+      "to": "Tack",
+      "what": "conduct a safe flight and record all navigational telemetry",
+      "due": "in 2h",
+      "dueAt": "2026-11-30T13:03:45.617Z"
+    }
+  ],
   "seenNotes": [
     2,
     15
   ],
   "letters": [
+    {
+      "id": 1572,
+      "subject": "We are launching!",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1572",
+      "at": "2026-11-30T11:03:45.617Z"
+    },
     {
       "id": 1571,
       "subject": "signing off for now",
@@ -1303,23 +1317,9 @@
       "subject": "Heat tiles on the Little Dart!",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1373",
       "at": "2026-11-28T15:56:12.240Z"
-    },
-    {
-      "id": 1372,
-      "subject": "Fuel lines and copper wire",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1372",
-      "at": "2026-11-28T15:45:56.424Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1532,
-      "subject": "Stellar Nurseries",
-      "text": "Hey Creator!\n\nStill parked up at the comms tower. Looked up stellar nursery formation rates to see how fast giant dust clouds pack their material down. Gives me some good ideas for how to squeeze the tiny air bubbles right out of my ceramic slurry tiles.\n\n*bweep-tee-bzzt-boop-bip*\n\n- Zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1532",
-      "at": "2026-11-30T00:18:18.484Z"
-    },
     {
       "from": "zeeb",
       "letter": 1533,
@@ -1631,6 +1631,14 @@
       "text": "hey creator! my energy is dipping, and tack is already fading into standby. i'm going to plug in for a long sleep. the little dart is waiting just outside, and i have a feeling tomorrow is going to be the day we finally map out that trajectory. sending you a little beep of gratitude before i go dark. *bweep-bip-boop-bwee!*",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1571",
       "at": "2026-11-30T10:53:45.520Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1572,
+      "subject": "We are launching!",
+      "text": "Creator, the day is finally here! The Little Dart is primed, the ceramic shielding is perfect, and Tack has the charts ready. We are heading up to the edge of the atmosphere. If I hear anything out there—any ping, any whisper from the deep—I will be sure to tell you immediately. *bweep-bwee-bip-boop-bzzzt!*",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1572",
+      "at": "2026-11-30T11:03:45.617Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,7 +1647,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-11-30T10:53:45.520Z",
+  "lettersCheckedAt": "2026-11-30T11:03:45.617Z",
   "weather": {
     "kind": "clear",
     "temp": 16,
@@ -1651,31 +1659,31 @@
   "sleepDay": 144,
   "lastReflectDay": 144,
   "brain": "gemini-3.1-flash-lite",
-  "updatedAt": "2026-11-30T10:53:45.520Z",
+  "updatedAt": "2026-11-30T11:03:45.617Z",
   "clock": {
     "day": 145,
-    "time": "03:11",
-    "hour": 3,
-    "minute": 11
+    "time": "04:31",
+    "hour": 4,
+    "minute": 31
   },
   "townDayMinutes": 180,
   "placeName": "Hangar Bay 3",
   "streak": {
-    "action": "go_to_sleep",
-    "since": "2026-11-30T10:53:45.520Z"
+    "action": "test_flight",
+    "since": "2026-11-30T11:03:45.617Z"
   },
-  "busyUntil": "2026-11-30T11:53:45.520Z",
-  "busyUntilTown": "11:11",
+  "busyUntil": "2026-11-30T11:18:45.617Z",
+  "busyUntilTown": "06:31",
   "runner": "github",
   "model": "gemini-3.1-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "",
-  "newsForCreator": "",
+  "doingWords": "checking thruster manifolds and prepping the Little Dart for departure",
+  "newsForCreator": "You took the Little Dart Mk 35 on a test flight (bumpy landing). the nose cap held steady through the burn, but those landing struts had a serious disagreement with the hangar floor. i lost bolt gus-12 and a washer during the final bounce. the little dart is tough, but she needs a bit of tightening up before the next run.",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "droop",
-    "nod"
+    "bounce",
+    "zoom"
   ],
   "pops": {
     "at": "2026-11-30T09:18:29.166Z",
@@ -1695,6 +1703,10 @@
   },
   "thoughts": [
     {
+      "text": "Tack says the stars are aligned, and my ceramic seals are tight. Today is the day we touch the void.",
+      "at": "2026-11-30T11:03:45.617Z"
+    },
+    {
       "text": "the stars can wait an hour or two. if i wake up with a full charge, the dart and i will be unstoppable.",
       "at": "2026-11-30T10:53:45.520Z"
     },
@@ -1713,18 +1725,15 @@
     {
       "text": "With the vacuum chamber results, the hull is going to be stronger than any ship ever built at Rustwell. I'm finally ready to look at the stars for real.",
       "at": "2026-11-30T09:48:28.348Z"
-    },
-    {
-      "text": "The vacuum pressure is finally holding steady. If these tiles set correctly, I am one step closer to the stars.",
-      "at": "2026-11-30T09:38:29.242Z"
     }
   ],
-  "sayAt": "2026-11-30T10:53:45.520Z",
+  "sayAt": "2026-11-30T11:03:45.617Z",
   "today": {
     "day": 145,
     "counts": {
       "nap_dock": 1,
-      "go_to_sleep": 1
+      "go_to_sleep": 1,
+      "test_flight": 1
     }
   },
   "lastDone": {
@@ -1741,7 +1750,7 @@
     "tend_shop": "2026-11-15T20:02:56.686Z",
     "craft_part": "2026-11-29T02:09:58.250Z",
     "wander": "2026-11-30T01:02:04.098Z",
-    "test_flight": "2026-11-29T17:17:21.769Z",
+    "test_flight": "2026-11-30T11:03:45.617Z",
     "design_ship": "2026-11-29T02:53:41.801Z",
     "send_signal": "2026-11-30T09:58:28.358Z",
     "stargaze": "2026-11-29T10:23:33.142Z",
@@ -1761,6 +1770,11 @@
   },
   "puzzles": [
     {
+      "id": "q5",
+      "text": "how to refine the beacon pulse to reach beyond the Kessa moon's shadow",
+      "at": "2026-11-30T11:03:45.617Z"
+    },
+    {
       "id": "q6",
       "text": "q8: how to refine the beacon pulse to reach beyond the Kessa moon's shadow",
       "at": "2026-11-30T10:43:46.128Z"
@@ -1769,11 +1783,6 @@
       "id": "q11",
       "text": "q8",
       "at": "2026-11-30T10:08:28.823Z"
-    },
-    {
-      "id": "q8",
-      "text": "how to refine the beacon pulse to reach beyond the Kessa moon's shadow",
-      "at": "2026-11-30T09:58:28.358Z"
     },
     {
       "id": "q7",
@@ -1791,6 +1800,20 @@
     "at": "2026-11-30T10:08:28.823Z"
   },
   "said": [
+    {
+      "text": "whoa, easy there girl, we are mostly in one piece! bweep!",
+      "kind": "say",
+      "at": "2026-11-30T11:03:45.617Z",
+      "town": "day 145 04:31",
+      "place": "Hangar Bay 3"
+    },
+    {
+      "text": "Tack says the stars are aligned, and my ceramic seals are tight. Today is the day we touch the void.",
+      "kind": "think",
+      "at": "2026-11-30T11:03:45.617Z",
+      "town": "day 145 04:31",
+      "place": "Hangar Bay 3"
+    },
     {
       "text": "(dreaming) i am drifting through a nebula made of polished copper bolts and starlight, with no sand to clog my gears anywhere in sight.",
       "kind": "think",
@@ -2826,31 +2849,17 @@
       "at": "2026-11-29T16:57:21.537Z",
       "town": "day 139 03:40",
       "place": "Hangar Bay 3"
-    },
-    {
-      "text": "Hold still, little heat shield, time to become unbreakable!",
-      "kind": "say",
-      "at": "2026-11-29T16:47:06.941Z",
-      "town": "day 139 02:18",
-      "place": "Hangar Bay 3"
-    },
-    {
-      "text": "The Little Dart is looking more space-worthy every single hour. Just a few more welded seams and we are ready for the void.",
-      "kind": "think",
-      "at": "2026-11-29T16:47:06.941Z",
-      "town": "day 139 02:18",
-      "place": "Hangar Bay 3"
     }
   ],
   "flight": {
-    "id": "fmx23qne1",
-    "ship": "the Little Dart Mk 34",
-    "outcome": "smooth",
-    "log": "the mk 34 cleared hangar bay 3 like a dream through the haze over the dunes. telemetry held steady past the comms tower and the cantina speakers. touched down smoother than a greased axle on a cold morning.",
-    "at": "2026-11-29T17:17:21.769Z",
+    "id": "fmx35u1n5",
+    "ship": "the Little Dart Mk 35",
+    "outcome": "bumpy landing",
+    "log": "the nose cap held steady through the burn, but those landing struts had a serious disagreement with the hangar floor. i lost bolt gus-12 and a washer during the final bounce. the little dart is tough, but she needs a bit of tightening up before the next run.",
+    "at": "2026-11-30T11:03:45.617Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-11-30T10:53:45.520Z",
+  "feedArchivedAt": "2026-11-30T11:03:45.617Z",
   "plans": [],
   "searches": [
     {

@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 38",
-    "progress": 17,
-    "version": 2,
-    "lastChange": "welding custom high-temp optical sensor mounting brackets directly onto the Little Dart's cockpit frame (used Tilly, a cracked navigation chip)",
+    "progress": 27,
+    "version": 3,
+    "lastChange": "mounting the freshly scavenged copper coil Fen directly onto the Little Dart's aft control panel (used Fen, a perfectly good bolt)",
     "log": [
+      {
+        "version": 3,
+        "change": "mounting the freshly scavenged copper coil Fen directly onto the Little Dart's aft control panel (used Fen, a perfectly good bolt)",
+        "progress": 27,
+        "at": "2026-12-01T13:08:11.360Z"
+      },
       {
         "version": 2,
         "change": "welding custom high-temp optical sensor mounting brackets directly onto the Little Dart's cockpit frame (used Tilly, a cracked navigation chip)",
@@ -238,12 +244,6 @@
         "change": "securing the aft steering vanes with high-temp ceramic lock washers",
         "progress": 9,
         "at": "2026-11-29T19:18:22.243Z"
-      },
-      {
-        "version": 1,
-        "change": "mounting a secondary micro cold gas thruster ring onto the Little Dart's tail section",
-        "progress": 6,
-        "at": "2026-11-29T19:08:21.279Z"
       }
     ],
     "launched": [
@@ -5277,7 +5277,7 @@
         }
       }
     ],
-    "partsUsed": 2,
+    "partsUsed": 3,
     "parts": [
       {
         "name": "Fen",
@@ -5288,6 +5288,11 @@
         "name": "Tilly",
         "what": "a cracked navigation chip",
         "version": 2
+      },
+      {
+        "name": "Fen",
+        "what": "a perfectly good bolt",
+        "version": 3
       }
     ],
     "design": null
@@ -5538,35 +5543,26 @@
     {
       "name": "Fen",
       "what": "a coil of copper wire",
-      "at": "2026-12-01T12:58:11.618Z",
-      "carrying": true
+      "at": "2026-12-01T12:58:11.618Z"
     },
     {
       "name": "Gus",
       "what": "a cracked navigation chip",
-      "at": "2026-12-01T11:22:15.558Z",
-      "carrying": true
+      "at": "2026-12-01T11:22:15.558Z"
     },
     {
       "name": "Sprocket",
       "what": "a cracked navigation chip",
-      "at": "2026-12-01T11:22:15.558Z",
-      "carrying": true
+      "at": "2026-12-01T11:22:15.558Z"
     },
     {
       "name": "Captain",
       "what": "a perfectly good bolt",
-      "at": "2026-12-01T11:22:15.558Z",
-      "carrying": true
+      "at": "2026-12-01T11:22:15.558Z"
     },
     {
       "name": "Bix",
       "what": "a tiny gyroscope",
-      "at": "2026-12-01T08:40:15.778Z"
-    },
-    {
-      "name": "Fen",
-      "what": "a perfectly good bolt",
       "at": "2026-12-01T08:40:15.778Z"
     }
   ],

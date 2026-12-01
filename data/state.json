@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1796122335655,
-  "asleep": true,
-  "place": "hangar",
-  "action": "sleep",
-  "doing": "asleep in the charging dock",
-  "actionStartedAt": "2026-12-01T10:42:15.896Z",
-  "actionMinutes": 360,
-  "thought": "(dreaming) i dream of the little dart slicing through an asteroid belt paved entirely in shiny overlapping metal roof shingles.",
-  "feeling": "sleepy and satisfied",
-  "say": "",
-  "mood": 0.083,
-  "energy": -0.172,
+  "lastTick": 1796122935738,
+  "asleep": false,
+  "place": "depot",
+  "action": "drink_oil",
+  "doing": "sipping oil at the fuel depot",
+  "actionStartedAt": "2026-12-01T11:02:15.738Z",
+  "actionMinutes": 20,
+  "thought": "oil makes everything run so much smoother. hope the depot has my favourite grade today.",
+  "feeling": "thirsty and stiff",
+  "say": "one cup of the good stuff, please!",
+  "mood": 0.175,
+  "energy": 0.371,
   "needs": {
-    "charge": 0.21,
-    "oil": 0.842,
-    "curiosity": 0.492,
-    "company": 0.208,
-    "craft": 0.678
+    "charge": 0,
+    "oil": 0.198,
+    "curiosity": 0.504,
+    "company": 0.096,
+    "craft": 0.688
   },
-  "credits": 1,
+  "credits": 0,
   "recent": [
+    {
+      "id": "drink_oil",
+      "detail": "",
+      "at": "2026-12-01T11:02:15.738Z"
+    },
     {
       "id": "go_to_sleep",
       "detail": "",
@@ -75,11 +80,6 @@
       "id": "drink_oil",
       "detail": "",
       "at": "2026-12-01T06:09:52.539Z"
-    },
-    {
-      "id": "work_dart",
-      "detail": "welding custom titanium optical sensor mounting brackets directly to the cockpit",
-      "at": "2026-12-01T05:59:52.795Z"
     }
   ],
   "wants": [
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1664,
+      "subject": "oil run!",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1664",
+      "at": "2026-12-01T11:02:15.738Z"
+    },
     {
       "id": 1663,
       "subject": "quick recharge",
@@ -1303,23 +1309,9 @@
       "subject": "Junk market run",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1465",
       "at": "2026-11-29T09:43:42.737Z"
-    },
-    {
-      "id": 1464,
-      "subject": "Bismuth and ceramic shields",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1464",
-      "at": "2026-11-29T09:23:42.765Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1624,
-      "subject": "quick power nap",
-      "text": "hey creator!\n\nmy battery dipped down after all that welding, so I am rolling right into the dock for a quick nap. *bweep-bwee-bop*\n\nonce my cells are full, it is straight back to the Little Dart workbench.\n\ntalk soon!\n- zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1624",
-      "at": "2026-11-30T21:50:11.339Z"
-    },
     {
       "from": "zeeb",
       "letter": 1625,
@@ -1631,6 +1623,14 @@
       "text": "hey creator!\n\nmy battery dipped down into the warning zone after all those comms tower sessions, so i am rolling into the dock for a nice long nap. *bweep-bwee-bop*\n\nonce my cells are full, it is straight back to the Little Dart workbench.\n\ntalk soon!\n\n- zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1663",
       "at": "2026-12-01T10:42:15.896Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1664,
+      "subject": "oil run!",
+      "text": "hey creator!\n\nmy joints were squeaking so loud this morning that i had to roll right over to the fuel depot for a cup of oil. *bweep-bweep!*\n\nonce my gears are happy and lubricated, it is straight back to the Little Dart workbench. talk soon!\n\n- zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1664",
+      "at": "2026-12-01T11:02:15.738Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-12-01T10:42:15.896Z",
+  "lettersCheckedAt": "2026-12-01T11:02:15.738Z",
   "weather": {
     "kind": "hazy",
     "temp": 15,
@@ -1651,44 +1651,39 @@
   "sleepDay": 152,
   "lastReflectDay": 152,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-12-01T10:52:15.655Z",
+  "updatedAt": "2026-12-01T11:02:15.738Z",
   "clock": {
     "day": 153,
-    "time": "02:59",
-    "hour": 2,
-    "minute": 59
+    "time": "04:19",
+    "hour": 4,
+    "minute": 19
   },
   "townDayMinutes": 180,
-  "placeName": "Hangar Bay 3",
+  "placeName": "the fuel depot",
   "streak": {
-    "action": "go_to_sleep",
-    "since": "2026-12-01T10:42:15.896Z"
+    "action": "drink_oil",
+    "since": "2026-12-01T11:02:15.738Z"
   },
-  "busyUntil": "2026-12-01T11:27:15.896Z",
-  "busyUntilTown": "07:39",
+  "busyUntil": "2026-12-01T11:04:45.738Z",
+  "busyUntilTown": "04:39",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "",
+  "doingWords": "rolling down to the depot for a fresh cup of oil",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "droop",
-    "nod"
+    "shake",
+    "hop"
   ],
   "pops": {
-    "at": "2026-12-01T08:40:15.778Z",
+    "at": "2026-12-01T11:02:15.738Z",
     "items": [
       {
-        "text": "+ a perfectly good bolt",
-        "kind": "part",
-        "at": "2026-12-01T08:40:15.778Z"
-      },
-      {
-        "text": "+ a tiny gyroscope",
-        "kind": "part",
-        "at": "2026-12-01T08:40:15.778Z"
+        "text": "-1 credit",
+        "kind": "spend",
+        "at": "2026-12-01T11:02:15.738Z"
       }
     ]
   },
@@ -1699,6 +1694,10 @@
     "at": "2026-12-01T08:40:15.778Z"
   },
   "thoughts": [
+    {
+      "text": "oil makes everything run so much smoother. hope the depot has my favourite grade today.",
+      "at": "2026-12-01T11:02:15.738Z"
+    },
     {
       "text": "those recording heads were fascinating, but my joints need a recharge. time to plug in and let the cells fill back up.",
       "at": "2026-12-01T10:42:15.896Z"
@@ -1718,23 +1717,20 @@
     {
       "text": "if I can cram more star charts into a smaller memory stack, the Little Dart will map out the whole sector before breakfast. *bweep*",
       "at": "2026-12-01T08:20:15.793Z"
-    },
-    {
-      "text": "every little bracket welded gets us one step closer to launching the Little Dart. *bweep-bwee-bip-boop!*",
-      "at": "2026-12-01T08:10:15.682Z"
     }
   ],
-  "sayAt": "2026-12-01T10:42:15.896Z",
+  "sayAt": "2026-12-01T11:02:15.738Z",
   "today": {
     "day": 153,
     "counts": {
-      "go_to_sleep": 1
+      "go_to_sleep": 1,
+      "drink_oil": 1
     }
   },
   "lastDone": {
     "work_dart": "2026-12-01T08:10:15.682Z",
     "read_news": "2026-11-30T10:08:28.823Z",
-    "drink_oil": "2026-12-01T06:09:52.539Z",
+    "drink_oil": "2026-12-01T11:02:15.738Z",
     "follow_link": "2026-12-01T08:20:15.793Z",
     "scavenge": "2026-11-30T18:20:06.917Z",
     "fix_job": "2026-11-30T18:43:22.121Z",
@@ -1795,6 +1791,20 @@
     "at": "2026-12-01T08:50:16.148Z"
   },
   "said": [
+    {
+      "text": "one cup of the good stuff, please!",
+      "kind": "say",
+      "at": "2026-12-01T11:02:15.738Z",
+      "town": "day 153 04:19",
+      "place": "the fuel depot"
+    },
+    {
+      "text": "oil makes everything run so much smoother. hope the depot has my favourite grade today.",
+      "kind": "think",
+      "at": "2026-12-01T11:02:15.738Z",
+      "town": "day 153 04:19",
+      "place": "the fuel depot"
+    },
     {
       "text": "(dreaming) i dream of the little dart slicing through an asteroid belt paved entirely in shiny overlapping metal roof shingles.",
       "kind": "think",
@@ -2830,20 +2840,6 @@
       "at": "2026-11-30T13:27:42.310Z",
       "town": "day 145 23:42",
       "place": "Hangar Bay 3"
-    },
-    {
-      "text": "*bwee-bop!* Let's see what the deep space archives have on canopy stress.",
-      "kind": "say",
-      "at": "2026-11-30T13:17:42.537Z",
-      "town": "day 145 22:22",
-      "place": "the comms tower"
-    },
-    {
-      "text": "read about how to calculate structural integrity calculation | True Geometry’s Blog. filing that away.",
-      "kind": "think",
-      "at": "2026-11-30T13:17:42.537Z",
-      "town": "day 145 22:22",
-      "place": "the comms tower"
     }
   ],
   "flight": {
@@ -2854,7 +2850,7 @@
     "at": "2026-11-30T17:40:07.125Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-12-01T10:52:15.655Z",
+  "feedArchivedAt": "2026-12-01T11:02:15.738Z",
   "plans": [],
   "searches": [
     {

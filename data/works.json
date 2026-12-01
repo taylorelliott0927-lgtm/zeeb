@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "Little Dart Mk 37",
-    "progress": 44,
-    "version": 5,
-    "lastChange": "welding custom high-temp ceramic heat shield plates onto the Little Dart's aft thruster exhaust bell using Dibs, a dented fuel cell (used Gus, half a thruster nozzle)",
+    "progress": 51,
+    "version": 6,
+    "lastChange": "welding custom high-temp ceramic heat shield plates onto the Little Dart's aft thruster exhaust bell using Bix, a perfectly good bolt (used Gus, half a thruster nozzle) (used Rusty Jr, a tiny gyroscope)",
     "log": [
+      {
+        "version": 6,
+        "change": "welding custom high-temp ceramic heat shield plates onto the Little Dart's aft thruster exhaust bell using Bix, a perfectly good bolt (used Gus, half a thruster nozzle) (used Rusty Jr, a tiny gyroscope)",
+        "progress": 51,
+        "at": "2026-12-01T00:05:38.430Z"
+      },
       {
         "version": 5,
         "change": "welding custom high-temp ceramic heat shield plates onto the Little Dart's aft thruster exhaust bell using Dibs, a dented fuel cell (used Gus, half a thruster nozzle)",
@@ -238,12 +244,6 @@
         "change": "welded a custom tapered high-temp ceramic nose cap onto the Little Dart's forward tip and smoothed the joints with a laser pass (used Captain, a cracked navigation chip)",
         "progress": 43,
         "at": "2026-11-29T12:57:07.100Z"
-      },
-      {
-        "version": 3,
-        "change": "welded three more high-temp ceramic lock washers onto the Little Dart's aft section and fused them with a quick laser burst (used Tok, a mystery box that hums)",
-        "progress": 33,
-        "at": "2026-11-29T12:47:06.933Z"
       }
     ],
     "launched": [
@@ -4901,7 +4901,7 @@
         ]
       }
     ],
-    "partsUsed": 6,
+    "partsUsed": 7,
     "parts": [
       {
         "name": "Fen",
@@ -4928,6 +4928,11 @@
         "name": "Gus",
         "what": "half a thruster nozzle",
         "version": 5
+      },
+      {
+        "name": "Rusty Jr",
+        "what": "a tiny gyroscope",
+        "version": 6
       }
     ],
     "design": {
@@ -5521,11 +5526,6 @@
       "name": "Tilly",
       "what": "a strip of hull plating",
       "at": "2026-11-30T12:06:40.656Z"
-    },
-    {
-      "name": "Rusty Jr",
-      "what": "a tiny gyroscope",
-      "at": "2026-11-30T11:46:40.986Z"
     }
   ],
   "reads": [

@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 38",
-    "progress": 27,
-    "version": 3,
-    "lastChange": "mounting the freshly scavenged copper coil Fen directly onto the Little Dart's aft control panel (used Fen, a perfectly good bolt)",
+    "progress": 36,
+    "version": 4,
+    "lastChange": "installing the tiny gyroscope Bix into the Little Dart's guidance cluster (used Bix) (used Bix, a tiny gyroscope)",
     "log": [
+      {
+        "version": 4,
+        "change": "installing the tiny gyroscope Bix into the Little Dart's guidance cluster (used Bix) (used Bix, a tiny gyroscope)",
+        "progress": 36,
+        "at": "2026-12-01T16:00:38.246Z"
+      },
       {
         "version": 3,
         "change": "mounting the freshly scavenged copper coil Fen directly onto the Little Dart's aft control panel (used Fen, a perfectly good bolt)",
@@ -238,12 +244,6 @@
         "change": "mounting carbon-infused ceramic heat tiles along the forward dorsal seam",
         "progress": 13,
         "at": "2026-11-29T19:55:11.261Z"
-      },
-      {
-        "version": 2,
-        "change": "securing the aft steering vanes with high-temp ceramic lock washers",
-        "progress": 9,
-        "at": "2026-11-29T19:18:22.243Z"
       }
     ],
     "launched": [
@@ -5277,7 +5277,7 @@
         }
       }
     ],
-    "partsUsed": 3,
+    "partsUsed": 4,
     "parts": [
       {
         "name": "Fen",
@@ -5293,6 +5293,11 @@
         "name": "Fen",
         "what": "a perfectly good bolt",
         "version": 3
+      },
+      {
+        "name": "Bix",
+        "what": "a tiny gyroscope",
+        "version": 4
       }
     ],
     "design": null
@@ -5559,11 +5564,6 @@
       "name": "Captain",
       "what": "a perfectly good bolt",
       "at": "2026-12-01T11:22:15.558Z"
-    },
-    {
-      "name": "Bix",
-      "what": "a tiny gyroscope",
-      "at": "2026-12-01T08:40:15.778Z"
     }
   ],
   "reads": [

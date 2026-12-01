@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "Little Dart Mk 37",
-    "progress": 58,
-    "version": 7,
-    "lastChange": "welding high-temp ceramic heat shield tiles onto the Little Dart's aft exhaust bell using Bix, a perfectly good bolt (used Pim, a strip of hull plating) (used Tilly, a strip of hull plating)",
+    "progress": 64,
+    "version": 8,
+    "lastChange": "welding custom high-temp ceramic heat shield tiles onto the Little Dart's aft exhaust bell using Bix, a perfectly good bolt (used Pim, a strip of hull plating) (used Nim, half a thruster nozzle)",
     "log": [
+      {
+        "version": 8,
+        "change": "welding custom high-temp ceramic heat shield tiles onto the Little Dart's aft exhaust bell using Bix, a perfectly good bolt (used Pim, a strip of hull plating) (used Nim, half a thruster nozzle)",
+        "progress": 64,
+        "at": "2026-12-01T00:25:38.924Z"
+      },
       {
         "version": 7,
         "change": "welding high-temp ceramic heat shield tiles onto the Little Dart's aft exhaust bell using Bix, a perfectly good bolt (used Pim, a strip of hull plating) (used Tilly, a strip of hull plating)",
@@ -238,12 +244,6 @@
         "change": "welding the final high-temp ceramic lock washers onto the mid-section, ensuring a seamless fit with the heat-shielding tiles (used Otto, a little landing strut)",
         "progress": 59,
         "at": "2026-11-29T13:59:03.628Z"
-      },
-      {
-        "version": 5,
-        "change": "welding custom high-temp ceramic lock washers over the latest batch of ceramic tiles on the Little Dart's belly to ensure a perfectly smooth, warp-resistant surface. (used Tilly, a tiny gyroscope)",
-        "progress": 53,
-        "at": "2026-11-29T13:49:03.502Z"
       }
     ],
     "launched": [
@@ -4901,7 +4901,7 @@
         ]
       }
     ],
-    "partsUsed": 8,
+    "partsUsed": 9,
     "parts": [
       {
         "name": "Fen",
@@ -4938,6 +4938,11 @@
         "name": "Tilly",
         "what": "a strip of hull plating",
         "version": 7
+      },
+      {
+        "name": "Nim",
+        "what": "half a thruster nozzle",
+        "version": 8
       }
     ],
     "design": {
@@ -5521,11 +5526,6 @@
       "name": "Bix",
       "what": "a strip of hull plating",
       "at": "2026-11-30T18:10:07.260Z"
-    },
-    {
-      "name": "Nim",
-      "what": "half a thruster nozzle",
-      "at": "2026-11-30T12:06:40.656Z"
     }
   ],
   "reads": [

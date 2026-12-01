@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "Little Dart Mk 37",
-    "progress": 89,
-    "version": 11,
-    "lastChange": "welding final high-temp ceramic heat shield tiles onto the Little Dart's aft exhaust bell (used Bix, a perfectly good bolt)",
+    "progress": 95,
+    "version": 12,
+    "lastChange": "installing custom lightweight optical sensor mounting brackets around the cockpit frame (used Dibs, a dented fuel cell)",
     "log": [
+      {
+        "version": 12,
+        "change": "installing custom lightweight optical sensor mounting brackets around the cockpit frame (used Dibs, a dented fuel cell)",
+        "progress": 95,
+        "at": "2026-12-01T05:49:53.361Z"
+      },
       {
         "version": 11,
         "change": "welding final high-temp ceramic heat shield tiles onto the Little Dart's aft exhaust bell (used Bix, a perfectly good bolt)",
@@ -238,12 +244,6 @@
         "change": "adding carbon nanotube reinforced strips along the forward hull edges with the vacuum-sintered welder (used Sprocket, a bent stabiliser fin)",
         "progress": 94,
         "at": "2026-11-29T16:47:06.941Z"
-      },
-      {
-        "version": 9,
-        "change": "smoothing the aft thermal panels with reinforced ceramic paste and vacuum-sintering the edges (used Wren, a tiny gyroscope)",
-        "progress": 85,
-        "at": "2026-11-29T15:56:44.616Z"
       }
     ],
     "launched": [
@@ -4901,7 +4901,7 @@
         ]
       }
     ],
-    "partsUsed": 12,
+    "partsUsed": 13,
     "parts": [
       {
         "name": "Fen",
@@ -4958,6 +4958,11 @@
         "name": "Bix",
         "what": "a perfectly good bolt",
         "version": 11
+      },
+      {
+        "name": "Dibs",
+        "what": "a dented fuel cell",
+        "version": 12
       }
     ],
     "design": {
@@ -5521,11 +5526,6 @@
       "name": "Pim",
       "what": "a strip of hull plating",
       "at": "2026-11-30T18:43:22.121Z"
-    },
-    {
-      "name": "Dibs",
-      "what": "a dented fuel cell",
-      "at": "2026-11-30T18:10:07.260Z"
     }
   ],
   "reads": [

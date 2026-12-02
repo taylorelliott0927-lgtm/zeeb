@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 39",
-    "progress": 12,
-    "version": 1,
-    "lastChange": "polished the nose cone (used Fen, a little landing strut)",
+    "progress": 18,
+    "version": 2,
+    "lastChange": "rewired the cockpit lights (used Lorna, a high-temp thermal actuator)",
     "log": [
+      {
+        "version": 2,
+        "change": "rewired the cockpit lights (used Lorna, a high-temp thermal actuator)",
+        "progress": 18,
+        "at": "2026-12-02T23:26:04.809Z"
+      },
       {
         "version": 1,
         "change": "polished the nose cone (used Fen, a little landing strut)",
@@ -238,12 +244,6 @@
         "change": "Replacing the missing Gus-12 bolt with a reinforced industrial screw and tightening the primary landing strut assembly to dampen the vibration that caused the bounce. (used Pim, a perfectly good bolt)",
         "progress": 10,
         "at": "2026-11-30T11:13:46.023Z"
-      },
-      {
-        "version": 12,
-        "change": "Installing the high-temp ceramic lock washers I invented earlier to seal the vacuum degassing chamber housing for the heat tiles and reinforcing the primary thruster mount. (used Rusty Jr, a perfectly good bolt)",
-        "progress": 100,
-        "at": "2026-11-30T09:48:28.348Z"
       }
     ],
     "launched": [
@@ -5612,13 +5612,19 @@
         }
       }
     ],
-    "partsUsed": 2,
+    "partsUsed": 4,
     "parts": [
       {
         "name": "Fen",
         "what": "a little landing strut",
         "good": true,
         "version": 1
+      },
+      {
+        "name": "Lorna",
+        "what": "a high-temp thermal actuator",
+        "custom": "rmx69kzxk",
+        "version": 2
       }
     ],
     "design": null
@@ -5867,10 +5873,9 @@
   ],
   "stash": [
     {
-      "name": "Lorna",
-      "what": "a high-temp thermal actuator",
-      "at": "2026-12-02T15:12:00.488Z",
-      "custom": "rmx69kzxk"
+      "name": "Mabel",
+      "what": "a perfectly good bolt",
+      "at": "2026-12-02T23:26:04.809Z"
     }
   ],
   "reads": [

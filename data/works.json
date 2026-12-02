@@ -5843,10 +5843,10 @@
   ],
   "stash": [
     {
-      "name": "Otto",
-      "what": "a silver-plated thermal valve",
-      "at": "2026-12-02T15:01:59.797Z",
-      "custom": "rmx6984fp"
+      "name": "Lorna",
+      "what": "a high-temp thermal actuator",
+      "at": "2026-12-02T15:12:00.488Z",
+      "custom": "rmx69kzxk"
     },
     {
       "name": "Fen",
@@ -5863,11 +5863,6 @@
       "name": "Sprocket",
       "what": "a cracked navigation chip",
       "at": "2026-12-02T06:08:06.102Z"
-    },
-    {
-      "name": "Pim",
-      "what": "a dented fuel cell",
-      "at": "2026-12-02T05:48:05.840Z"
     }
   ],
   "reads": [
@@ -25703,6 +25698,41 @@
   "crafting": {
     "recipes": [
       {
+        "id": "rmx69kzxk",
+        "what": "a high-temp thermal actuator",
+        "how": "i welded the silver-plated thermal valve to the dented fuel cell and wrapped the tiny gyroscope inside for feedback control.",
+        "uses": "regulating heat and thrust vectoring for the little dart",
+        "look": [
+          {
+            "shape": "cylinder",
+            "turn": "up",
+            "w": 0.15,
+            "h": 0.25,
+            "d": 0.15,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "color": "#d4af37",
+            "glow": 0
+          },
+          {
+            "shape": "cone",
+            "turn": "up",
+            "w": 0.1,
+            "h": 0.1,
+            "d": 0.1,
+            "x": 0,
+            "y": 0.25,
+            "z": 0,
+            "color": "#ff4500",
+            "glow": 0.5
+          }
+        ],
+        "firstMade": "2026-12-02T15:12:00.488Z",
+        "day": 162,
+        "made": 1
+      },
+      {
         "id": "rmx6984fp",
         "what": "a silver-plated thermal valve",
         "how": "i hammered the strip of hull plating flat, etched tiny micro-channels, and silver-coated it using hydrogen peroxide catalyst notes for high heat tolerance.",
@@ -25902,6 +25932,11 @@
       }
     ],
     "attempts": [
+      {
+        "what": "a high-temp thermal actuator",
+        "result": "worked",
+        "at": "2026-12-02T15:12:00.488Z"
+      },
       {
         "what": "a silver-plated thermal valve",
         "result": "worked",

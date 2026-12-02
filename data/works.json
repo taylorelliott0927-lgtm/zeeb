@@ -1,10 +1,16 @@
 {
   "dart": {
-    "name": "Little Dart Mk 38",
-    "progress": 98,
-    "version": 11,
-    "lastChange": "installing the high-temp thermal actuators into the Little Dart's dual copper exhaust bells (used Sprocket, a cracked navigation chip)",
+    "name": "the Little Dart Mk 39",
+    "progress": 0,
+    "version": 0,
+    "lastChange": "",
     "log": [
+      {
+        "version": 12,
+        "change": "installing custom high-temp ceramic lock washers onto the exhaust manifold assembly (used Gus, a tiny gyroscope)",
+        "progress": 100,
+        "at": "2026-12-02T19:48:36.372Z"
+      },
       {
         "version": 11,
         "change": "installing the high-temp thermal actuators into the Little Dart's dual copper exhaust bells (used Sprocket, a cracked navigation chip)",
@@ -238,12 +244,6 @@
         "change": "Installing the high-temp ceramic lock washers I invented earlier to seal the vacuum degassing chamber housing for the heat tiles. (used Fen, half a thruster nozzle)",
         "progress": 98,
         "at": "2026-11-30T09:38:29.242Z"
-      },
-      {
-        "version": 10,
-        "change": "working on a vacuum degassing chamber to improve the ceramic tiles for the Little Dart. (used Lorna, a cracked navigation chip)",
-        "progress": 83,
-        "at": "2026-11-30T08:09:51.484Z"
       }
     ],
     "launched": [
@@ -5275,334 +5275,346 @@
           "at": "2026-11-30T21:33:52.460Z",
           "day": 148
         }
-      }
-    ],
-    "partsUsed": 12,
-    "parts": [
-      {
-        "name": "Fen",
-        "what": "a little landing strut",
-        "version": 1
       },
       {
-        "name": "Tilly",
-        "what": "a cracked navigation chip",
-        "version": 2
-      },
-      {
-        "name": "Fen",
-        "what": "a perfectly good bolt",
-        "version": 3
-      },
-      {
-        "name": "Bix",
-        "what": "a tiny gyroscope",
-        "version": 4
-      },
-      {
-        "name": "Captain",
-        "what": "a perfectly good bolt",
-        "version": 5
-      },
-      {
-        "name": "Sprocket",
-        "what": "a cracked navigation chip",
-        "version": 6
-      },
-      {
-        "name": "Gus",
-        "what": "a cracked navigation chip",
-        "version": 7
-      },
-      {
-        "name": "Fen",
-        "what": "a coil of copper wire",
-        "version": 8
-      },
-      {
-        "name": "Sprocket",
-        "what": "a mystery box that hums",
-        "version": 9
-      },
-      {
-        "name": "Bix",
-        "what": "a strip of hull plating",
-        "good": true,
-        "version": 10
-      },
-      {
-        "name": "Sprocket",
-        "what": "a cracked navigation chip",
-        "version": 11
-      }
-    ],
-    "design": {
-      "description": "a streamlined needle fuselage with delta wings, polished brass trim, and dual copper exhaust bells ready to burn rubber *bweep*.",
-      "parts": [
-        {
-          "shape": "cylinder",
-          "w": 0.4,
-          "h": 3.2,
-          "d": 0.4,
-          "x": 0,
-          "y": 0.5,
-          "z": 0,
-          "color": "#d48133",
-          "glow": 0,
-          "turn": "forward"
-        },
-        {
-          "shape": "cone",
-          "w": 0.4,
-          "h": 1.12,
-          "d": 0.4,
-          "x": 0,
-          "y": 0.5,
-          "z": 2.16,
-          "color": "#d48133",
-          "glow": 0,
-          "turn": "forward"
-        },
-        {
-          "shape": "ball",
-          "w": 0.24,
-          "h": 0.2,
-          "d": 0.9,
-          "x": 0,
-          "y": 0.68,
-          "z": 0.56,
-          "color": "#40e0d0",
-          "glow": 0.5,
-          "turn": "up"
-        },
-        {
-          "shape": "box",
-          "w": 1.5,
-          "h": 0.07,
-          "d": 1.76,
-          "x": -0.75,
-          "y": 0.42,
-          "z": -0.48,
-          "color": "#c59b27",
-          "glow": 0,
-          "turn": "up",
-          "rot": [
-            0,
-            30,
-            0
-          ]
-        },
-        {
-          "shape": "box",
-          "w": 1.5,
-          "h": 0.07,
-          "d": 1.76,
-          "x": 0.75,
-          "y": 0.42,
-          "z": -0.48,
-          "color": "#c59b27",
-          "glow": 0,
-          "turn": "up",
-          "rot": [
-            0,
-            -30,
-            0
-          ]
-        },
-        {
-          "shape": "cylinder",
-          "w": 0.32,
-          "h": 0.55,
-          "d": 0.32,
-          "x": -0.18,
-          "y": 0.5,
-          "z": -1.77,
-          "color": "#3a3a42",
-          "glow": 0,
-          "turn": "back"
-        },
-        {
-          "shape": "cylinder",
-          "w": 0.22,
-          "h": 0.06,
-          "d": 0.22,
-          "x": -0.18,
-          "y": 0.5,
-          "z": -2.08,
-          "color": "#ff7f50",
-          "glow": 1,
-          "turn": "back"
-        },
-        {
-          "shape": "cylinder",
-          "w": 0.32,
-          "h": 0.55,
-          "d": 0.32,
-          "x": 0.18,
-          "y": 0.5,
-          "z": -1.77,
-          "color": "#3a3a42",
-          "glow": 0,
-          "turn": "back"
-        },
-        {
-          "shape": "cylinder",
-          "w": 0.22,
-          "h": 0.06,
-          "d": 0.22,
-          "x": 0.18,
-          "y": 0.5,
-          "z": -2.08,
-          "color": "#ff7f50",
-          "glow": 1,
-          "turn": "back"
-        },
-        {
-          "shape": "box",
-          "w": 0.06,
-          "h": 0.45,
-          "d": 0.7,
-          "x": -0.14,
-          "y": 0.9,
-          "z": -1.2,
-          "color": "#c59b27",
-          "glow": 0,
-          "turn": "up",
-          "rot": [
-            0,
-            0,
-            -15
-          ]
-        },
-        {
-          "shape": "box",
-          "w": 0.06,
-          "h": 0.45,
-          "d": 0.7,
-          "x": 0.14,
-          "y": 0.9,
-          "z": -1.2,
-          "color": "#c59b27",
-          "glow": 0,
-          "turn": "up",
-          "rot": [
-            0,
-            0,
-            15
-          ]
-        },
-        {
-          "shape": "box",
-          "w": 0.42,
-          "h": 0.07,
-          "d": 2.24,
-          "x": 0,
-          "y": 0.5,
-          "z": 0,
-          "color": "#c59b27",
-          "glow": 0,
-          "turn": "up"
-        },
-        {
-          "shape": "ball",
-          "w": 0.1,
-          "h": 0.1,
-          "d": 0.1,
-          "x": -1.5,
-          "y": 0.45,
-          "z": -0.32,
-          "color": "#ff4a3a",
-          "glow": 1,
-          "turn": "up"
-        },
-        {
-          "shape": "ball",
-          "w": 0.1,
-          "h": 0.1,
-          "d": 0.1,
-          "x": 1.5,
-          "y": 0.45,
-          "z": -0.32,
-          "color": "#4aff7a",
-          "glow": 1,
-          "turn": "up"
-        },
-        {
-          "shape": "cylinder",
-          "w": 0.05,
-          "h": 0.3,
-          "d": 0.05,
-          "x": -0.16,
-          "y": 0.15,
-          "z": 0.8,
-          "color": "#3a3a42",
-          "glow": 0,
-          "turn": "up"
-        },
-        {
-          "shape": "cylinder",
-          "w": 0.16,
-          "h": 0.04,
-          "d": 0.16,
-          "x": -0.16,
-          "y": 0.02,
-          "z": 0.8,
-          "color": "#3a3a42",
-          "glow": 0,
-          "turn": "up"
-        },
-        {
-          "shape": "cylinder",
-          "w": 0.05,
-          "h": 0.3,
-          "d": 0.05,
-          "x": 0.16,
-          "y": 0.15,
-          "z": 0.8,
-          "color": "#3a3a42",
-          "glow": 0,
-          "turn": "up"
-        },
-        {
-          "shape": "cylinder",
-          "w": 0.16,
-          "h": 0.04,
-          "d": 0.16,
-          "x": 0.16,
-          "y": 0.02,
-          "z": 0.8,
-          "color": "#3a3a42",
-          "glow": 0,
-          "turn": "up"
-        },
-        {
-          "shape": "cylinder",
-          "w": 0.05,
-          "h": 0.3,
-          "d": 0.05,
-          "x": 0,
-          "y": 0.15,
-          "z": -0.96,
-          "color": "#3a3a42",
-          "glow": 0,
-          "turn": "up"
-        },
-        {
-          "shape": "cylinder",
-          "w": 0.16,
-          "h": 0.04,
-          "d": 0.16,
-          "x": 0,
-          "y": 0.02,
-          "z": -0.96,
-          "color": "#3a3a42",
-          "glow": 0,
-          "turn": "up"
+        "name": "Little Dart Mk 38",
+        "day": 164,
+        "partsUsed": 13,
+        "parts": [
+          {
+            "name": "Fen",
+            "what": "a little landing strut",
+            "version": 1
+          },
+          {
+            "name": "Tilly",
+            "what": "a cracked navigation chip",
+            "version": 2
+          },
+          {
+            "name": "Fen",
+            "what": "a perfectly good bolt",
+            "version": 3
+          },
+          {
+            "name": "Bix",
+            "what": "a tiny gyroscope",
+            "version": 4
+          },
+          {
+            "name": "Captain",
+            "what": "a perfectly good bolt",
+            "version": 5
+          },
+          {
+            "name": "Sprocket",
+            "what": "a cracked navigation chip",
+            "version": 6
+          },
+          {
+            "name": "Gus",
+            "what": "a cracked navigation chip",
+            "version": 7
+          },
+          {
+            "name": "Fen",
+            "what": "a coil of copper wire",
+            "version": 8
+          },
+          {
+            "name": "Sprocket",
+            "what": "a mystery box that hums",
+            "version": 9
+          },
+          {
+            "name": "Bix",
+            "what": "a strip of hull plating",
+            "good": true,
+            "version": 10
+          },
+          {
+            "name": "Sprocket",
+            "what": "a cracked navigation chip",
+            "version": 11
+          },
+          {
+            "name": "Gus",
+            "what": "a tiny gyroscope",
+            "version": 12
+          }
+        ],
+        "design": {
+          "description": "a streamlined needle fuselage with delta wings, polished brass trim, and dual copper exhaust bells ready to burn rubber *bweep*.",
+          "parts": [
+            {
+              "shape": "cylinder",
+              "w": 0.4,
+              "h": 3.2,
+              "d": 0.4,
+              "x": 0,
+              "y": 0.5,
+              "z": 0,
+              "color": "#d48133",
+              "glow": 0,
+              "turn": "forward"
+            },
+            {
+              "shape": "cone",
+              "w": 0.4,
+              "h": 1.12,
+              "d": 0.4,
+              "x": 0,
+              "y": 0.5,
+              "z": 2.16,
+              "color": "#d48133",
+              "glow": 0,
+              "turn": "forward"
+            },
+            {
+              "shape": "ball",
+              "w": 0.24,
+              "h": 0.2,
+              "d": 0.9,
+              "x": 0,
+              "y": 0.68,
+              "z": 0.56,
+              "color": "#40e0d0",
+              "glow": 0.5,
+              "turn": "up"
+            },
+            {
+              "shape": "box",
+              "w": 1.5,
+              "h": 0.07,
+              "d": 1.76,
+              "x": -0.75,
+              "y": 0.42,
+              "z": -0.48,
+              "color": "#c59b27",
+              "glow": 0,
+              "turn": "up",
+              "rot": [
+                0,
+                30,
+                0
+              ]
+            },
+            {
+              "shape": "box",
+              "w": 1.5,
+              "h": 0.07,
+              "d": 1.76,
+              "x": 0.75,
+              "y": 0.42,
+              "z": -0.48,
+              "color": "#c59b27",
+              "glow": 0,
+              "turn": "up",
+              "rot": [
+                0,
+                -30,
+                0
+              ]
+            },
+            {
+              "shape": "cylinder",
+              "w": 0.32,
+              "h": 0.55,
+              "d": 0.32,
+              "x": -0.18,
+              "y": 0.5,
+              "z": -1.77,
+              "color": "#3a3a42",
+              "glow": 0,
+              "turn": "back"
+            },
+            {
+              "shape": "cylinder",
+              "w": 0.22,
+              "h": 0.06,
+              "d": 0.22,
+              "x": -0.18,
+              "y": 0.5,
+              "z": -2.08,
+              "color": "#ff7f50",
+              "glow": 1,
+              "turn": "back"
+            },
+            {
+              "shape": "cylinder",
+              "w": 0.32,
+              "h": 0.55,
+              "d": 0.32,
+              "x": 0.18,
+              "y": 0.5,
+              "z": -1.77,
+              "color": "#3a3a42",
+              "glow": 0,
+              "turn": "back"
+            },
+            {
+              "shape": "cylinder",
+              "w": 0.22,
+              "h": 0.06,
+              "d": 0.22,
+              "x": 0.18,
+              "y": 0.5,
+              "z": -2.08,
+              "color": "#ff7f50",
+              "glow": 1,
+              "turn": "back"
+            },
+            {
+              "shape": "box",
+              "w": 0.06,
+              "h": 0.45,
+              "d": 0.7,
+              "x": -0.14,
+              "y": 0.9,
+              "z": -1.2,
+              "color": "#c59b27",
+              "glow": 0,
+              "turn": "up",
+              "rot": [
+                0,
+                0,
+                -15
+              ]
+            },
+            {
+              "shape": "box",
+              "w": 0.06,
+              "h": 0.45,
+              "d": 0.7,
+              "x": 0.14,
+              "y": 0.9,
+              "z": -1.2,
+              "color": "#c59b27",
+              "glow": 0,
+              "turn": "up",
+              "rot": [
+                0,
+                0,
+                15
+              ]
+            },
+            {
+              "shape": "box",
+              "w": 0.42,
+              "h": 0.07,
+              "d": 2.24,
+              "x": 0,
+              "y": 0.5,
+              "z": 0,
+              "color": "#c59b27",
+              "glow": 0,
+              "turn": "up"
+            },
+            {
+              "shape": "ball",
+              "w": 0.1,
+              "h": 0.1,
+              "d": 0.1,
+              "x": -1.5,
+              "y": 0.45,
+              "z": -0.32,
+              "color": "#ff4a3a",
+              "glow": 1,
+              "turn": "up"
+            },
+            {
+              "shape": "ball",
+              "w": 0.1,
+              "h": 0.1,
+              "d": 0.1,
+              "x": 1.5,
+              "y": 0.45,
+              "z": -0.32,
+              "color": "#4aff7a",
+              "glow": 1,
+              "turn": "up"
+            },
+            {
+              "shape": "cylinder",
+              "w": 0.05,
+              "h": 0.3,
+              "d": 0.05,
+              "x": -0.16,
+              "y": 0.15,
+              "z": 0.8,
+              "color": "#3a3a42",
+              "glow": 0,
+              "turn": "up"
+            },
+            {
+              "shape": "cylinder",
+              "w": 0.16,
+              "h": 0.04,
+              "d": 0.16,
+              "x": -0.16,
+              "y": 0.02,
+              "z": 0.8,
+              "color": "#3a3a42",
+              "glow": 0,
+              "turn": "up"
+            },
+            {
+              "shape": "cylinder",
+              "w": 0.05,
+              "h": 0.3,
+              "d": 0.05,
+              "x": 0.16,
+              "y": 0.15,
+              "z": 0.8,
+              "color": "#3a3a42",
+              "glow": 0,
+              "turn": "up"
+            },
+            {
+              "shape": "cylinder",
+              "w": 0.16,
+              "h": 0.04,
+              "d": 0.16,
+              "x": 0.16,
+              "y": 0.02,
+              "z": 0.8,
+              "color": "#3a3a42",
+              "glow": 0,
+              "turn": "up"
+            },
+            {
+              "shape": "cylinder",
+              "w": 0.05,
+              "h": 0.3,
+              "d": 0.05,
+              "x": 0,
+              "y": 0.15,
+              "z": -0.96,
+              "color": "#3a3a42",
+              "glow": 0,
+              "turn": "up"
+            },
+            {
+              "shape": "cylinder",
+              "w": 0.16,
+              "h": 0.04,
+              "d": 0.16,
+              "x": 0,
+              "y": 0.02,
+              "z": -0.96,
+              "color": "#3a3a42",
+              "glow": 0,
+              "turn": "up"
+            }
+          ],
+          "at": "2026-12-02T01:06:46.180Z",
+          "day": 157
         }
-      ],
-      "at": "2026-12-02T01:06:46.180Z",
-      "day": 157
-    }
+      }
+    ],
+    "partsUsed": 0,
+    "parts": [],
+    "design": null
   },
   "tunes": [
     {
@@ -5858,11 +5870,6 @@
       "what": "a little landing strut",
       "at": "2026-12-02T12:52:41.838Z",
       "good": true
-    },
-    {
-      "name": "Gus",
-      "what": "a tiny gyroscope",
-      "at": "2026-12-02T12:52:41.838Z"
     }
   ],
   "reads": [

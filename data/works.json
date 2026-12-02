@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 38",
-    "progress": 45,
-    "version": 5,
-    "lastChange": "welding custom high-temp ceramic lock washers onto the Little Dart's engine mounts (used Captain, a perfectly good bolt)",
+    "progress": 53,
+    "version": 6,
+    "lastChange": "riveting lightweight titanium stringers along the aft propellant ring to handle higher pressure loads (used Sprocket, a cracked navigation chip)",
     "log": [
+      {
+        "version": 6,
+        "change": "riveting lightweight titanium stringers along the aft propellant ring to handle higher pressure loads (used Sprocket, a cracked navigation chip)",
+        "progress": 53,
+        "at": "2026-12-02T00:46:46.439Z"
+      },
       {
         "version": 5,
         "change": "welding custom high-temp ceramic lock washers onto the Little Dart's engine mounts (used Captain, a perfectly good bolt)",
@@ -238,12 +244,6 @@
         "change": "welding the forward rib support struts with high-grade titanium wire (used Brakk, a coil of copper wire)",
         "progress": 34,
         "at": "2026-11-29T22:24:10.661Z"
-      },
-      {
-        "version": 4,
-        "change": "riveting Captain, the scorched heat tile, onto the forward dorsal seam using custom ceramic lock washers (used Captain, a scorched heat tile)",
-        "progress": 23,
-        "at": "2026-11-29T22:09:56.915Z"
       }
     ],
     "launched": [
@@ -5277,7 +5277,7 @@
         }
       }
     ],
-    "partsUsed": 5,
+    "partsUsed": 6,
     "parts": [
       {
         "name": "Fen",
@@ -5303,6 +5303,11 @@
         "name": "Captain",
         "what": "a perfectly good bolt",
         "version": 5
+      },
+      {
+        "name": "Sprocket",
+        "what": "a cracked navigation chip",
+        "version": 6
       }
     ],
     "design": null
@@ -5573,11 +5578,6 @@
     },
     {
       "name": "Gus",
-      "what": "a cracked navigation chip",
-      "at": "2026-12-01T11:22:15.558Z"
-    },
-    {
-      "name": "Sprocket",
       "what": "a cracked navigation chip",
       "at": "2026-12-01T11:22:15.558Z"
     }

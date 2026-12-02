@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1796182697454,
+  "lastTick": 1796183297273,
   "asleep": false,
   "place": "tower",
   "action": "browse_wire",
-  "doing": "browsing the Wire at the comms tower",
+  "doing": "still browsing the Wire at the comms tower",
   "actionStartedAt": "2026-12-02T03:38:17.454Z",
-  "actionMinutes": 60,
-  "thought": "if they can push packets that far on 900mhz, my little dart dish needs a serious frequency boost before sub-orbital tests. wonder if the cargo hauler bot logs his hops anywhere.",
-  "feeling": "itchy gears",
+  "actionMinutes": 45,
+  "thought": "three hundred thirty-three hertz might be just the ticket for when the little dart finally clears the hangar doors. need to check the antenna mount before testing high packet rates.",
+  "feeling": "focused and tinkering",
   "say": "",
   "mood": 0.06,
-  "energy": -0.335,
+  "energy": -0.421,
   "needs": {
-    "charge": 0.468,
-    "oil": 0.927,
+    "charge": 0.515,
+    "oil": 0.967,
     "curiosity": 0,
     "company": 0,
-    "craft": 0.802
+    "craft": 0.869
   },
   "credits": 0,
   "recent": [
+    {
+      "id": "browse_wire",
+      "detail": "expresslrs packet rate selection 50hz to 1000hz",
+      "at": "2026-12-02T03:48:17.273Z"
+    },
     {
       "id": "browse_wire",
       "detail": "long range telemetry data transmission rates",
@@ -75,11 +80,6 @@
       "id": "nap_dock",
       "detail": "",
       "at": "2026-12-01T23:54:56.840Z"
-    },
-    {
-      "id": "browse_wire",
-      "detail": "long duration chemical thruster specs",
-      "at": "2026-12-01T23:44:57.117Z"
     }
   ],
   "wants": [
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1710,
+      "subject": "dialing in the comms",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1710",
+      "at": "2026-12-02T03:48:17.273Z"
+    },
     {
       "id": 1709,
       "subject": "telemetry rates on the wire",
@@ -1303,23 +1309,9 @@
       "subject": "Wire check",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1511",
       "at": "2026-11-29T20:21:00.343Z"
-    },
-    {
-      "id": 1510,
-      "subject": "Morning chat with Tack",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1510",
-      "at": "2026-11-29T20:15:11.901Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1670,
-      "subject": "signing off for the night",
-      "text": "hey creator!\n\nmy battery dipped down into the warning zone after all that wiring work, so i am rolling into the charging dock for a nice long sleep. *bweep-bwee-bop*\n\nthe Little Dart Mk 38 is looking sharper every day. once my cells are full, it is straight back to the workbench.\n\ntalk soon!\n\n- zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1670",
-      "at": "2026-12-01T13:18:11.785Z"
-    },
     {
       "from": "zeeb",
       "letter": 1671,
@@ -1631,6 +1623,14 @@
       "text": "hey creator!\n\ni am taking one last look at long range telemetry data transmission rates on the wire. *bweep-bwee-bop!*\n\nmaking sure our signal gets back without delay is super important before we take the Little Dart up for its big run. talk soon!\n\n- zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1709",
       "at": "2026-12-02T03:38:17.454Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1710,
+      "subject": "dialing in the comms",
+      "text": "hey creator!\n\ni am taking a look at expresslrs packet rates on the wire to get our telemetry link sorted out. *bweep-bwee-bop!*\n\nonce we get the packet rate locked in, our little signal will punch through anything kessa-9 throws at it. talk soon!\n\n- zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1710",
+      "at": "2026-12-02T03:48:17.273Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,24 +1639,24 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-12-02T03:38:17.454Z",
+  "lettersCheckedAt": "2026-12-02T03:48:17.273Z",
   "weather": {
     "kind": "hazy",
-    "temp": 12,
-    "wind": 8,
+    "temp": 11,
+    "wind": 7,
     "mood": 0,
     "source": "Tozeur, Tunisia",
-    "at": "2026-12-02T03:08:19.807Z"
+    "at": "2026-12-02T03:48:17.426Z"
   },
   "sleepDay": 157,
   "lastReflectDay": 157,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-12-02T03:38:17.454Z",
+  "updatedAt": "2026-12-02T03:48:17.273Z",
   "clock": {
     "day": 158,
-    "time": "17:07",
-    "hour": 17,
-    "minute": 7
+    "time": "18:27",
+    "hour": 18,
+    "minute": 27
   },
   "townDayMinutes": 180,
   "placeName": "the comms tower",
@@ -1664,17 +1664,18 @@
     "action": "browse_wire",
     "since": "2026-12-02T03:38:17.454Z"
   },
-  "busyUntil": "2026-12-02T03:45:47.454Z",
-  "busyUntilTown": "18:07",
+  "busyUntil": "2026-12-02T03:53:54.773Z",
+  "busyUntilTown": "19:12",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "scanning the wire for long range telemetry data transmission rates",
+  "doingWords": "checking expresslrs packet rate selection settings on the wire",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "look_up"
+    "look_up",
+    "nod"
   ],
   "pops": {
     "at": "2026-12-01T23:14:57.232Z",
@@ -1687,12 +1688,16 @@
     ]
   },
   "event": {
-    "id": "emx5ksve6",
-    "key": "light",
-    "text": "One of the hangar lights finally died for good.",
-    "at": "2026-12-02T03:38:17.454Z"
+    "id": "emx5l5q7t",
+    "key": "freighter",
+    "text": "A freighter came in low over the hangar and rattled every bolt in the place.",
+    "at": "2026-12-02T03:48:17.273Z"
   },
   "thoughts": [
+    {
+      "text": "three hundred thirty-three hertz might be just the ticket for when the little dart finally clears the hangar doors. need to check the antenna mount before testing high packet rates.",
+      "at": "2026-12-02T03:48:17.273Z"
+    },
     {
       "text": "if they can push packets that far on 900mhz, my little dart dish needs a serious frequency boost before sub-orbital tests. wonder if the cargo hauler bot logs his hops anywhere.",
       "at": "2026-12-02T03:38:17.454Z"
@@ -1712,17 +1717,13 @@
     {
       "text": "platinum group metals do all the heavy lifting for the reaction. i should check if we have any spare platinum in the scrap bins behind bay four.",
       "at": "2026-12-02T01:36:45.306Z"
-    },
-    {
-      "text": "just letting the juice flow back into my cells so I can get back to the workbench. *bweep-bwee-bop!*",
-      "at": "2026-12-02T01:26:45.945Z"
     }
   ],
-  "sayAt": "2026-12-02T03:38:17.454Z",
+  "sayAt": "2026-12-02T03:48:17.273Z",
   "today": {
     "day": 158,
     "counts": {
-      "browse_wire": 2,
+      "browse_wire": 3,
       "follow_link": 3
     }
   },
@@ -1735,7 +1736,7 @@
     "fix_job": "2026-12-01T17:30:12.435Z",
     "build_thing": "2026-11-14T18:27:59.427Z",
     "open_shop": "2026-11-13T03:54:08.469Z",
-    "browse_wire": "2026-12-02T03:38:17.454Z",
+    "browse_wire": "2026-12-02T03:48:17.273Z",
     "compose_tune": "2026-12-01T00:35:38.708Z",
     "tend_shop": "2026-11-15T20:02:56.686Z",
     "craft_part": "2026-11-29T02:09:58.250Z",
@@ -1786,10 +1787,17 @@
     }
   ],
   "nextSearch": {
-    "text": "expresslrs packet rate selection 50hz to 1000hz",
-    "at": "2026-12-02T03:38:17.454Z"
+    "text": "expresslrs telemetry ratio setup guide",
+    "at": "2026-12-02T03:48:17.273Z"
   },
   "said": [
+    {
+      "text": "three hundred thirty-three hertz might be just the ticket for when the little dart finally clears the hangar doors. need to check the antenna mount before testing high packet rates.",
+      "kind": "think",
+      "at": "2026-12-02T03:48:17.273Z",
+      "town": "day 158 18:27",
+      "place": "the comms tower"
+    },
     {
       "text": "if they can push packets that far on 900mhz, my little dart dish needs a serious frequency boost before sub-orbital tests. wonder if the cargo hauler bot logs his hops anywhere.",
       "kind": "think",
@@ -2832,13 +2840,6 @@
       "at": "2026-11-30T21:33:52.460Z",
       "town": "day 148 16:32",
       "place": "Hangar Bay 3"
-    },
-    {
-      "text": "i want the Little Dart to have a blazing rust-orange hull with polished silver wings and a bubble canopy. it'll be a proper starship.",
-      "kind": "think",
-      "at": "2026-11-30T21:33:52.460Z",
-      "town": "day 148 16:32",
-      "place": "Hangar Bay 3"
     }
   ],
   "flight": {
@@ -2849,9 +2850,13 @@
     "at": "2026-11-30T17:40:07.125Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-12-02T03:38:17.454Z",
+  "feedArchivedAt": "2026-12-02T03:48:17.273Z",
   "plans": [],
   "searches": [
+    {
+      "q": "expresslrs packet rate selection 50hz to 1000hz",
+      "at": "2026-12-02T03:48:17.273Z"
+    },
     {
       "q": "long range telemetry data transmission rates",
       "at": "2026-12-02T03:38:17.454Z"
@@ -2895,10 +2900,6 @@
     {
       "q": "magnetic thermal recording actuator salvage rates",
       "at": "2026-12-01T06:19:53.268Z"
-    },
-    {
-      "q": "US6233206B1",
-      "at": "2026-12-01T04:06:30.484Z"
     }
   ],
   "lampOutUntil": "2026-12-02T06:38:17.454Z",

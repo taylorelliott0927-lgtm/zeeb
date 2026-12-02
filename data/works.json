@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "Little Dart Mk 38",
-    "progress": 89,
-    "version": 10,
-    "lastChange": "installing Gus (a tiny gyroscope) into the Little Dart's navigation panel (used Bix, a strip of hull plating)",
+    "progress": 98,
+    "version": 11,
+    "lastChange": "installing the high-temp thermal actuators into the Little Dart's dual copper exhaust bells (used Sprocket, a cracked navigation chip)",
     "log": [
+      {
+        "version": 11,
+        "change": "installing the high-temp thermal actuators into the Little Dart's dual copper exhaust bells (used Sprocket, a cracked navigation chip)",
+        "progress": 98,
+        "at": "2026-12-02T15:21:59.421Z"
+      },
       {
         "version": 10,
         "change": "installing Gus (a tiny gyroscope) into the Little Dart's navigation panel (used Bix, a strip of hull plating)",
@@ -238,12 +244,6 @@
         "change": "working on a vacuum degassing chamber to improve the ceramic tiles for the Little Dart. (used Lorna, a cracked navigation chip)",
         "progress": 83,
         "at": "2026-11-30T08:09:51.484Z"
-      },
-      {
-        "version": 9,
-        "change": "sealing the final seam between Bix and the hull with a custom-mixed ceramic paste to ensure zero-g structural integrity. (used Bix, a scorched heat tile)",
-        "progress": 73,
-        "at": "2026-11-30T05:42:26.823Z"
       }
     ],
     "launched": [
@@ -5277,7 +5277,7 @@
         }
       }
     ],
-    "partsUsed": 11,
+    "partsUsed": 12,
     "parts": [
       {
         "name": "Fen",
@@ -5329,6 +5329,11 @@
         "what": "a strip of hull plating",
         "good": true,
         "version": 10
+      },
+      {
+        "name": "Sprocket",
+        "what": "a cracked navigation chip",
+        "version": 11
       }
     ],
     "design": {
@@ -5858,11 +5863,6 @@
       "name": "Gus",
       "what": "a tiny gyroscope",
       "at": "2026-12-02T12:52:41.838Z"
-    },
-    {
-      "name": "Sprocket",
-      "what": "a cracked navigation chip",
-      "at": "2026-12-02T06:08:06.102Z"
     }
   ],
   "reads": [

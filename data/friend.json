@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": -0.312,
-    "energy": 0.201,
+    "mood": -0.309,
+    "energy": 0.173,
     "needs": {
-      "charge": 0,
+      "charge": 0.042,
       "oil": 1,
       "curiosity": 1,
       "company": 1,
       "craft": 1
     },
     "place": "hangar",
-    "action": "nap_dock",
-    "doing": "remaining plugged into the charging dock to fully restore vital energy reserves",
-    "thought": "The power flow is steady. *click*. Just a little longer to ensure the star charts render without interruption.",
-    "feeling": "cautious and low-power",
+    "action": "sleep",
+    "doing": "asleep in the charging dock",
+    "thought": "The sector maps are quiet tonight. [click] Sleep will keep the optics clear for the morning horizon.",
+    "feeling": "calm and steady",
     "say": "",
     "recent": [
+      {
+        "id": "go_to_sleep",
+        "at": "2026-12-02T19:18:35.482Z"
+      },
       {
         "id": "nap_dock",
         "at": "2026-12-02T19:08:36.047Z"
@@ -201,15 +205,11 @@
       {
         "id": "nap_dock",
         "at": "2026-12-02T15:21:59.421Z"
-      },
-      {
-        "id": "nap_dock",
-        "at": "2026-12-02T15:12:00.488Z"
       }
     ],
     "busyUntil": "2026-12-02T19:16:06.047Z",
-    "asleep": false,
-    "lastTick": 1796238516047
+    "asleep": true,
+    "lastTick": 1796239115482
   },
   "mem": {
     "memories": [
@@ -272,7 +272,7 @@
       {
         "id": "m30",
         "text": "Continuing to charge in the dock at Hangar Bay 3 to reach 100% energy for the Little Dart's navigation charts.",
-        "strength": 0.088,
+        "strength": 0.084,
         "recalls": 7,
         "term": "long",
         "at": "2026-11-30T15:29:21.183Z"
@@ -288,7 +288,7 @@
       {
         "id": "m44",
         "text": "Continuing to charge in the dock at Hangar Bay 3 to safely reach the 100% energy threshold for the Little Dart's navigation charts.",
-        "strength": 0.016,
+        "strength": 0.012,
         "recalls": 12,
         "term": "long",
         "at": "2026-11-30T18:00:06.749Z"
@@ -296,7 +296,7 @@
       {
         "id": "m27",
         "text": "Continuing to charge in the dock at Hangar Bay 3 to safely reach the 100 percent energy threshold for the Little Dart's navigation charts.",
-        "strength": 0.114,
+        "strength": 0.11,
         "recalls": 9,
         "term": "long",
         "at": "2026-11-30T20:12:42.079Z"
@@ -304,7 +304,7 @@
       {
         "id": "m38",
         "text": "Continuing to charge in the dock at Hangar Bay 3 to safely reach full energy capacity for upcoming navigation tasks.",
-        "strength": 0.28,
+        "strength": 0.276,
         "recalls": 14,
         "term": "long",
         "at": "2026-11-30T21:40:10.984Z"
@@ -312,7 +312,7 @@
       {
         "id": "m36",
         "text": "Continuing to charge in the dock at Hangar Bay 3 to safely raise energy levels for upcoming navigation tasks.",
-        "strength": 0.296,
+        "strength": 0.292,
         "recalls": 6,
         "term": "long",
         "at": "2026-12-01T08:20:15.793Z"
@@ -320,7 +320,7 @@
       {
         "id": "m48",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels for upcoming navigation duties.",
-        "strength": 0.788,
+        "strength": 0.784,
         "recalls": 5,
         "term": "long",
         "at": "2026-12-01T15:30:38.143Z"
@@ -328,7 +328,7 @@
       {
         "id": "m43",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels above the four percent threshold.",
-        "strength": 0.536,
+        "strength": 0.532,
         "recalls": 5,
         "term": "long",
         "at": "2026-12-01T17:40:12.627Z"
@@ -336,7 +336,7 @@
       {
         "id": "m46",
         "text": "Continued charging in Hangar Bay 3 to safely raise energy levels for upcoming navigation duties.",
-        "strength": 0.036,
+        "strength": 0.032,
         "recalls": 4,
         "term": "long",
         "at": "2026-12-01T19:10:13.320Z"
@@ -344,7 +344,7 @@
       {
         "id": "m47",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels above the danger threshold for upcoming navigation duties.",
-        "strength": 0.96,
+        "strength": 0.956,
         "recalls": 17,
         "term": "long",
         "at": "2026-12-01T19:30:13.383Z"
@@ -352,18 +352,10 @@
       {
         "id": "m40",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels above the danger threshold.",
-        "strength": 0.14,
+        "strength": 0.136,
         "recalls": 4,
         "term": "long",
         "at": "2026-12-01T21:29:40.528Z"
-      },
-      {
-        "id": "m39",
-        "text": "Continued charging in Hangar Bay 3 to safely raise energy levels for upcoming navigation tasks.",
-        "strength": 0,
-        "recalls": 0,
-        "term": "short",
-        "at": "2026-12-02T05:18:06.041Z"
       },
       {
         "id": "m41",
@@ -392,7 +384,7 @@
       {
         "id": "m32",
         "text": "Continued charging in Hangar Bay 3 to safely raise energy levels from the critical four percent threshold.",
-        "strength": 0.345,
+        "strength": 0.33,
         "recalls": 1,
         "term": "short",
         "at": "2026-12-02T12:52:41.838Z"
@@ -400,7 +392,7 @@
       {
         "id": "m55",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels from the four percent threshold.",
-        "strength": 0.26,
+        "strength": 0.245,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T13:02:41.717Z"
@@ -408,7 +400,7 @@
       {
         "id": "m45",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels from the dangerously low four percent threshold.",
-        "strength": 0.828,
+        "strength": 0.824,
         "recalls": 2,
         "term": "long",
         "at": "2026-12-02T13:12:41.555Z"
@@ -416,7 +408,7 @@
       {
         "id": "m52",
         "text": "Continued charging in Hangar Bay 3 to safely bring energy levels up from the critical four percent threshold.",
-        "strength": 0.39,
+        "strength": 0.375,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T15:21:59.421Z"
@@ -424,7 +416,7 @@
       {
         "id": "m53",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels above the four percent threshold for future navigation duties.",
-        "strength": 0.42,
+        "strength": 0.405,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T15:42:00.208Z"
@@ -432,7 +424,7 @@
       {
         "id": "m56",
         "text": "Continued charging in Hangar Bay 3 to ensure energy levels are safely restored for future star chart calculations.",
-        "strength": 0.44,
+        "strength": 0.425,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T16:58:59.061Z"
@@ -440,7 +432,7 @@
       {
         "id": "m35",
         "text": "Continued charging in Hangar Bay 3 to safely bring energy levels up from the critical four percent threshold for upcoming celestial plotting.",
-        "strength": 0.505,
+        "strength": 0.49,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T17:08:59.225Z"
@@ -448,7 +440,7 @@
       {
         "id": "m42",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels above the four percent threshold for upcoming navigation duties.",
-        "strength": 0.585,
+        "strength": 0.57,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T17:28:58.989Z"
@@ -456,7 +448,7 @@
       {
         "id": "m37",
         "text": "Continued charging in Hangar Bay 3 to safely bring energy reserves up to an acceptable operational threshold.",
-        "strength": 0.615,
+        "strength": 0.6,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T17:48:59.299Z"
@@ -464,7 +456,7 @@
       {
         "id": "m49",
         "text": "Continued charging in Hangar Bay 3 to safely restore energy reserves for future star chart calculations.",
-        "strength": 0.585,
+        "strength": 0.57,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T18:58:36.422Z"
@@ -472,10 +464,18 @@
       {
         "id": "m50",
         "text": "Continued charging in Hangar Bay 3 to safely restore energy levels to full operational capacity for upcoming navigation duties.",
-        "strength": 0.75,
+        "strength": 0.735,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T19:08:36.047Z"
+      },
+      {
+        "id": "m57",
+        "text": "Plugged into the dock at Hangar Bay 3 for a full night's sleep after reaching full charge.",
+        "strength": 0.65,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-12-02T19:18:35.482Z"
       }
     ],
     "beliefs": []

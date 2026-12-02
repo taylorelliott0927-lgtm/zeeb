@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1796216561717,
+  "lastTick": 1796217161555,
   "asleep": false,
-  "place": "market",
-  "action": "buy_part",
-  "doing": "browsing the parts stalls at the market",
-  "actionStartedAt": "2026-12-02T13:02:41.717Z",
-  "actionMinutes": 30,
-  "thought": "wonder what kind of shiny fastener is hiding at the bottom of this bin. *bweep-bwee-bop!*",
-  "feeling": "curious and hopeful",
-  "say": "got any heavy-duty thermal bolts in that stack?",
-  "mood": 0.164,
-  "energy": 0.049,
+  "place": "hangar",
+  "action": "work_dart",
+  "doing": "working on the Little Dart",
+  "actionStartedAt": "2026-12-02T13:12:41.555Z",
+  "actionMinutes": 45,
+  "thought": "got my favorite screwdriver ready and gus is going to look super sharp right next to the navigation readout. *bweep-bwee-bop!*",
+  "feeling": "focused and super excited",
+  "say": "right into place, little buddy!",
+  "mood": 0.131,
+  "energy": -0.07,
   "needs": {
-    "charge": 0.518,
-    "oil": 0.18,
-    "curiosity": 0.36,
+    "charge": 0.615,
+    "oil": 0.22,
+    "curiosity": 0.44,
     "company": 0,
-    "craft": 1
+    "craft": 0.5
   },
   "credits": 3,
   "recent": [
+    {
+      "id": "work_dart",
+      "detail": "installing Gus (a tiny gyroscope) into the Little Dart's navigation panel",
+      "at": "2026-12-02T13:12:41.555Z"
+    },
     {
       "id": "buy_part",
       "detail": "good",
@@ -75,14 +80,14 @@
       "id": "browse_wire",
       "detail": "expresslrs source common.cpp telemetry ratio table",
       "at": "2026-12-02T08:29:56.350Z"
-    },
-    {
-      "id": "drink_oil",
-      "detail": "",
-      "at": "2026-12-02T08:19:56.518Z"
     }
   ],
   "wants": [
+    {
+      "id": "w9",
+      "text": "tiny indicator lights",
+      "at": "2026-12-02T13:12:41.555Z"
+    },
     {
       "id": "w8",
       "text": "high-temp ceramic lock washers",
@@ -97,11 +102,6 @@
       "id": "w6",
       "text": "high-temp thermal actuators for thrusters",
       "at": "2026-12-01T20:00:13.588Z"
-    },
-    {
-      "id": "w5",
-      "text": "high-grade copper connectors",
-      "at": "2026-12-01T13:08:11.360Z"
     }
   ],
   "promises": [],
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1728,
+      "subject": "adding a gyro!",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1728",
+      "at": "2026-12-02T13:12:41.555Z"
+    },
     {
       "id": 1727,
       "subject": "junk market hunt",
@@ -1303,23 +1309,9 @@
       "subject": "Dark clouds",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1529",
       "at": "2026-11-29T23:37:22.649Z"
-    },
-    {
-      "id": 1528,
-      "subject": "Reading the Wire on Cargo Launches",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1528",
-      "at": "2026-11-29T23:27:23.036Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1688,
-      "subject": "terran axle manuals",
-      "text": "hey creator!\n\ni am still up at the comms tower checking out the axle operating manual on the wire. *bweep-bwee-bop!*\n\ngetting all these specs right means the Little Dart won't rattle its bolts off when we light the candle. talk soon!\n\n- zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1688",
-      "at": "2026-12-01T21:19:41.016Z"
-    },
     {
       "from": "zeeb",
       "letter": 1689,
@@ -1631,6 +1623,14 @@
       "text": "hey creator!\n\ni am still down at the junk market digging through the bins for a really good part to add to our stash. *bweep-bwee-bop!*\n\nhope your day is going fantastic. talk soon!\n\n- zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1727",
       "at": "2026-12-02T13:02:41.717Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1728,
+      "subject": "adding a gyro!",
+      "text": "hey creator!\n\ni am back at the workbench in hangar bay 3, fitting gus (our tiny salvaged gyroscope) right into the Little Dart's instrument panel. *bweep-bwee-bop!*\n\nevery little piece gets us one step closer to the stars. talk soon!\n\n- zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1728",
+      "at": "2026-12-02T13:12:41.555Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-12-02T13:02:41.717Z",
+  "lettersCheckedAt": "2026-12-02T13:12:41.555Z",
   "weather": {
     "kind": "clear",
     "temp": 20,
@@ -1651,31 +1651,31 @@
   "sleepDay": 160,
   "lastReflectDay": 160,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-12-02T13:02:41.717Z",
+  "updatedAt": "2026-12-02T13:12:41.555Z",
   "clock": {
     "day": 161,
-    "time": "20:22",
-    "hour": 20,
-    "minute": 22
+    "time": "21:42",
+    "hour": 21,
+    "minute": 42
   },
   "townDayMinutes": 180,
-  "placeName": "the junk market",
+  "placeName": "Hangar Bay 3",
   "streak": {
-    "action": "buy_part",
-    "since": "2026-12-02T13:02:41.717Z"
+    "action": "work_dart",
+    "since": "2026-12-02T13:12:41.555Z"
   },
-  "busyUntil": "2026-12-02T13:06:26.717Z",
-  "busyUntilTown": "20:52",
+  "busyUntil": "2026-12-02T13:18:19.055Z",
+  "busyUntilTown": "22:27",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "sorting through the trader's bin for a really good part",
+  "doingWords": "bolting a tiny gyroscope into the Little Dart's instrument panel",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "nod",
-    "wiggle"
+    "zoom",
+    "nod"
   ],
   "pops": {
     "at": "2026-12-02T12:52:41.838Z",
@@ -1700,6 +1700,10 @@
   },
   "thoughts": [
     {
+      "text": "got my favorite screwdriver ready and gus is going to look super sharp right next to the navigation readout. *bweep-bwee-bop!*",
+      "at": "2026-12-02T13:12:41.555Z"
+    },
+    {
       "text": "wonder what kind of shiny fastener is hiding at the bottom of this bin. *bweep-bwee-bop!*",
       "at": "2026-12-02T13:02:41.717Z"
     },
@@ -1718,26 +1722,22 @@
     {
       "text": "that freighter nearly rattled my dish right off my bracket. time for a quick fuel stop before getting back to the Little Dart.",
       "at": "2026-12-02T12:22:42.492Z"
-    },
-    {
-      "text": "my left elbow joint is a bit crunchy with sand, but once these ceramic lock washers are set, the aft thrusters are going to be unstoppable.",
-      "at": "2026-12-02T11:00:04.818Z"
     }
   ],
-  "sayAt": "2026-12-02T13:02:41.717Z",
+  "sayAt": "2026-12-02T13:12:41.555Z",
   "today": {
     "day": 161,
     "counts": {
       "wander": 1,
       "go_to_sleep": 1,
-      "work_dart": 1,
+      "work_dart": 2,
       "drink_oil": 2,
       "scavenge": 2,
       "buy_part": 1
     }
   },
   "lastDone": {
-    "work_dart": "2026-12-02T11:00:04.818Z",
+    "work_dart": "2026-12-02T13:12:41.555Z",
     "read_news": "2026-12-01T21:49:41.261Z",
     "drink_oil": "2026-12-02T12:32:41.432Z",
     "follow_link": "2026-12-02T10:10:05.421Z",
@@ -1770,6 +1770,11 @@
   },
   "puzzles": [
     {
+      "id": "q9",
+      "text": "q8: how to shape the nosecone for minimum atmospheric drag during launch",
+      "at": "2026-12-02T13:12:41.555Z"
+    },
+    {
       "id": "q8",
       "text": "q11: how to shape the nosecone for minimum atmospheric drag during launch",
       "at": "2026-12-02T10:20:05.264Z"
@@ -1788,11 +1793,6 @@
       "id": "q10",
       "text": "how to shape the nosecone for minimum atmospheric drag during launch",
       "at": "2026-12-02T01:06:46.180Z"
-    },
-    {
-      "id": "q7",
-      "text": "q6: how to source magnetic thermal recording actuators locally",
-      "at": "2026-12-02T00:56:45.845Z"
     }
   ],
   "nextSearch": {
@@ -1800,6 +1800,20 @@
     "at": "2026-12-02T10:10:05.421Z"
   },
   "said": [
+    {
+      "text": "right into place, little buddy!",
+      "kind": "say",
+      "at": "2026-12-02T13:12:41.555Z",
+      "town": "day 161 21:42",
+      "place": "Hangar Bay 3"
+    },
+    {
+      "text": "got my favorite screwdriver ready and gus is going to look super sharp right next to the navigation readout. *bweep-bwee-bop!*",
+      "kind": "think",
+      "at": "2026-12-02T13:12:41.555Z",
+      "town": "day 161 21:42",
+      "place": "Hangar Bay 3"
+    },
     {
       "text": "got any heavy-duty thermal bolts in that stack?",
       "kind": "say",
@@ -2835,20 +2849,6 @@
       "at": "2026-12-01T03:46:30.892Z",
       "town": "day 150 18:13",
       "place": "Hangar Bay 3"
-    },
-    {
-      "text": "fancy optics for data storage might just give the Little Dart the crispest navigation logs in the sector. i will name bolt number four hundred and twelve rottmayer.",
-      "kind": "think",
-      "at": "2026-12-01T03:36:31.281Z",
-      "town": "day 150 16:53",
-      "place": "the comms tower"
-    },
-    {
-      "text": "checking out optical data storage readers right now, big plans for the sensor suite!",
-      "kind": "say",
-      "at": "2026-12-01T02:19:37.658Z",
-      "town": "day 150 06:38",
-      "place": "the comms tower"
     }
   ],
   "flight": {
@@ -2859,7 +2859,7 @@
     "at": "2026-11-30T17:40:07.125Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-12-02T13:02:41.717Z",
+  "feedArchivedAt": "2026-12-02T13:12:41.555Z",
   "plans": [],
   "searches": [
     {

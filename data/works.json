@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "Little Dart Mk 38",
-    "progress": 79,
-    "version": 9,
-    "lastChange": "riveting custom high-temp ceramic lock washers onto the dual copper exhaust bells using Pim (a dented fuel cell) (used Sprocket, a mystery box that hums)",
+    "progress": 89,
+    "version": 10,
+    "lastChange": "installing Gus (a tiny gyroscope) into the Little Dart's navigation panel (used Bix, a strip of hull plating)",
     "log": [
+      {
+        "version": 10,
+        "change": "installing Gus (a tiny gyroscope) into the Little Dart's navigation panel (used Bix, a strip of hull plating)",
+        "progress": 89,
+        "at": "2026-12-02T13:12:41.555Z"
+      },
       {
         "version": 9,
         "change": "riveting custom high-temp ceramic lock washers onto the dual copper exhaust bells using Pim (a dented fuel cell) (used Sprocket, a mystery box that hums)",
@@ -238,12 +244,6 @@
         "change": "sealing the final seam between Bix and the hull with a custom-mixed ceramic paste to ensure zero-g structural integrity. (used Bix, a scorched heat tile)",
         "progress": 73,
         "at": "2026-11-30T05:42:26.823Z"
-      },
-      {
-        "version": 8,
-        "change": "welding Bix (the scorched heat tile) onto the underside of the Little Dart, using the high-temp ceramic lock washers I invented. (used Tilly, a cockpit switch that still clicks)",
-        "progress": 63,
-        "at": "2026-11-30T05:22:27.181Z"
       }
     ],
     "launched": [
@@ -5277,7 +5277,7 @@
         }
       }
     ],
-    "partsUsed": 9,
+    "partsUsed": 11,
     "parts": [
       {
         "name": "Fen",
@@ -5323,6 +5323,12 @@
         "name": "Sprocket",
         "what": "a mystery box that hums",
         "version": 9
+      },
+      {
+        "name": "Bix",
+        "what": "a strip of hull plating",
+        "good": true,
+        "version": 10
       }
     ],
     "design": {
@@ -5840,20 +5846,17 @@
       "name": "Fen",
       "what": "a little landing strut",
       "at": "2026-12-02T12:52:41.838Z",
-      "good": true,
-      "carrying": true
+      "good": true
     },
     {
       "name": "Gus",
       "what": "a tiny gyroscope",
-      "at": "2026-12-02T12:52:41.838Z",
-      "carrying": true
+      "at": "2026-12-02T12:52:41.838Z"
     },
     {
       "name": "Gus",
       "what": "a dented fuel cell",
-      "at": "2026-12-02T12:42:41.756Z",
-      "carrying": true
+      "at": "2026-12-02T12:42:41.756Z"
     },
     {
       "name": "Sprocket",
@@ -5869,12 +5872,6 @@
       "name": "Lorna",
       "what": "a strip of hull plating",
       "at": "2026-12-01T18:00:13.109Z"
-    },
-    {
-      "name": "Bix",
-      "what": "a strip of hull plating",
-      "at": "2026-12-01T17:40:12.627Z",
-      "good": true
     }
   ],
   "reads": [

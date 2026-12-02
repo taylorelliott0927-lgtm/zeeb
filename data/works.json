@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 38",
-    "progress": 53,
-    "version": 6,
-    "lastChange": "riveting lightweight titanium stringers along the aft propellant ring to handle higher pressure loads (used Sprocket, a cracked navigation chip)",
+    "progress": 63,
+    "version": 7,
+    "lastChange": "riveting high-temp ceramic lock washers onto the aft engine mounting flange to protect against thermal stress (used Gus, a cracked navigation chip)",
     "log": [
+      {
+        "version": 7,
+        "change": "riveting high-temp ceramic lock washers onto the aft engine mounting flange to protect against thermal stress (used Gus, a cracked navigation chip)",
+        "progress": 63,
+        "at": "2026-12-02T00:56:45.845Z"
+      },
       {
         "version": 6,
         "change": "riveting lightweight titanium stringers along the aft propellant ring to handle higher pressure loads (used Sprocket, a cracked navigation chip)",
@@ -238,12 +244,6 @@
         "change": "welding the forward sensor ring into place using high-grade titanium wire (used Rusty Jr., my favorite coil of copper wire) (used Pim, a bent stabiliser fin)",
         "progress": 44,
         "at": "2026-11-29T23:57:23.101Z"
-      },
-      {
-        "version": 5,
-        "change": "welding the forward rib support struts with high-grade titanium wire (used Brakk, a coil of copper wire)",
-        "progress": 34,
-        "at": "2026-11-29T22:24:10.661Z"
       }
     ],
     "launched": [
@@ -5277,7 +5277,7 @@
         }
       }
     ],
-    "partsUsed": 6,
+    "partsUsed": 7,
     "parts": [
       {
         "name": "Fen",
@@ -5308,6 +5308,11 @@
         "name": "Sprocket",
         "what": "a cracked navigation chip",
         "version": 6
+      },
+      {
+        "name": "Gus",
+        "what": "a cracked navigation chip",
+        "version": 7
       }
     ],
     "design": null
@@ -5575,11 +5580,6 @@
       "name": "Fen",
       "what": "a coil of copper wire",
       "at": "2026-12-01T12:58:11.618Z"
-    },
-    {
-      "name": "Gus",
-      "what": "a cracked navigation chip",
-      "at": "2026-12-01T11:22:15.558Z"
     }
   ],
   "reads": [

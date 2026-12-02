@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1796207405286,
-  "asleep": false,
-  "place": "mesa",
-  "action": "wander",
-  "doing": "wandering around the outpost",
-  "actionStartedAt": "2026-12-02T10:30:05.286Z",
-  "actionMinutes": 45,
-  "thought": "wonder if anyone dropped any good high-temp copper near the ridge today. let's go check.",
-  "feeling": "bright and restless, ready to spot some treasure",
-  "say": "time to see what the desert blew in! *bweep-bwee-bop!*",
-  "mood": 0.106,
-  "energy": 0.01,
+  "lastTick": 1796208004888,
+  "asleep": true,
+  "place": "hangar",
+  "action": "sleep",
+  "doing": "asleep in the charging dock",
+  "actionStartedAt": "2026-12-02T10:40:04.888Z",
+  "actionMinutes": 60,
+  "thought": "(dreaming) dreamed the Dart flew all the way past the second sun.",
+  "feeling": "okay, ticking along",
+  "say": "",
+  "mood": 0.1,
+  "energy": -0.08,
   "needs": {
-    "charge": 0.468,
-    "oil": 0.36,
-    "curiosity": 0.456,
-    "company": 0,
+    "charge": 0.515,
+    "oil": 0.4,
+    "curiosity": 0.536,
+    "company": 0.053,
     "craft": 1
   },
   "credits": 5,
   "recent": [
+    {
+      "id": "go_to_sleep",
+      "detail": "",
+      "at": "2026-12-02T10:40:04.888Z"
+    },
     {
       "id": "wander",
       "detail": "wandering out past the perimeter to check the recent sand drifts for stray hardw",
@@ -75,11 +80,6 @@
       "id": "nap_dock",
       "detail": "",
       "at": "2026-12-02T05:28:06.143Z"
-    },
-    {
-      "id": "follow_link",
-      "detail": "1",
-      "at": "2026-12-02T05:18:06.041Z"
     }
   ],
   "wants": [
@@ -1639,7 +1639,7 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-12-02T10:30:05.286Z",
+  "lettersCheckedAt": "2026-12-02T10:40:04.888Z",
   "weather": {
     "kind": "clear",
     "temp": 17,
@@ -1648,35 +1648,32 @@
     "source": "Tozeur, Tunisia",
     "at": "2026-12-02T10:20:05.433Z"
   },
-  "sleepDay": 159,
-  "lastReflectDay": 159,
-  "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-12-02T10:30:05.286Z",
+  "sleepDay": 160,
+  "lastReflectDay": 160,
+  "brain": "rules",
+  "updatedAt": "2026-12-02T10:40:04.888Z",
   "clock": {
     "day": 161,
-    "time": "00:01",
-    "hour": 0,
-    "minute": 1
+    "time": "01:21",
+    "hour": 1,
+    "minute": 21
   },
   "townDayMinutes": 180,
-  "placeName": "the red mesa",
+  "placeName": "Hangar Bay 3",
   "streak": {
-    "action": "wander",
-    "since": "2026-12-02T10:30:05.286Z"
+    "action": "go_to_sleep",
+    "since": "2026-12-02T10:40:04.888Z"
   },
-  "busyUntil": "2026-12-02T10:35:42.786Z",
-  "busyUntilTown": "00:46",
+  "busyUntil": "2026-12-02T10:47:34.888Z",
+  "busyUntilTown": "02:21",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "strolling past the scrap heaps, checking out loose bolts and solar glare",
+  "doingWords": "",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
-  "body": [
-    "bounce",
-    "look_up"
-  ],
+  "body": [],
   "pops": {
     "at": "2026-12-02T08:19:56.518Z",
     "items": [
@@ -1694,6 +1691,10 @@
     "at": "2026-12-02T08:29:56.350Z"
   },
   "thoughts": [
+    {
+      "text": "my craft is bugging me most right now.",
+      "at": "2026-12-02T10:40:04.888Z"
+    },
     {
       "text": "wonder if anyone dropped any good high-temp copper near the ridge today. let's go check.",
       "at": "2026-12-02T10:30:05.286Z"
@@ -1713,17 +1714,14 @@
     {
       "text": "that pilot called me buddy, which was pretty nice. better get my oil fixed before I seize up entirely.",
       "at": "2026-12-02T08:19:56.518Z"
-    },
-    {
-      "text": "gotta get this oil sorted before my knee gears lock solid. then it is straight back to the Little Dart.",
-      "at": "2026-12-02T08:09:56.803Z"
     }
   ],
-  "sayAt": "2026-12-02T10:30:05.286Z",
+  "sayAt": "2026-12-02T10:40:04.888Z",
   "today": {
     "day": 161,
     "counts": {
-      "wander": 1
+      "wander": 1,
+      "go_to_sleep": 1
     }
   },
   "lastDone": {
@@ -1744,7 +1742,7 @@
     "design_ship": "2026-12-02T01:06:46.180Z",
     "send_signal": "2026-12-02T10:20:05.264Z",
     "stargaze": "2026-11-29T10:23:33.142Z",
-    "go_to_sleep": "2026-12-01T13:18:11.785Z",
+    "go_to_sleep": "2026-12-02T10:40:04.888Z",
     "chat_patrons": "2026-11-29T07:09:39.879Z",
     "busk": "2026-11-29T06:59:40.316Z",
     "cantina_band": "2026-11-29T07:29:39.583Z",
@@ -1790,6 +1788,20 @@
     "at": "2026-12-02T10:10:05.421Z"
   },
   "said": [
+    {
+      "text": "(dreaming) dreamed the Dart flew all the way past the second sun.",
+      "kind": "think",
+      "at": "2026-12-02T10:40:04.888Z",
+      "town": "day 161 01:21",
+      "place": "Hangar Bay 3"
+    },
+    {
+      "text": "my craft is bugging me most right now.",
+      "kind": "think",
+      "at": "2026-12-02T10:40:04.888Z",
+      "town": "day 161 01:21",
+      "place": "Hangar Bay 3"
+    },
     {
       "text": "time to see what the desert blew in! *bweep-bwee-bop!*",
       "kind": "say",
@@ -2825,20 +2837,6 @@
       "at": "2026-12-01T00:45:38.978Z",
       "town": "day 149 18:06",
       "place": "the comms tower"
-    },
-    {
-      "text": "time for a brand new rhythm, little dart!",
-      "kind": "say",
-      "at": "2026-12-01T00:35:38.708Z",
-      "town": "day 149 16:46",
-      "place": "Hangar Bay 3"
-    },
-    {
-      "text": "i've been at those ceramic plates for hours, so a quick musical break will clear my audio buffers. *bweep-bwee-bip-boop-bzzzt!*",
-      "kind": "think",
-      "at": "2026-12-01T00:35:38.708Z",
-      "town": "day 149 16:46",
-      "place": "Hangar Bay 3"
     }
   ],
   "flight": {
@@ -2849,7 +2847,7 @@
     "at": "2026-11-30T17:40:07.125Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-12-02T10:30:05.286Z",
+  "feedArchivedAt": "2026-12-02T10:40:04.888Z",
   "plans": [],
   "searches": [
     {

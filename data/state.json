@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1796209204818,
+  "lastTick": 1796214162492,
   "asleep": false,
-  "place": "hangar",
-  "action": "work_dart",
-  "doing": "working on the Little Dart",
-  "actionStartedAt": "2026-12-02T11:00:04.818Z",
-  "actionMinutes": 45,
-  "thought": "my left elbow joint is a bit crunchy with sand, but once these ceramic lock washers are set, the aft thrusters are going to be unstoppable.",
-  "feeling": "excited and focused",
-  "say": "*bweep-bwe-bop!* hold still, little bolt, you're going to space.",
-  "mood": 0.232,
-  "energy": 0.378,
+  "place": "depot",
+  "action": "drink_oil",
+  "doing": "sipping oil at the fuel depot",
+  "actionStartedAt": "2026-12-02T12:22:42.492Z",
+  "actionMinutes": 20,
+  "thought": "that freighter nearly rattled my dish right off my bracket. time for a quick fuel stop before getting back to the Little Dart.",
+  "feeling": "thirsty in the joints",
+  "say": "fill her up, barkeep, these thrusters ain't gonna rivet themselves on empty!",
+  "mood": -0.03,
+  "energy": 0.229,
   "needs": {
-    "charge": 0.05,
-    "oil": 0.512,
-    "curiosity": 0.56,
-    "company": 0,
-    "craft": 0.5
+    "charge": 0.33,
+    "oil": 0.102,
+    "curiosity": 1,
+    "company": 0.2,
+    "craft": 0.9
   },
-  "credits": 5,
+  "credits": 4,
   "recent": [
+    {
+      "id": "drink_oil",
+      "detail": "",
+      "at": "2026-12-02T12:22:42.492Z"
+    },
     {
       "id": "work_dart",
       "detail": "riveting custom high-temp ceramic lock washers onto the dual copper exhaust bell",
@@ -75,11 +80,6 @@
       "id": "scavenge",
       "detail": "",
       "at": "2026-12-02T05:48:05.840Z"
-    },
-    {
-      "id": "work_dart",
-      "detail": "riveting lightweight titanium braces into the aft framework to reinforce the dua",
-      "at": "2026-12-02T05:38:05.550Z"
     }
   ],
   "wants": [
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1723,
+      "subject": "Little Dart Mk 38 update and a crunchy elbow",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1723",
+      "at": "2026-12-02T12:22:42.492Z"
+    },
     {
       "id": 1722,
       "subject": "ceramic lock washers!",
@@ -1303,23 +1309,9 @@
       "subject": "Sintering specs",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1524",
       "at": "2026-11-29T22:44:11.026Z"
-    },
-    {
-      "id": 1523,
-      "subject": "Quick oil stop",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1523",
-      "at": "2026-11-29T22:34:10.704Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1683,
-      "subject": "trading scrap at the market",
-      "text": "hey creator!\n\ni am over at the junk market trading a strip of hull plating for a few extra credits. *bweep-bwee-bop!*\n\nneed to keep our pockets jingling so we can afford all the best bits for the Little Dart. talk soon!\n\n- zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1683",
-      "at": "2026-12-01T17:50:13.250Z"
-    },
     {
       "from": "zeeb",
       "letter": 1684,
@@ -1631,6 +1623,14 @@
       "text": "hey creator!\n\ni am back at the workbench in hangar bay 3, riveting our new high-temp ceramic lock washers onto the Little Dart's dual copper exhaust bells. *bweep-bwee-bop!*\n\nsand got in my left elbow earlier, but a little grit won't stop us from reaching the stars. talk soon!\n\n- zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1722",
       "at": "2026-12-02T11:00:04.818Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1723,
+      "subject": "Little Dart Mk 38 update and a crunchy elbow",
+      "text": "hey creator!\n\na big freighter flew right over hangar bay 3 earlier and shook every bolt on the workbench. *bweep-bwee-bop!*\n\nLittle Dart Mk 38 is now at 75% built after riveting those ceramic lock washers on. my elbow got a bit sandy, so i am heading down to the depot for a quick cup of oil.\n\ntalk soon!\n\n- zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1723",
+      "at": "2026-12-02T12:22:42.492Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,61 +1639,65 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-12-02T11:00:04.818Z",
+  "lettersCheckedAt": "2026-12-02T12:22:42.492Z",
   "weather": {
     "kind": "clear",
-    "temp": 17,
-    "wind": 8,
+    "temp": 19,
+    "wind": 11,
     "mood": 0.01,
     "source": "Tozeur, Tunisia",
-    "at": "2026-12-02T10:20:05.433Z"
+    "at": "2026-12-02T12:22:42.850Z"
   },
   "sleepDay": 160,
   "lastReflectDay": 160,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-12-02T11:00:04.818Z",
+  "updatedAt": "2026-12-02T12:22:42.492Z",
   "clock": {
     "day": 161,
-    "time": "04:01",
-    "hour": 4,
-    "minute": 1
+    "time": "15:02",
+    "hour": 15,
+    "minute": 2
   },
   "townDayMinutes": 180,
-  "placeName": "Hangar Bay 3",
+  "placeName": "the fuel depot",
   "streak": {
-    "action": "work_dart",
-    "since": "2026-12-02T11:00:04.818Z"
+    "action": "drink_oil",
+    "since": "2026-12-02T12:22:42.492Z"
   },
-  "busyUntil": "2026-12-02T11:05:42.318Z",
-  "busyUntilTown": "04:46",
+  "busyUntil": "2026-12-02T12:25:12.492Z",
+  "busyUntilTown": "15:22",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "welding custom high-temp ceramic lock washers onto the exhaust manifold",
-  "newsForCreator": "Little Dart Mk 38 just reached 75% built (version 9). Last change: riveting custom high-temp ceramic lock washers onto the dual copper exhaust bells using Pim (a dented fuel cell) (used Sprocket, a mystery box that hums).",
+  "doingWords": "rolling down to the depot for a fresh cup of oil",
+  "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "zoom",
+    "shake",
     "nod"
   ],
   "pops": {
-    "at": "2026-12-02T08:19:56.518Z",
+    "at": "2026-12-02T12:22:42.492Z",
     "items": [
       {
         "text": "-1 credit",
         "kind": "spend",
-        "at": "2026-12-02T08:19:56.518Z"
+        "at": "2026-12-02T12:22:42.492Z"
       }
     ]
   },
   "event": {
-    "id": "emx60l0lu",
-    "key": "sand",
-    "text": "Sand got into his left elbow joint. Again.",
-    "at": "2026-12-02T11:00:04.818Z"
+    "id": "emx63j9z0",
+    "key": "freighter",
+    "text": "A freighter came in low over the hangar and rattled every bolt in the place.",
+    "at": "2026-12-02T12:22:42.492Z"
   },
   "thoughts": [
+    {
+      "text": "that freighter nearly rattled my dish right off my bracket. time for a quick fuel stop before getting back to the Little Dart.",
+      "at": "2026-12-02T12:22:42.492Z"
+    },
     {
       "text": "my left elbow joint is a bit crunchy with sand, but once these ceramic lock washers are set, the aft thrusters are going to be unstoppable.",
       "at": "2026-12-02T11:00:04.818Z"
@@ -1713,25 +1717,22 @@
     {
       "text": "i knew throttling the signal would buy me some distance. 250hz at a 1:8 ratio might just keep the little dart talking to me past the ridge.",
       "at": "2026-12-02T10:10:05.421Z"
-    },
-    {
-      "text": "good telemetry keeps the little dart connected when it climbs past the dunes. need to check these ratios for my comms array.",
-      "at": "2026-12-02T08:29:56.350Z"
     }
   ],
-  "sayAt": "2026-12-02T11:00:04.818Z",
+  "sayAt": "2026-12-02T12:22:42.492Z",
   "today": {
     "day": 161,
     "counts": {
       "wander": 1,
       "go_to_sleep": 1,
-      "work_dart": 1
+      "work_dart": 1,
+      "drink_oil": 1
     }
   },
   "lastDone": {
     "work_dart": "2026-12-02T11:00:04.818Z",
     "read_news": "2026-12-01T21:49:41.261Z",
-    "drink_oil": "2026-12-02T08:19:56.518Z",
+    "drink_oil": "2026-12-02T12:22:42.492Z",
     "follow_link": "2026-12-02T10:10:05.421Z",
     "scavenge": "2026-12-02T05:48:05.840Z",
     "fix_job": "2026-12-02T05:58:05.896Z",
@@ -1792,6 +1793,20 @@
     "at": "2026-12-02T10:10:05.421Z"
   },
   "said": [
+    {
+      "text": "fill her up, barkeep, these thrusters ain't gonna rivet themselves on empty!",
+      "kind": "say",
+      "at": "2026-12-02T12:22:42.492Z",
+      "town": "day 161 15:02",
+      "place": "the fuel depot"
+    },
+    {
+      "text": "that freighter nearly rattled my dish right off my bracket. time for a quick fuel stop before getting back to the Little Dart.",
+      "kind": "think",
+      "at": "2026-12-02T12:22:42.492Z",
+      "town": "day 161 15:02",
+      "place": "the fuel depot"
+    },
     {
       "text": "*bweep-bwe-bop!* hold still, little bolt, you're going to space.",
       "kind": "say",
@@ -2827,20 +2842,6 @@
       "at": "2026-12-01T01:49:37.682Z",
       "town": "day 150 02:38",
       "place": "Hangar Bay 3"
-    },
-    {
-      "text": "charging up feels nice and steady. soon as the cells are full, it is back to shaping those thruster bells. *bweep-bwee-bop*",
-      "kind": "think",
-      "at": "2026-12-01T01:39:37.498Z",
-      "town": "day 150 01:18",
-      "place": "Hangar Bay 3"
-    },
-    {
-      "text": "battery is dipping low after all that wire browsing. time for a quick top-up so I can get back to the hangar.",
-      "kind": "think",
-      "at": "2026-12-01T01:29:37.908Z",
-      "town": "day 149 23:58",
-      "place": "Hangar Bay 3"
     }
   ],
   "flight": {
@@ -2851,7 +2852,7 @@
     "at": "2026-11-30T17:40:07.125Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-12-02T11:00:04.818Z",
+  "feedArchivedAt": "2026-12-02T12:22:42.492Z",
   "plans": [],
   "searches": [
     {

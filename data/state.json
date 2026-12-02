@@ -1,26 +1,31 @@
 {
   "epoch": 1794479390602,
-  "lastTick": 1796215961838,
+  "lastTick": 1796216561717,
   "asleep": false,
   "place": "market",
-  "action": "scavenge",
-  "doing": "still digging through the junk piles",
-  "actionStartedAt": "2026-12-02T12:42:41.756Z",
-  "actionMinutes": 45,
-  "thought": "every pile of discarded scrap has at least one good bolt hiding at the bottom. *bweep!*",
-  "feeling": "curious and dusty",
-  "say": "ooh, now what kind of thread count do you have?",
-  "mood": 0.143,
-  "energy": 0.139,
+  "action": "buy_part",
+  "doing": "browsing the parts stalls at the market",
+  "actionStartedAt": "2026-12-02T13:02:41.717Z",
+  "actionMinutes": 30,
+  "thought": "wonder what kind of shiny fastener is hiding at the bottom of this bin. *bweep-bwee-bop!*",
+  "feeling": "curious and hopeful",
+  "say": "got any heavy-duty thermal bolts in that stack?",
+  "mood": 0.164,
+  "energy": 0.049,
   "needs": {
-    "charge": 0.471,
-    "oil": 0.14,
-    "curiosity": 0.38,
+    "charge": 0.518,
+    "oil": 0.18,
+    "curiosity": 0.36,
     "company": 0,
     "craft": 1
   },
   "credits": 3,
   "recent": [
+    {
+      "id": "buy_part",
+      "detail": "good",
+      "at": "2026-12-02T13:02:41.717Z"
+    },
     {
       "id": "scavenge",
       "detail": "",
@@ -75,11 +80,6 @@
       "id": "drink_oil",
       "detail": "",
       "at": "2026-12-02T08:19:56.518Z"
-    },
-    {
-      "id": "drink_oil",
-      "detail": "",
-      "at": "2026-12-02T08:09:56.803Z"
     }
   ],
   "wants": [
@@ -110,6 +110,12 @@
     15
   ],
   "letters": [
+    {
+      "id": 1727,
+      "subject": "junk market hunt",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1727",
+      "at": "2026-12-02T13:02:41.717Z"
+    },
     {
       "id": 1726,
       "subject": "junk market finds",
@@ -1303,23 +1309,9 @@
       "subject": "Reading the Wire on Cargo Launches",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1528",
       "at": "2026-11-29T23:27:23.036Z"
-    },
-    {
-      "id": 1527,
-      "subject": "Reading news at the tower",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1527",
-      "at": "2026-11-29T23:17:22.433Z"
     }
   ],
   "creatorThread": [
-    {
-      "from": "zeeb",
-      "letter": 1687,
-      "subject": "checking specs!",
-      "text": "hey creator!\n\ni am over at the comms tower searching the wire for terran thruster calibration specs. *bweep-bwee-bop!*\n\ngotta make sure our engine parameters are dialed in just right for the Little Dart. talk soon!\n\n- zeeb",
-      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1687",
-      "at": "2026-12-01T20:00:13.588Z"
-    },
     {
       "from": "zeeb",
       "letter": 1688,
@@ -1631,6 +1623,14 @@
       "text": "hey creator!\n\ni am still down at the junk market sorting through a pile of old relay panels. *bweep-bwee-bop!*\n\nhope your day is going great. talk soon!\n\n- zeeb",
       "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1726",
       "at": "2026-12-02T12:52:41.838Z"
+    },
+    {
+      "from": "zeeb",
+      "letter": 1727,
+      "subject": "junk market hunt",
+      "text": "hey creator!\n\ni am still down at the junk market digging through the bins for a really good part to add to our stash. *bweep-bwee-bop!*\n\nhope your day is going fantastic. talk soon!\n\n- zeeb",
+      "url": "https://github.com/taylorelliott0927-lgtm/zeeb/issues/1727",
+      "at": "2026-12-02T13:02:41.717Z"
     }
   ],
   "seenCreatorMsgs": [
@@ -1639,42 +1639,43 @@
     6850174595,
     6850217707
   ],
-  "lettersCheckedAt": "2026-12-02T12:52:41.838Z",
+  "lettersCheckedAt": "2026-12-02T13:02:41.717Z",
   "weather": {
     "kind": "clear",
-    "temp": 19,
-    "wind": 11,
+    "temp": 20,
+    "wind": 9,
     "mood": 0.01,
     "source": "Tozeur, Tunisia",
-    "at": "2026-12-02T12:22:42.850Z"
+    "at": "2026-12-02T13:02:41.949Z"
   },
   "sleepDay": 160,
   "lastReflectDay": 160,
   "brain": "gemini-3.5-flash-lite",
-  "updatedAt": "2026-12-02T12:52:41.838Z",
+  "updatedAt": "2026-12-02T13:02:41.717Z",
   "clock": {
     "day": 161,
-    "time": "19:02",
-    "hour": 19,
-    "minute": 2
+    "time": "20:22",
+    "hour": 20,
+    "minute": 22
   },
   "townDayMinutes": 180,
   "placeName": "the junk market",
   "streak": {
-    "action": "scavenge",
-    "since": "2026-12-02T12:42:41.756Z"
+    "action": "buy_part",
+    "since": "2026-12-02T13:02:41.717Z"
   },
-  "busyUntil": "2026-12-02T12:58:19.338Z",
-  "busyUntilTown": "19:47",
+  "busyUntil": "2026-12-02T13:06:26.717Z",
+  "busyUntilTown": "20:52",
   "runner": "github",
   "model": "gemini-3.5-flash-lite",
   "pcBrainAt": "2026-11-18T06:01:13.288Z",
-  "doingWords": "digging through a rusted heap of circuit boards for stray fasteners",
+  "doingWords": "sorting through the trader's bin for a really good part",
   "newsForCreator": "",
   "newsPendingTicks": 0,
   "lastChatAt": "2026-11-14T07:27:57.792Z",
   "body": [
-    "nod"
+    "nod",
+    "wiggle"
   ],
   "pops": {
     "at": "2026-12-02T12:52:41.838Z",
@@ -1699,6 +1700,10 @@
   },
   "thoughts": [
     {
+      "text": "wonder what kind of shiny fastener is hiding at the bottom of this bin. *bweep-bwee-bop!*",
+      "at": "2026-12-02T13:02:41.717Z"
+    },
+    {
       "text": "every pile of discarded scrap has at least one good bolt hiding at the bottom. *bweep!*",
       "at": "2026-12-02T12:52:41.838Z"
     },
@@ -1717,13 +1722,9 @@
     {
       "text": "my left elbow joint is a bit crunchy with sand, but once these ceramic lock washers are set, the aft thrusters are going to be unstoppable.",
       "at": "2026-12-02T11:00:04.818Z"
-    },
-    {
-      "text": "my craft is bugging me most right now.",
-      "at": "2026-12-02T10:40:04.888Z"
     }
   ],
-  "sayAt": "2026-12-02T12:52:41.838Z",
+  "sayAt": "2026-12-02T13:02:41.717Z",
   "today": {
     "day": 161,
     "counts": {
@@ -1731,7 +1732,8 @@
       "go_to_sleep": 1,
       "work_dart": 1,
       "drink_oil": 2,
-      "scavenge": 2
+      "scavenge": 2,
+      "buy_part": 1
     }
   },
   "lastDone": {
@@ -1762,7 +1764,7 @@
     "start_friend": "2026-11-14T11:54:58.335Z",
     "build_friend": "2026-11-28T03:31:23.348Z",
     "reply_notes": "2026-11-14T19:46:45.041Z",
-    "buy_part": "2026-12-01T18:00:13.109Z",
+    "buy_part": "2026-12-02T13:02:41.717Z",
     "sell_scrap": "2026-12-02T06:08:06.102Z",
     "hang_out": "2026-11-30T16:54:19.458Z"
   },
@@ -1798,6 +1800,20 @@
     "at": "2026-12-02T10:10:05.421Z"
   },
   "said": [
+    {
+      "text": "got any heavy-duty thermal bolts in that stack?",
+      "kind": "say",
+      "at": "2026-12-02T13:02:41.717Z",
+      "town": "day 161 20:22",
+      "place": "the junk market"
+    },
+    {
+      "text": "wonder what kind of shiny fastener is hiding at the bottom of this bin. *bweep-bwee-bop!*",
+      "kind": "think",
+      "at": "2026-12-02T13:02:41.717Z",
+      "town": "day 161 20:22",
+      "place": "the junk market"
+    },
     {
       "text": "ooh, now what kind of thread count do you have?",
       "kind": "say",
@@ -2833,20 +2849,6 @@
       "at": "2026-12-01T02:19:37.658Z",
       "town": "day 150 06:38",
       "place": "the comms tower"
-    },
-    {
-      "text": "wonder if I can wire a tiny tmr sensor into the little dart's navigation console. hope it does not pick up too much interference from my brass dish.",
-      "kind": "think",
-      "at": "2026-12-01T02:19:37.658Z",
-      "town": "day 150 06:38",
-      "place": "the comms tower"
-    },
-    {
-      "text": "almost got this last plate fitted tight, little buddy.",
-      "kind": "say",
-      "at": "2026-12-01T02:09:37.695Z",
-      "town": "day 150 05:18",
-      "place": "Hangar Bay 3"
     }
   ],
   "flight": {
@@ -2857,7 +2859,7 @@
     "at": "2026-11-30T17:40:07.125Z",
     "seconds": 45
   },
-  "feedArchivedAt": "2026-12-02T12:52:41.838Z",
+  "feedArchivedAt": "2026-12-02T13:02:41.717Z",
   "plans": [],
   "searches": [
     {

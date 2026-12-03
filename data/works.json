@@ -1,10 +1,16 @@
 {
   "dart": {
     "name": "the Little Dart Mk 39",
-    "progress": 29,
-    "version": 3,
-    "lastChange": "installed a titanium-grade engine mount washer to brace the primary thruster housing against heavy acceleration forces (used Mabel, a perfectly good bolt)",
+    "progress": 39,
+    "version": 4,
+    "lastChange": "installed a high-temp ceramic lock washer onto the primary fuel feed line to protect against extreme exhaust heat (used Brakk, a little landing strut)",
     "log": [
+      {
+        "version": 4,
+        "change": "installed a high-temp ceramic lock washer onto the primary fuel feed line to protect against extreme exhaust heat (used Brakk, a little landing strut)",
+        "progress": 39,
+        "at": "2026-12-03T04:25:12.589Z"
+      },
       {
         "version": 3,
         "change": "installed a titanium-grade engine mount washer to brace the primary thruster housing against heavy acceleration forces (used Mabel, a perfectly good bolt)",
@@ -238,12 +244,6 @@
         "change": "welding a reinforced landing strut onto the Little Dart's ventral chassis and checking the hydraulic spring tension (used Dibs, half a thruster nozzle)",
         "progress": 26,
         "at": "2026-11-30T12:47:42.975Z"
-      },
-      {
-        "version": 2,
-        "change": "installing custom high-temp ceramic lock washers on the main thruster mounts to prevent thermal warping during high-speed atmospheric burns (used Brakk, a cracked navigation chip)",
-        "progress": 17,
-        "at": "2026-11-30T12:36:41.147Z"
       }
     ],
     "launched": [
@@ -5612,7 +5612,7 @@
         }
       }
     ],
-    "partsUsed": 5,
+    "partsUsed": 7,
     "parts": [
       {
         "name": "Fen",
@@ -5630,6 +5630,12 @@
         "name": "Mabel",
         "what": "a perfectly good bolt",
         "version": 3
+      },
+      {
+        "name": "Brakk",
+        "what": "a little landing strut",
+        "good": true,
+        "version": 4
       }
     ],
     "design": null
@@ -5911,12 +5917,6 @@
       "name": "Pim",
       "what": "a sensor eye with one crack",
       "at": "2026-12-03T03:45:12.552Z"
-    },
-    {
-      "name": "Brakk",
-      "what": "a little landing strut",
-      "at": "2026-12-03T03:45:12.552Z",
-      "good": true
     }
   ],
   "reads": [

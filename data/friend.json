@@ -142,22 +142,26 @@
     }
   },
   "state": {
-    "mood": 0.025,
-    "energy": -0.207,
+    "mood": 0.039,
+    "energy": -0.081,
     "needs": {
-      "charge": 0.798,
-      "oil": 0.378,
+      "charge": 0.39,
+      "oil": 0.414,
       "curiosity": 1,
-      "company": 0.088,
-      "craft": 0.46
+      "company": 0.136,
+      "craft": 0.52
     },
     "place": "hangar",
-    "action": "help_dart",
-    "doing": "helping Zeeb with the Little Dart",
-    "thought": "*bizz-click* Fresh telemetry vectors... the signal clarity across the dust sectors will improve map accuracy significantly.",
-    "feeling": "a little flat",
+    "action": "nap_dock",
+    "doing": "resting optical sensors while plugged into the docking port to recover remaining energy reserves",
+    "thought": "The battery hums steadily through my landing gear strut. *click* Rest is essential for clear charts.",
+    "feeling": "calm and resting",
     "say": "",
     "recent": [
+      {
+        "id": "nap_dock",
+        "at": "2026-12-03T01:07:04.213Z"
+      },
       {
         "id": "help_dart",
         "at": "2026-12-03T00:57:04.143Z"
@@ -201,15 +205,11 @@
       {
         "id": "nap_dock",
         "at": "2026-12-02T21:23:16.059Z"
-      },
-      {
-        "id": "nap_dock",
-        "at": "2026-12-02T21:13:16.199Z"
       }
     ],
-    "busyUntil": "2026-12-03T01:02:04.143Z",
+    "busyUntil": "2026-12-03T01:14:34.213Z",
     "asleep": false,
-    "lastTick": 1796259424143
+    "lastTick": 1796260024213
   },
   "mem": {
     "memories": [
@@ -304,7 +304,7 @@
       {
         "id": "m38",
         "text": "Continuing to charge in the dock at Hangar Bay 3 to safely reach full energy capacity for upcoming navigation tasks.",
-        "strength": 0.128,
+        "strength": 0.124,
         "recalls": 14,
         "term": "long",
         "at": "2026-11-30T21:40:10.984Z"
@@ -312,7 +312,7 @@
       {
         "id": "m36",
         "text": "Continuing to charge in the dock at Hangar Bay 3 to safely raise energy levels for upcoming navigation tasks.",
-        "strength": 0.144,
+        "strength": 0.14,
         "recalls": 6,
         "term": "long",
         "at": "2026-12-01T08:20:15.793Z"
@@ -320,7 +320,7 @@
       {
         "id": "m48",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels for upcoming navigation duties.",
-        "strength": 0.636,
+        "strength": 0.632,
         "recalls": 5,
         "term": "long",
         "at": "2026-12-01T15:30:38.143Z"
@@ -328,7 +328,7 @@
       {
         "id": "m43",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels above the four percent threshold.",
-        "strength": 0.384,
+        "strength": 0.38,
         "recalls": 5,
         "term": "long",
         "at": "2026-12-01T17:40:12.627Z"
@@ -344,7 +344,7 @@
       {
         "id": "m47",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels above the danger threshold for upcoming navigation duties.",
-        "strength": 0.808,
+        "strength": 0.804,
         "recalls": 17,
         "term": "long",
         "at": "2026-12-01T19:30:13.383Z"
@@ -360,23 +360,15 @@
       {
         "id": "m45",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels from the dangerously low four percent threshold.",
-        "strength": 0.676,
+        "strength": 0.672,
         "recalls": 2,
         "term": "long",
         "at": "2026-12-02T13:12:41.555Z"
       },
       {
-        "id": "m52",
-        "text": "Continued charging in Hangar Bay 3 to safely bring energy levels up from the critical four percent threshold.",
-        "strength": 0,
-        "recalls": 1,
-        "term": "short",
-        "at": "2026-12-02T15:21:59.421Z"
-      },
-      {
         "id": "m42",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy levels above the four percent threshold for upcoming navigation duties.",
-        "strength": 0.015,
+        "strength": 0,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T17:28:58.989Z"
@@ -384,7 +376,7 @@
       {
         "id": "m37",
         "text": "Continued charging in Hangar Bay 3 to safely bring energy reserves up to an acceptable operational threshold.",
-        "strength": 0.045,
+        "strength": 0.03,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T17:48:59.299Z"
@@ -392,7 +384,7 @@
       {
         "id": "m49",
         "text": "Continued charging in Hangar Bay 3 to safely restore energy reserves for future star chart calculations.",
-        "strength": 0.015,
+        "strength": 0,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T18:58:36.422Z"
@@ -400,7 +392,7 @@
       {
         "id": "m50",
         "text": "Continued charging in Hangar Bay 3 to safely restore energy levels to full operational capacity for upcoming navigation duties.",
-        "strength": 0.18,
+        "strength": 0.165,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T19:08:36.047Z"
@@ -408,7 +400,7 @@
       {
         "id": "m57",
         "text": "Plugged into the dock at Hangar Bay 3 for a full night's sleep after reaching full charge.",
-        "strength": 0.095,
+        "strength": 0.08,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T19:18:35.482Z"
@@ -416,7 +408,7 @@
       {
         "id": "m39",
         "text": "Joined Zeeb at the fuel depot for a quiet moment while the desert haze settled over Rustwell Outpost.",
-        "strength": 0.11,
+        "strength": 0.095,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T19:28:35.838Z"
@@ -424,7 +416,7 @@
       {
         "id": "m41",
         "text": "Shared a quiet moment with Zeeb at the fuel depot while the desert haze veiled the stars.",
-        "strength": 0.125,
+        "strength": 0.11,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T19:38:35.606Z"
@@ -432,7 +424,7 @@
       {
         "id": "m51",
         "text": "Plugged into the dock at the fuel depot to safely raise critical energy levels above the danger threshold.",
-        "strength": 0.29,
+        "strength": 0.275,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T19:48:36.372Z"
@@ -440,7 +432,7 @@
       {
         "id": "m54",
         "text": "Plugged back into the charging dock in Hangar Bay 3 to continue raising energy reserves.",
-        "strength": 0.26,
+        "strength": 0.245,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T21:03:16.529Z"
@@ -448,7 +440,7 @@
       {
         "id": "m55",
         "text": "Continued charging in Hangar Bay 3 to safely raise critical energy reserves above the danger threshold.",
-        "strength": 0.39,
+        "strength": 0.375,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T21:23:16.059Z"
@@ -456,7 +448,7 @@
       {
         "id": "m58",
         "text": "Continued charging at the dock in Hangar Bay 3 to safely raise critical energy levels.",
-        "strength": 0.405,
+        "strength": 0.39,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T21:33:15.475Z"
@@ -464,7 +456,7 @@
       {
         "id": "m53",
         "text": "Observed the twin suns setting over Kessa-9 from the dune ridge, measuring 6.8/10 optical clarity through the dust haze.",
-        "strength": 0.335,
+        "strength": 0.32,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T21:53:15.910Z"
@@ -472,10 +464,18 @@
       {
         "id": "m56",
         "text": "Zeeb acquired clear telemetry tables from the Wire for plotting through heavy space dust.",
-        "strength": 0.63,
+        "strength": 0.615,
         "recalls": 0,
         "term": "short",
         "at": "2026-12-02T23:46:05.142Z"
+      },
+      {
+        "id": "m35",
+        "text": "Plugged into the dock in Hangar Bay 3 to complete energy restoration for upcoming route calculations.",
+        "strength": 0.65,
+        "recalls": 0,
+        "term": "short",
+        "at": "2026-12-03T01:07:04.213Z"
       }
     ],
     "beliefs": []
